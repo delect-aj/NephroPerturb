@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : 0.0286
+HEADER 1  - Drug Score                        : 0.0019
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9007
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6594
+HEADER 5  - Mean B-factor of pocket residues  : 0.8442
+HEADER 6  - Hydrophobicity Score              : -9.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 238.5297
+HEADER 10 - Pocket volume (convex hull)       : 7.2598
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 7.7778
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   1408  OD2 ASP A 172     -41.231   6.350  48.392  0.53  9.64           O 0
+ATOM   1416  OD1 ASN A 173     -38.964   9.382  51.172  0.52  5.36           O 0
+ATOM   1379   CG GLU A 169     -42.697   4.353  54.572  0.00  0.00           C 0
+ATOM   1415  ND2 ASN A 173     -38.643   8.427  53.109  0.00  0.00           N 0
+ATOM   1375   CA GLU A 169     -40.419   3.932  53.476  0.00  0.00           C 0
+ATOM   1404   CB ASP A 172     -39.886   4.511  49.163  0.00  0.00           C 0
+ATOM   1372  CG1 VAL A 168     -41.714  -0.175  51.422  0.00  0.00           C 0
+ATOM   1371    O VAL A 168     -39.324   2.103  51.671  0.61  1.07           O 0
+ATOM   1378    O GLU A 169     -38.767   5.472  52.618  0.00  0.00           O 0
+ATOM   1377   CB GLU A 169     -41.174   4.541  54.668  0.00  0.00           C 0
+ATOM   1380   CD GLU A 169     -43.450   4.843  55.824  0.00  0.00           C 0
+ATOM   1382  OE2 GLU A 169     -42.787   5.298  56.786  0.00  0.00           O 0
+ATOM   1406   CG ASP A 172     -40.672   5.267  48.086  0.00  0.00           C 0
+ATOM   1407  OD1 ASP A 172     -40.697   4.788  46.934  0.54  6.43           O 0
+TER
+END

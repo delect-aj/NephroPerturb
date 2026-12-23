@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0166
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.8934
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5477
+HEADER 5  - Mean B-factor of pocket residues  : 0.0874
+HEADER 6  - Hydrophobicity Score              : 46.2857
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 388.8515
+HEADER 10 - Pocket volume (convex hull)       : 24.9472
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 9.8182
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.4074
+ATOM   1903    N GLU A 233       2.162  18.104  11.581  0.00  0.00           N 0
+ATOM   1898   CB ASN A 232       1.735  21.556  10.743  0.00  0.00           C 0
+ATOM   1904   CA GLU A 233       1.728  17.523  12.869  0.00  0.00           C 0
+ATOM   1902  OD1 ASN A 232       3.848  22.657  11.022  0.56  7.50           O 0
+ATOM   1919  CD1 ILE A 234       7.899  16.398  11.709  0.00  0.00           C 0
+ATOM   1883   CG GLN A 230       8.826  21.624   7.240  0.00  0.00           C 0
+ATOM   1885  NE2 GLN A 230      10.190  22.696   8.978  0.00  0.00           N 0
+ATOM   1874    O LEU A 229       6.155  19.307   3.586  0.00  0.00           O 0
+ATOM   1879   CA GLN A 230       6.749  20.724   6.027  0.00  0.00           C 0
+ATOM   1887    N LEU A 231       4.633  19.550   6.327  0.00  0.00           N 0
+ATOM   1865  CD1 PHE A 228      10.387  15.786   3.148  0.00  0.00           C 0
+ATOM   1891    O LEU A 231       3.841  18.279   8.802  0.48  4.29           O 0
+ATOM   1862   CB PHE A 228      10.858  18.222   2.695  0.00  0.00           C 0
+ATOM   1912    N ILE A 234       3.932  16.643  13.493  0.00  0.00           N 0
+ATOM   1917  CG1 ILE A 234       6.522  15.906  12.174  0.00  0.00           C 0
+ATOM   1896   CA ASN A 232       2.429  20.221  10.403  0.00  0.00           C 0
+ATOM   1881   CB GLN A 230       7.326  21.802   6.966  0.00  0.00           C 0
+ATOM   1915   CB ILE A 234       6.322  15.940  13.709  0.00  0.00           C 0
+ATOM   1916    O ILE A 234       5.058  16.462  16.318  0.46  6.43           O 0
+TER
+END

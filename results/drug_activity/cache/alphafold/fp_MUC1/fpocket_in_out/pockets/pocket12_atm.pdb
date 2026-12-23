@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : -0.0886
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0190
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6902
+HEADER 5  - Mean B-factor of pocket residues  : 0.1257
+HEADER 6  - Hydrophobicity Score              : 38.0000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 299.8291
+HEADER 10 - Pocket volume (convex hull)       : 3.6039
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   7819    N SER A1149     -15.118  10.258 -15.018  0.65  1.09           N 0
+ATOM   7810    C PHE A1148     -14.263   9.643 -14.199  0.00  0.00           C 0
+ATOM   7814  CD1 PHE A1148     -11.195   6.797 -15.109  0.00  0.00           C 0
+ATOM   7809   CA PHE A1148     -12.802   9.530 -14.675  0.00  0.00           C 0
+ATOM   7820   CA SER A1149     -16.520   9.834 -15.170  0.00  0.00           C 0
+ATOM   7812    O PHE A1148     -14.644   9.128 -13.152  0.00  0.00           O 0
+ATOM   7802   CA PRO A1147     -10.735  12.409 -16.264  0.00  0.00           C 0
+ATOM   7803    C PRO A1147     -11.348  11.003 -16.074  0.00  0.00           C 0
+ATOM   7794    O PHE A1146     -12.598  13.644 -14.626  0.44  5.36           O 0
+ATOM   7823    O SER A1149     -17.015  11.573 -16.752  0.47  2.14           O 0
+ATOM   7805    O PRO A1147     -11.038  10.085 -16.828  0.00  0.00           O 0
+ATOM   7825    N ALA A1150     -17.696   9.508 -17.285  0.67  4.37           N 0
+ATOM   7826   CA ALA A1150     -18.216   9.869 -18.602  0.00  0.00           C 0
+ATOM   7828   CB ALA A1150     -18.238   8.613 -19.485  0.00  0.00           C 0
+ATOM   7821    C SER A1149     -17.105  10.382 -16.468  0.00  0.00           C 0
+TER
+END

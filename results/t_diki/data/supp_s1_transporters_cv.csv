@@ -1,0 +1,7 @@
+transporter,label_name,role,n_total,n_pos,oof_auroc
+OAT1,OAT1 / SLC22A6,Basolateral Uptake,76,55,0.6606
+OAT3,OAT3 / SLC22A8,Basolateral Uptake,65,43,0.8478
+OCT2,OCT2 / SLC22A2,Basolateral Uptake,90,67,0.6781
+MATE1,MATE1 / SLC47A1,Apical Efflux,92,51,0.7059
+PGP,P-gp / ABCB1,Apical Efflux,3851,1863,0.9648
+BCRP,BCRP / ABCG2,Apical Efflux,3385,1388,0.9627

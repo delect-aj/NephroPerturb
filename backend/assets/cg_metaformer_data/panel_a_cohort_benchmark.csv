@@ -1,0 +1,36 @@
+cohort,model,auroc,is_summary
+"Early DN (GSE111154, n=8)",CG-MetaFormer,1.0,False
+"Early DN (GSE111154, n=8)",MLP,0.9375,False
+"Early DN (GSE111154, n=8)",ElasticNet,1.0,False
+"Early DN (GSE111154, n=8)",Random Forest,0.9375,False
+"Early DN (GSE111154, n=8)",LightGBM,0.75,False
+"Overt DKD (GSE96804, n=61)",CG-MetaFormer,0.9804878048780488,False
+"Overt DKD (GSE96804, n=61)",MLP,0.9292682926829268,False
+"Overt DKD (GSE96804, n=61)",ElasticNet,0.947560975609756,False
+"Overt DKD (GSE96804, n=61)",Random Forest,0.85,False
+"Overt DKD (GSE96804, n=61)",LightGBM,0.9439024390243902,False
+"MASLD-CKM (GSE135251, n=216)",CG-MetaFormer,0.9325242718446601,False
+"MASLD-CKM (GSE135251, n=216)",MLP,0.9009708737864077,False
+"MASLD-CKM (GSE135251, n=216)",ElasticNet,0.8155339805825244,False
+"MASLD-CKM (GSE135251, n=216)",Random Forest,0.8524271844660195,False
+"MASLD-CKM (GSE135251, n=216)",LightGBM,0.6864077669902913,False
+"PBMC T2D-lipid (GSE156993, n=24)",CG-MetaFormer,0.7314814814814815,False
+"PBMC T2D-lipid (GSE156993, n=24)",MLP,0.648148148148148,False
+"PBMC T2D-lipid (GSE156993, n=24)",ElasticNet,0.6203703703703703,False
+"PBMC T2D-lipid (GSE156993, n=24)",Random Forest,0.6481481481481481,False
+"PBMC T2D-lipid (GSE156993, n=24)",LightGBM,0.5,False
+"Blood MetS-T2D (GSE23561, n=23)",CG-MetaFormer,0.5555555555555556,False
+"Blood MetS-T2D (GSE23561, n=23)",MLP,0.41269841269841273,False
+"Blood MetS-T2D (GSE23561, n=23)",ElasticNet,0.4841269841269842,False
+"Blood MetS-T2D (GSE23561, n=23)",Random Forest,0.4365079365079365,False
+"Blood MetS-T2D (GSE23561, n=23)",LightGBM,0.4365079365079365,False
+"PBMC new T2D (GSE9006, n=36)",CG-MetaFormer,0.42708333333333337,False
+"PBMC new T2D (GSE9006, n=36)",MLP,0.375,False
+"PBMC new T2D (GSE9006, n=36)",ElasticNet,0.36111111111111116,False
+"PBMC new T2D (GSE9006, n=36)",Random Forest,0.4548611111111111,False
+"PBMC new T2D (GSE9006, n=36)",LightGBM,0.5069444444444444,False
+Mean (6 external cohorts),CG-MetaFormer,0.77118874118218,True
+Mean (6 external cohorts),MLP,0.7005976212193158,True
+Mean (6 external cohorts),ElasticNet,0.7047839036334577,True
+Mean (6 external cohorts),Random Forest,0.6965740633722025,True
+Mean (6 external cohorts),LightGBM,0.6372937644945104,True

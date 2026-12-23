@@ -1,0 +1,11 @@
+{
+  "species": "Homo sapiens",
+  "ncbi_taxon_id": 9606,
+  "n_anchor_genes": 1600,
+  "n_in_l1000": 1357,
+  "n_hubs": 128,
+  "n_metabolites": 96,
+  "n_modules": 5,
+  "ot_glycolipid_rows": 791,
+  "nonzero_risk_polarity_genes": 1158
+}

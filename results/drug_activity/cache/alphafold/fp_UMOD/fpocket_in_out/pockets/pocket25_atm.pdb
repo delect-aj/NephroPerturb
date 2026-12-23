@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0215
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.1560
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6489
+HEADER 5  - Mean B-factor of pocket residues  : 0.8231
+HEADER 6  - Hydrophobicity Score              : -1.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 319.5540
+HEADER 10 - Pocket volume (convex hull)       : 10.3852
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0833
+ATOM    995    N GLY A 140      20.190  -2.241 -42.003  0.00  0.00           N 0
+ATOM   1018   NE ARG A 142      16.086   1.268 -48.330  0.44  5.47           N 0
+ATOM   1003    O TYR A 141      19.685   2.031 -43.459  0.36  9.64           O 0
+ATOM   1020  NH2 ARG A 142      16.752  -0.007 -50.095  0.00  0.00           N 0
+ATOM   1103   CB SER A 154      15.307  -3.430 -43.446  0.00  0.00           C 0
+ATOM   1086   CB SER A 151      13.014  -0.566 -45.556  0.00  0.00           C 0
+ATOM   1088   OG SER A 151      13.611   0.700 -45.774  0.67  4.29           O 0
+ATOM   1093    O PRO A 152      11.241  -4.605 -45.992  0.00  0.00           O 0
+ATOM   1016   CG ARG A 142      17.015   2.532 -46.406  0.00  0.00           C 0
+ATOM   1021   CZ ARG A 142      16.675   1.155 -49.508  0.00  0.00           C 0
+ATOM    998    O GLY A 140      16.810  -0.953 -42.203  0.47  1.07           O 0
+ATOM   1100    N SER A 154      13.618  -5.225 -43.471  0.00  0.00           N 0
+ATOM   1099    O GLY A 153      14.042  -7.288 -44.234  0.00  0.00           O 0
+ATOM   1101   CA SER A 154      15.026  -4.905 -43.163  0.00  0.00           C 0
+ATOM    996   CA GLY A 140      18.728  -2.342 -41.949  0.00  0.00           C 0
+ATOM    997    C GLY A 140      18.002  -0.991 -41.910  0.00  0.00           C 0
+ATOM   1098    C GLY A 153      13.228  -6.413 -43.954  0.00  0.00           C 0
+TER
+END

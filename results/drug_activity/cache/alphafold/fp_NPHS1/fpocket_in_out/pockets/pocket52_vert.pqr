@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    52:
+HEADER 0  - Pocket Score                      : 0.0429
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.1300
+HEADER 4  - Mean alpha-sphere SA              : 0.6394
+HEADER 5  - Mean B-factor                     : 0.7425
+HEADER 6  - Hydrophobicity Score              : -21.1667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 3.5000
+HEADER 9  - Real volume (approximation)       : 377.6181
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 1.0000
+HEADER 12 - Number of apolar alpha sphere     :     2
+HEADER 13 - Proportion of apolar alpha sphere : 0.1000
+ATOM      1    O STP    52     -36.092 -44.724  76.587    0.00     4.09
+ATOM      2    O STP    52     -35.594 -43.787  76.446    0.00     3.74
+ATOM      3    O STP    52     -36.550 -44.278  76.386    0.00     3.83
+ATOM      4    O STP    52     -37.516 -44.540  76.453    0.00     3.94
+ATOM      5    O STP    52     -36.005 -45.566  76.935    0.00     4.58
+ATOM      6    O STP    52     -34.883 -43.296  76.558    0.00     3.77
+ATOM      7    O STP    52     -33.606 -41.417  75.977    0.00     4.17
+ATOM      8    O STP    52     -33.026 -40.594  75.706    0.00     4.49
+ATOM      9    O STP    52     -33.598 -41.354  75.933    0.00     4.18
+ATOM     10    O STP    52     -33.191 -40.963  75.763    0.00     4.43
+ATOM     11    C STP    52     -34.364 -41.583  75.578    0.00     3.67
+ATOM     12    C STP    52     -34.224 -41.352  75.389    0.00     3.71
+ATOM     13    O STP    52     -38.521 -44.601  76.636    0.00     4.10
+ATOM     14    O STP    52     -38.430 -43.903  76.088    0.00     3.55
+ATOM     15    O STP    52     -38.664 -45.046  76.828    0.00     4.36
+ATOM     16    O STP    52     -38.984 -45.464  77.156    0.00     4.65
+ATOM     17    O STP    52     -37.696 -45.739  76.936    0.00     4.64
+ATOM     18    O STP    52     -33.119 -40.523  75.632    0.00     4.40
+ATOM     19    O STP    52     -32.558 -40.852  75.667    0.00     4.67
+ATOM     20    O STP    52     -31.932 -41.542  73.526    0.00     3.65
+TER
+END

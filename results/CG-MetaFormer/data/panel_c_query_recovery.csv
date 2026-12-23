@@ -1,0 +1,13 @@
+cohort,query_mode,recovery_all_lib_pct,recovery_renal_epi_pct,n_positives_lib
+"Overt DKD Glom
+(GSE96804)",Raw Anchor DEG -> RTPS,85.93,58.35,29
+"Overt DKD Glom
+(GSE96804)",CG-MetaFormer Guided -> RTPS,85.28,54.83,29
+"Early DN
+(GSE111154)",Raw Anchor DEG -> RTPS,84.25,51.81,29
+"Early DN
+(GSE111154)",CG-MetaFormer Guided -> RTPS,85.75,56.21,29
+"Liver MASLD-CKM
+(GSE135251)",Raw Anchor DEG -> RTPS,88.45,65.67,29
+"Liver MASLD-CKM
+(GSE135251)",CG-MetaFormer Guided -> RTPS,90.47,71.17,29

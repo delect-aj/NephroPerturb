@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    41:
+HEADER 0  - Pocket Score                      : -0.0929
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9142
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5007
+HEADER 5  - Mean B-factor of pocket residues  : 0.9260
+HEADER 6  - Hydrophobicity Score              : 31.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 214.8029
+HEADER 10 - Pocket volume (convex hull)       : 5.4549
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1429
+ATOM    897   OG SER A 110      17.001  15.829 -34.358  0.93  5.36           O 0
+ATOM    672    O PRO A  81      12.230  17.015 -30.721  0.00  0.00           O 0
+ATOM    156  ND1 HIS A  18      10.596  11.611 -32.319  0.47  7.66           N 0
+ATOM    707  ND2 ASN A  85      15.472  13.430 -29.340  0.65  7.66           N 0
+ATOM    157  CE1 HIS A  18       9.687  12.329 -32.998  0.00  0.00           C 0
+ATOM   1105  CD2 LEU A 136      12.556   9.592 -35.536  0.00  0.00           C 0
+ATOM    908    O MET A 112      13.664  11.883 -38.562  0.54  5.36           O 0
+ATOM    927  CG2 VAL A 114       8.313  10.515 -36.062  0.00  0.00           C 0
+ATOM    893   CA SER A 110      16.683  14.314 -36.210  0.00  0.00           C 0
+ATOM    892    N SER A 110      17.461  13.342 -35.422  0.00  0.00           N 0
+ATOM    895   CB SER A 110      17.029  15.743 -35.769  0.00  0.00           C 0
+ATOM    890  CG1 VAL A 109      16.307   9.992 -33.582  0.00  0.00           C 0
+ATOM    669   CA PRO A  81      11.355  15.023 -29.744  0.00  0.00           C 0
+ATOM    888   CB VAL A 109      17.650  10.710 -33.383  0.00  0.00           C 0
+ATOM    889    O VAL A 109      16.571  11.506 -36.337  0.00  0.00           O 0
+ATOM    887    C VAL A 109      17.341  12.015 -35.529  0.00  0.00           C 0
+TER
+END

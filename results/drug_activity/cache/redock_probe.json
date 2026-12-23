@@ -1,0 +1,223 @@
+[
+  {
+    "symbol": "TGFBR1",
+    "pdb_id": "3TZM",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "085",
+    "pocket_center": [
+      4.527,
+      8.717,
+      6.784
+    ],
+    "redock_affinity_kcal_mol": -11.429,
+    "rmsd_angstrom": 1.106,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "NR3C2",
+    "pdb_id": "2AA2",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "AS4",
+    "pocket_center": [
+      18.823,
+      72.533,
+      20.402
+    ],
+    "redock_affinity_kcal_mol": -11.744,
+    "rmsd_angstrom": 0.282,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "NR3C2",
+    "pdb_id": "5MWP",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "ECV",
+    "pocket_center": [
+      8.869,
+      16.938,
+      17.62
+    ],
+    "redock_affinity_kcal_mol": -10.26,
+    "rmsd_angstrom": 1.1,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "PPARA",
+    "pdb_id": "2P54",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "735",
+    "pocket_center": [
+      13.757,
+      39.45,
+      28.012
+    ],
+    "redock_affinity_kcal_mol": -10.818,
+    "rmsd_angstrom": 0.894,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "PPARG",
+    "pdb_id": "2PRG",
+    "chain": "A",
+    "status": "blocked",
+    "passed": false,
+    "cocrystal_resname": "BRL",
+    "pocket_center": [
+      49.721,
+      -36.983,
+      19.295
+    ],
+    "redock_affinity_kcal_mol": -8.342,
+    "rmsd_angstrom": 3.227,
+    "rmsd_threshold": 2.5,
+    "reason": "redocking_rmsd_3.227_exceeds_2.5"
+  },
+  {
+    "symbol": "TYK2",
+    "pdb_id": "4GIH",
+    "chain": "A",
+    "status": "blocked",
+    "passed": false,
+    "cocrystal_resname": "0X5",
+    "pocket_center": [
+      -7.964,
+      -8.699,
+      -16.866
+    ],
+    "redock_affinity_kcal_mol": -8.018,
+    "rmsd_angstrom": 7.065,
+    "rmsd_threshold": 2.5,
+    "reason": "redocking_rmsd_7.065_exceeds_2.5"
+  },
+  {
+    "symbol": "JAK2",
+    "pdb_id": "4BBE",
+    "chain": "A",
+    "status": "blocked",
+    "passed": false,
+    "cocrystal_resname": "3O4",
+    "pocket_center": [
+      3.453,
+      -11.448,
+      -0.328
+    ],
+    "redock_affinity_kcal_mol": -9.678,
+    "rmsd_angstrom": 3.35,
+    "rmsd_threshold": 2.5,
+    "reason": "redocking_rmsd_3.35_exceeds_2.5"
+  },
+  {
+    "symbol": "BRD4",
+    "pdb_id": "3MXF",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "JQ1",
+    "pocket_center": [
+      28.751,
+      15.826,
+      -2.335
+    ],
+    "redock_affinity_kcal_mol": -8.353,
+    "rmsd_angstrom": 0.437,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "PDE5A",
+    "pdb_id": "2H42",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "VIA",
+    "pocket_center": [
+      31.69,
+      120.163,
+      10.581
+    ],
+    "redock_affinity_kcal_mol": -9.549,
+    "rmsd_angstrom": 0.605,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "ROCK2",
+    "pdb_id": "4WOT",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "3SG",
+    "pocket_center": [
+      7.249,
+      28.596,
+      58.337
+    ],
+    "redock_affinity_kcal_mol": -12.096,
+    "rmsd_angstrom": 0.686,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "MAPK14",
+    "pdb_id": "3FLY",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "FLY",
+    "pocket_center": [
+      20.811,
+      10.745,
+      31.157
+    ],
+    "redock_affinity_kcal_mol": -8.535,
+    "rmsd_angstrom": 1.22,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  },
+  {
+    "symbol": "GSK3B",
+    "pdb_id": "1Q5K",
+    "chain": "A",
+    "status": "blocked",
+    "passed": false,
+    "cocrystal_resname": "TMU",
+    "pocket_center": [
+      23.992,
+      22.827,
+      8.884
+    ],
+    "redock_affinity_kcal_mol": -7.616,
+    "rmsd_angstrom": 9.396,
+    "rmsd_threshold": 2.5,
+    "reason": "redocking_rmsd_9.396_exceeds_2.5"
+  },
+  {
+    "symbol": "SLC5A2",
+    "pdb_id": "7VSI",
+    "chain": "A",
+    "status": "passed",
+    "passed": true,
+    "cocrystal_resname": "7R3",
+    "pocket_center": [
+      38.302,
+      50.247,
+      46.384
+    ],
+    "redock_affinity_kcal_mol": -10.47,
+    "rmsd_angstrom": 1.951,
+    "rmsd_threshold": 2.5,
+    "reason": null
+  }
+]

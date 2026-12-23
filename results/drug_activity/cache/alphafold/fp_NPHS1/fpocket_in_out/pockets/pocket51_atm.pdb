@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    51:
+HEADER 0  - Pocket Score                      : 0.0492
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9078
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5149
+HEADER 5  - Mean B-factor of pocket residues  : 0.7914
+HEADER 6  - Hydrophobicity Score              : 23.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.1250
+HEADER 9  - Pocket volume (Monte Carlo)       : 179.9361
+HEADER 10 - Pocket volume (convex hull)       : 1.6705
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   1890    O HIS A 254      26.797 -17.464 -16.343  0.68  7.50           O 0
+ATOM   1850    O PRO A 248      20.026 -18.663 -16.282  0.60  8.57           O 0
+ATOM   1842  NE1 TRP A 247      23.365 -18.082 -13.409  0.62  1.09           N 0
+ATOM   1930  NE2 GLN A 259      23.492 -14.443 -19.384  0.27  9.84           N 0
+ATOM   1869    O ASP A 251      25.606 -20.331 -13.969  0.00  0.00           O 0
+ATOM   1868   CB ASP A 251      26.339 -22.739 -15.398  0.00  0.00           C 0
+ATOM   1872  OD2 ASP A 251      26.100 -24.142 -17.309  0.79  9.64           O 0
+ATOM   1844  CZ2 TRP A 247      24.839 -16.009 -13.290  0.00  0.00           C 0
+ATOM   1851   CG PRO A 248      19.226 -15.741 -15.072  0.00  0.00           C 0
+ATOM   1840  CE2 TRP A 247      23.820 -16.885 -12.900  0.00  0.00           C 0
+ATOM   1945  CD2 LEU A 261      23.520 -12.341 -15.964  0.00  0.00           C 0
+ATOM   1854   CA GLY A 249      20.194 -21.302 -15.395  0.00  0.00           C 0
+ATOM   1865    N ASP A 251      24.130 -23.203 -14.427  0.47  1.09           N 0
+ATOM   1857    N LEU A 250      21.374 -23.390 -14.958  0.41  4.37           N 0
+TER
+END

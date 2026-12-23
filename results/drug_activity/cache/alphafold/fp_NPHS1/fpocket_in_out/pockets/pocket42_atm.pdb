@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    42:
+HEADER 0  - Pocket Score                      : 0.0609
+HEADER 1  - Drug Score                        : 0.0292
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0889
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7559
+HEADER 5  - Mean B-factor of pocket residues  : 0.1232
+HEADER 6  - Hydrophobicity Score              : 12.2500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 5.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 298.7298
+HEADER 10 - Pocket volume (convex hull)       : 8.2385
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.8333
+ATOM   8639    N TYR A1138     -12.247  -4.506   3.174  0.53  1.09           N 0
+ATOM   8633   CA PRO A1137     -13.406  -3.305   5.041  0.00  0.00           C 0
+ATOM   8643    O TYR A1138     -12.412  -5.030   0.417  0.00  0.00           O 0
+ATOM   8627    O GLU A1136     -15.708  -4.590   6.019  0.00  0.00           O 0
+ATOM   8635   CB PRO A1137     -12.859  -1.873   5.066  0.00  0.00           C 0
+ATOM   8640   CA TYR A1138     -11.011  -4.483   2.336  0.00  0.00           C 0
+ATOM   8641    C TYR A1138     -11.280  -4.817   0.838  0.00  0.00           C 0
+ATOM   8644   CG TYR A1138      -8.630  -4.434   3.291  0.00  0.00           C 0
+ATOM   8648  CE2 TYR A1138      -7.478  -3.036   4.946  0.00  0.00           C 0
+ATOM   8646  CD2 TYR A1138      -8.520  -3.915   4.599  0.00  0.00           C 0
+ATOM   8650   CZ TYR A1138      -6.513  -2.680   3.984  0.00  0.00           C 0
+ATOM   8658  CD2 TYR A1139      -9.972  -1.522  -2.613  0.00  0.00           C 0
+ATOM   8651    N TYR A1139     -10.223  -4.795   0.012  0.00  0.00           N 0
+ATOM   8647  CE1 TYR A1138      -6.595  -3.216   2.682  0.00  0.00           C 0
+ATOM   8645  CD1 TYR A1138      -7.648  -4.089   2.336  0.00  0.00           C 0
+ATOM   8654   CB TYR A1139      -9.115  -3.768  -1.872  0.00  0.00           C 0
+TER
+END

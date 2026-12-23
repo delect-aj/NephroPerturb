@@ -32,7 +32,7 @@ from sklearn.metrics import average_precision_score, roc_auc_score
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "backend"))
-from common import paths  # noqa: E402
+from common import paths, resolve_store  # noqa: E402
 
 OUT = ROOT / "benchmarks" / "outputs"
 KAPPA_SCAN = (0.5, 1.0, 2.0, 5.0, 10.0, 20.0)
@@ -170,16 +170,21 @@ def main():
     from app.core.store import MatrixStore
     from app.engine import scoring
     ap = argparse.ArgumentParser()
+    ap.add_argument("--release", default="phase1_2", help="phase1_2 | lincs2020")
     ap.add_argument("--pool-a-only", action="store_true",
                     help="run only the kappa scan (no tau-dependent Pool B)")
     args = ap.parse_args()
 
     OUT.mkdir(parents=True, exist_ok=True)
-    store_path = paths()["store"]
+    base_store = paths()["store"]
+    store_path = resolve_store(args.release)
+    rel_tag = (args.release or "phase1_2").strip().lower()
+    out_file = OUT / ("bm1_moa_retrieval.json" if rel_tag == "phase1_2" else f"bm1_moa_retrieval_{rel_tag}.json")
     compounds = pd.read_parquet(store_path / "chem" / "compounds.parquet")
     cp_index = pd.read_parquet(store_path / "cp_index.parquet")
-    hub = pd.read_parquet(store_path / "annotations" / "repurposing_hub.parquet")
-    genes = pd.read_parquet(store_path / "genes" / "gene_universe.parquet")
+    hub = pd.read_parquet(base_store / "annotations" / "repurposing_hub.parquet")
+    genes_p = store_path / "genes" / "gene_universe.parquet"
+    genes = pd.read_parquet(genes_p if genes_p.exists() else (base_store / "genes" / "gene_universe.parquet"))
     cp_pids = cp_index["pert_id"].to_numpy()
     truth = merge_truth(compounds, hub)
     print(f"[bm1] compounds with MoA: {len(truth)}")
@@ -198,7 +203,7 @@ def main():
                                    size=min(300, len(truth_rows)), replace=False))
     print(f"[bm1] Pool A queries={len(queries_a)} Pool B queries={len(queries_b)}")
 
-    store = MatrixStore()
+    store = MatrixStore(store_path)
     tier_w = np.where(genes["is_landmark"] == 1, 1.0,
                       np.where(genes["is_bing"] == 1, 0.5, 0.25)).astype(np.float32)
 
@@ -307,9 +312,9 @@ def main():
         "kernel_decision": decision,
         "locked_weights": scoring._method_weights(),
     }
-    (OUT / "bm1_moa_retrieval.json").write_text(json.dumps(payload, indent=2))
+    out_file.write_text(json.dumps(payload, indent=2))
     print(f"[bm1] kappa={locked_kappa} kernel={decision}")
-    print(f"[bm1] wrote {OUT / 'bm1_moa_retrieval.json'}")
+    print(f"[bm1] wrote {out_file}")
 
 
 if __name__ == "__main__":

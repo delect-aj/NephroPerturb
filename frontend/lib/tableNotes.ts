@@ -28,6 +28,20 @@ const HEADER_RULES: MatcherRule[] = [
   { match: /podocyte_?slit/i, term: "Podocyte_slit", desc: "podocyte integrity score (higher indicates protective effect)" },
   { match: /pt_?fao/i, term: "PT_FAO_mito", desc: "tubular mitochondrial fatty-acid oxidation score (higher is protective)" },
   { match: /tgfb_?smad/i, term: "TGFb_SMAD", desc: "TGF-beta / SMAD profibrotic signaling score (lower is favorable)" },
+  { match: /admet\s*verdict/i, term: "ADMET Verdict", desc: "41-endpoint systemic safety classification (Clean / Caution / Trap_Flagged)" },
+  { match: /^herg$/i, term: "hERG", desc: "hERG cardiac channel block probability (>=0.70 triggers quarantine trap)" },
+  { match: /^dili$/i, term: "DILI", desc: "Drug-Induced Liver Injury probability" },
+  { match: /^ames$/i, term: "AMES", desc: "Ames bacterial mutagenicity probability" },
+  { match: /^cyp3a4$/i, term: "CYP3A4", desc: "CYP3A4 inhibition/metabolism liability probability" },
+  { match: /^vina/i, term: "Vina", desc: "AutoDock Vina binding affinity (kcal/mol; more negative is tighter)" },
+  { match: /^ligand\s*eff|^le$/i, term: "Ligand Eff.", desc: "binding affinity per heavy atom (-Vina / N_heavy)" },
+  { match: /sys\.?\s*tox/i, term: "Sys. Tox Mean", desc: "average probability across major systemic ADMET toxicity traps" },
+  { match: /^drisk$|risk_reduction/i, term: "dRisk", desc: "CG-MetaFormer Stage-II glycolipid risk reduction magnitude" },
+  { match: /^d_m2$/i, term: "d_M2", desc: "perturbation shift on Tubular FAO & Organic Acid module (negative rescues loss)" },
+  { match: /^d_m5$/i, term: "d_M5", desc: "perturbation shift on Lipotoxicity & Fibrosis module (negative reduces injury)" },
+  { match: /3d\s*score/i, term: "3D Score", desc: "T-DIKI v3 pH 7.4->6.0 conformer/ionization risk sub-score" },
+  { match: /^transporter$/i, term: "Transporter", desc: "T-DIKI v3 renal tubular transporter risk sub-score" },
+  { match: /in-?domain/i, term: "In-Domain", desc: "dual 2D ECFP4 + 3D USRCAT applicability domain indicator" },
 ];
 
 export const COMPARE_TABLE_NOTES: TableHeaderNote[] = [

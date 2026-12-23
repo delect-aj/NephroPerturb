@@ -27,7 +27,7 @@ def main():
     sym2col = dict(zip(genes["symbol"].str.upper(), genes["matrix_col_idx"]))
 
     matrices = {}
-    for name in ("kprl_cp_zscore", "pan_cp_zscore", "renal_epi_cp_zscore",
+    for name in ("pan_cp_zscore", "renal_epi_cp_zscore",
                  "renal_endo_cp_zscore", "renal_immune_cp_zscore"):
         arr = np.load(mdir / f"{name}.npy", mmap_mode="r")
         assert arr.shape == (len(idx), len(genes)), (name, arr.shape)
@@ -41,10 +41,6 @@ def main():
         nz = int((np.abs(np.asarray(matrices[name])).sum(axis=1) > 0).sum())
         print(f"[info] {name}: {nz} compounds with signal")
 
-    lam = idx["kprl_lambda"].to_numpy()
-    assert lam.min() >= 0 and lam.max() <= 1
-    print(f"[ok] lambda mean={lam.mean():.3f} median={np.median(lam):.3f} "
-          f"n_zero={(lam == 0).sum()} n>0.5={(lam > 0.5).sum()}")
 
     failures = []
     for pert, checks in CHECKS:
@@ -61,16 +57,16 @@ def main():
                 print(f"[skip] {pert}/{gene} absent from gene universe")
                 continue
             vals = {k: float(matrices[k][row, col]) for k in
-                    ("kprl_cp_zscore", "pan_cp_zscore", "renal_epi_cp_zscore")}
-            ok = np.sign(vals["kprl_cp_zscore"]) == sign
+                    ("pan_cp_zscore", "renal_epi_cp_zscore")}
+            ok = np.sign(vals["pan_cp_zscore"]) == sign
             tag = "ok" if ok else "FAIL"
             print(f"[{tag}] {pert:16s} {gene:10s} expect {sign:+d} "
-                  f"kprl={vals['kprl_cp_zscore']:+.2f} pan={vals['pan_cp_zscore']:+.2f} "
+                  f"pan={vals['pan_cp_zscore']:+.2f} "
                   f"renal={vals['renal_epi_cp_zscore']:+.2f}")
             if not ok:
                 failures.append((pert, gene, vals))
 
-    for name in ("KPRL", "PanCell", "RenalEpi"):
+    for name in ("PanCell", "RenalEpi"):
         up = mdir.parent / "downloads" / f"{name}_UP_250.gmt"
         dn = mdir.parent / "downloads" / f"{name}_DN_250.gmt"
         if not up.exists():

@@ -11,8 +11,8 @@
       "fn": 0
     },
     "latency_ms": {
-      "p50": 0.05,
-      "p95": 0.21
+      "p50": 0.06,
+      "p95": 0.18
     },
     "routed": [
       {
@@ -570,7 +570,7 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "SMAD3": 1
+            "SMAD3": -1
           }
         },
         "missing": [],
@@ -581,7 +581,7 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "TGFB": 1
+            "TGFB": -1
           }
         },
         "missing": [],
@@ -592,7 +592,7 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "NFKB": 1
+            "NFkB": -1
           }
         },
         "missing": [],
@@ -603,84 +603,7 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "STAT1": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "PPARA": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "SMAD3": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "TGFB": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "NFKB": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "TGFB": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "NFKB": 1
-          }
-        },
-        "missing": [],
-        "confidence": 0.7,
-        "mode": "rules"
-      },
-      {
-        "sop_id": "SOP-3",
-        "params": {
-          "targets": {
-            "STAT1": 1
+            "STAT1": -1
           }
         },
         "missing": [],
@@ -702,8 +625,7 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "SMAD3": 1,
-            "NFKB": 1
+            "SMAD3": -1
           }
         },
         "missing": [],
@@ -714,8 +636,7 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "TGFB": 1,
-            "STAT1": 1
+            "TGFB": -1
           }
         },
         "missing": [],
@@ -726,7 +647,86 @@
         "sop_id": "SOP-3",
         "params": {
           "targets": {
-            "NFKB": 1,
+            "NFkB": -1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "TGFB": -1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "NFkB": -1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "STAT1": -1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "PPARA": 1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "SMAD3": -1,
+            "NFkB": -1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "TGFB": -1,
+            "STAT1": -1
+          }
+        },
+        "missing": [],
+        "confidence": 0.7,
+        "mode": "rules"
+      },
+      {
+        "sop_id": "SOP-3",
+        "params": {
+          "targets": {
+            "NFkB": -1,
             "PPARA": 1
           }
         },
@@ -980,7 +980,8 @@
       {
         "sop_id": "SOP-5",
         "params": {
-          "smiles": "BRD-K11433652"
+          "smiles": null,
+          "pert_id": "BRD-K11433652"
         },
         "missing": [],
         "confidence": 0.65,
@@ -989,7 +990,8 @@
       {
         "sop_id": "SOP-5",
         "params": {
-          "smiles": "BRD-K11433652"
+          "smiles": null,
+          "pert_id": "BRD-K11433652"
         },
         "missing": [],
         "confidence": 0.65,
@@ -998,7 +1000,8 @@
       {
         "sop_id": "SOP-5",
         "params": {
-          "smiles": "BRD-K11433652"
+          "smiles": null,
+          "pert_id": "BRD-K11433652"
         },
         "missing": [],
         "confidence": 0.65,
@@ -1100,7 +1103,7 @@
         "missing": [],
         "confidence": 0.8,
         "mode": "rules",
-        "message": "\u8be5\u95ee\u9898\u8d85\u51fa NephroPerturb \u7684\u80be\u75c5\u836f\u7269\u91cd\u5b9a\u4f4d\u8303\u56f4\u3002"
+        "message": "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."
       },
       {
         "sop_id": "OUT_OF_SCOPE",
@@ -1108,7 +1111,7 @@
         "missing": [],
         "confidence": 0.8,
         "mode": "rules",
-        "message": "\u8be5\u95ee\u9898\u8d85\u51fa NephroPerturb \u7684\u80be\u75c5\u836f\u7269\u91cd\u5b9a\u4f4d\u8303\u56f4\u3002"
+        "message": "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."
       },
       {
         "sop_id": "OUT_OF_SCOPE",
@@ -1116,7 +1119,7 @@
         "missing": [],
         "confidence": 0.8,
         "mode": "rules",
-        "message": "\u8be5\u95ee\u9898\u8d85\u51fa NephroPerturb \u7684\u80be\u75c5\u836f\u7269\u91cd\u5b9a\u4f4d\u8303\u56f4\u3002"
+        "message": "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."
       },
       {
         "sop_id": "OUT_OF_SCOPE",
@@ -1124,7 +1127,7 @@
         "missing": [],
         "confidence": 0.8,
         "mode": "rules",
-        "message": "\u8be5\u95ee\u9898\u8d85\u51fa NephroPerturb \u7684\u80be\u75c5\u836f\u7269\u91cd\u5b9a\u4f4d\u8303\u56f4\u3002"
+        "message": "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."
       },
       {
         "sop_id": "OUT_OF_SCOPE",
@@ -1132,7 +1135,7 @@
         "missing": [],
         "confidence": 0.8,
         "mode": "rules",
-        "message": "\u8be5\u95ee\u9898\u8d85\u51fa NephroPerturb \u7684\u80be\u75c5\u836f\u7269\u91cd\u5b9a\u4f4d\u8303\u56f4\u3002"
+        "message": "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."
       },
       {
         "sop_id": "SOP-1",
@@ -1199,42 +1202,33 @@
     ]
   },
   "mode_b_deepseek": {
-    "status": "run",
-    "accuracy": 0.9,
-    "slot_f1": {
-      "precision": 1.0,
-      "recall": 1.0,
-      "f1": 1.0,
-      "tp": 40,
-      "fp": 0,
-      "fn": 0
-    }
+    "status": "not_run_no_api_key"
   },
   "engine_latency": {
     "signature": {
-      "p50": 279.2,
-      "p95": 370.4
+      "p50": 228.9,
+      "p95": 244.1
     },
     "pathway": {
-      "p50": 89.8,
-      "p95": 91.0
+      "p50": 100.7,
+      "p95": 113.2
     },
     "compound": {
-      "p50": 3.2,
-      "p95": 3.4
+      "p50": 3.0,
+      "p95": 3.5
     }
   },
   "http_latency": {
-    "signature_http_p50": 422.8,
-    "signature_http_p95": 2127.5
+    "signature_http_p50": 373.4,
+    "signature_http_p95": 580.2
   },
   "concurrency": {
     "requests": 96,
     "workers": 16,
-    "wall_s": 10.91,
-    "throughput_rps": 8.8,
-    "p50_ms": 1527.9,
-    "p95_ms": 3732.7
+    "wall_s": 11.19,
+    "throughput_rps": 8.58,
+    "p50_ms": 1440.2,
+    "p95_ms": 3895.0
   },
   "hallucination": {
     "verifier": {

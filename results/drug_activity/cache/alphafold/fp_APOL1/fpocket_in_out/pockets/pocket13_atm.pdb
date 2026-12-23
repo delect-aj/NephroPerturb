@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.0222
+HEADER 1  - Drug Score                        : 0.0034
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.5539
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3764
+HEADER 5  - Mean B-factor of pocket residues  : 0.7571
+HEADER 6  - Hydrophobicity Score              : 36.1000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 225.7076
+HEADER 10 - Pocket volume (convex hull)       : 13.6435
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.4483
+ATOM    827   CB GLU A 110      13.056  10.166 -11.891  0.00  0.00           C 0
+ATOM    495  CG2 ILE A  68      12.322   6.673 -15.818  0.00  0.00           C 0
+ATOM    828    O GLU A 110       9.932   9.171 -12.267  0.66  3.21           O 0
+ATOM    408   CB ALA A  56      13.871  10.576 -18.005  0.00  0.00           C 0
+ATOM    864   CB ALA A 114       8.261   8.056 -15.190  0.00  0.00           C 0
+ATOM    526  CD1 ILE A  72       9.252   6.083 -17.959  0.00  0.00           C 0
+ATOM    502   CG GLU A  69      13.220   6.061 -21.435  0.00  0.00           C 0
+ATOM    405    N ALA A  56      12.352  12.341 -18.690  0.00  0.00           N 0
+ATOM    395    O TRP A  55      11.118  13.434 -17.152  0.19  9.64           O 0
+ATOM    406   CA ALA A  56      13.526  12.063 -17.852  0.00  0.00           C 0
+ATOM    861    N ALA A 114       7.209   9.265 -13.383  0.00  0.00           N 0
+ATOM    862   CA ALA A 114       6.961   8.678 -14.694  0.00  0.00           C 0
+ATOM    888  ND2 ASN A 117       4.399  12.430 -15.061  0.00  0.00           N 0
+ATOM    394   CB TRP A  55       8.960  12.345 -19.194  0.00  0.00           C 0
+ATOM    400  CE3 TRP A  55       5.763  13.330 -18.514  0.00  0.00           C 0
+ATOM    832  OE2 GLU A 110      12.085  12.945 -12.124  0.57  6.43           O 0
+ATOM    393    C TRP A  55      11.258  13.006 -18.295  0.00  0.00           C 0
+ATOM    375    O LEU A  52       9.868  10.077 -21.752  0.46  1.07           O 0
+ATOM    855   CB LYS A 113       7.656  11.819 -11.640  0.00  0.00           C 0
+ATOM    858   CD LYS A 113       9.037  13.679 -10.749  0.00  0.00           C 0
+ATOM    854    C LYS A 113       6.335  10.080 -12.800  0.00  0.00           C 0
+TER
+END

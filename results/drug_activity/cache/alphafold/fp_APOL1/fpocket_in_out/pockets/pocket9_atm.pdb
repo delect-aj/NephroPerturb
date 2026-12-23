@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0111
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8731
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5265
+HEADER 5  - Mean B-factor of pocket residues  : 0.3601
+HEADER 6  - Hydrophobicity Score              : 27.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 327.2210
+HEADER 10 - Pocket volume (convex hull)       : 11.8164
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1765
+ATOM   2271    O GLN A 294      29.789  -3.104 -21.254  0.08  6.43           O 0
+ATOM   2268   CA GLN A 294      27.393  -3.084 -21.203  0.00  0.00           C 0
+ATOM   2304  CE1 HIS A 298      29.552  -1.128 -27.758  0.00  0.00           C 0
+ATOM   2263    O LEU A 293      26.712  -4.947 -23.210  0.52  9.64           O 0
+ATOM   2305  NE2 HIS A 298      30.273  -0.254 -27.044  0.00  0.00           N 0
+ATOM   2272   CG GLN A 294      25.793  -1.162 -20.653  0.00  0.00           C 0
+ATOM   2286    O VAL A 296      30.975  -5.264 -24.166  0.32  1.07           O 0
+ATOM   2303  ND1 HIS A 298      30.345  -2.089 -28.263  0.00  0.00           N 0
+ATOM   2287  CG1 VAL A 296      30.066  -8.458 -25.232  0.00  0.00           C 0
+ATOM   2285   CB VAL A 296      29.455  -7.794 -23.989  0.00  0.00           C 0
+ATOM   2270   CB GLN A 294      27.045  -1.946 -20.234  0.00  0.00           C 0
+ATOM   2274  NE2 GLN A 294      25.419   1.131 -19.929  0.43  8.75           N 0
+ATOM   2293    O PRO A 297      32.798  -6.531 -26.523  0.62  1.07           O 0
+ATOM   2310    O ALA A 299      32.191  -5.935 -31.385  0.42  3.21           O 0
+ATOM   2297   CA HIS A 298      32.892  -4.099 -27.933  0.00  0.00           C 0
+ATOM   2309   CB ALA A 299      33.610  -8.366 -30.074  0.00  0.00           C 0
+ATOM   2306    N ALA A 299      33.620  -6.168 -29.022  0.00  0.00           N 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    58:
+HEADER 0  - Pocket Score                      : 0.0266
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8703
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7077
+HEADER 5  - Mean B-factor of pocket residues  : 0.8769
+HEADER 6  - Hydrophobicity Score              : 3.3333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 206.9907
+HEADER 10 - Pocket volume (convex hull)       : 5.6535
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   4334    O PRO A 575      15.191  23.021 -79.660  0.57  5.36           O 0
+ATOM   4737   CB ALA A 628      10.695  18.652 -81.161  0.00  0.00           C 0
+ATOM   4746  OE1 GLU A 629      13.794  19.663 -83.881  0.00  0.00           O 0
+ATOM   4747  OE2 GLU A 629      14.435  19.349 -81.790  0.65  2.14           O 0
+ATOM   4722    O HIS A 626      11.831  22.139 -76.601  0.60  2.14           O 0
+ATOM   4734    N ALA A 628      12.185  18.907 -79.264  0.46  2.19           N 0
+ATOM   4725  ND1 HIS A 626       9.560  19.415 -76.706  0.55  5.47           N 0
+ATOM   4347   CB ASN A 577       9.354  25.283 -77.639  0.00  0.00           C 0
+ATOM   4350  ND2 ASN A 577       7.081  25.599 -78.400  0.00  0.00           N 0
+ATOM   4339    C VAL A 576      12.845  25.574 -77.489  0.00  0.00           C 0
+ATOM   4337    N VAL A 576      15.098  24.934 -78.483  0.00  0.00           N 0
+ATOM   4341    O VAL A 576      13.016  26.749 -77.809  0.46  2.14           O 0
+ATOM   4332    C PRO A 575      15.663  24.125 -79.394  0.00  0.00           C 0
+ATOM   4333   CB PRO A 575      16.497  25.750 -81.146  0.00  0.00           C 0
+ATOM   4344    N ASN A 577      11.683  25.119 -77.002  0.00  0.00           N 0
+ATOM   4338   CA VAL A 576      13.984  24.551 -77.585  0.00  0.00           C 0
+TER
+END

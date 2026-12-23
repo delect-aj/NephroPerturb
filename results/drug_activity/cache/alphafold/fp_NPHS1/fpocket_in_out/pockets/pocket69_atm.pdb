@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    69:
+HEADER 0  - Pocket Score                      : -0.0174
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9495
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5489
+HEADER 5  - Mean B-factor of pocket residues  : 0.8891
+HEADER 6  - Hydrophobicity Score              : 4.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 228.1822
+HEADER 10 - Pocket volume (convex hull)       : 2.7065
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5333
+ATOM   4102  NE2 GLN A 542      21.150  15.922 -83.050  0.58  4.37           N 0
+ATOM   4322  OD1 ASN A 573      22.967  20.939 -82.273  0.12  5.36           O 0
+ATOM   3433   CE LYS A 454      24.171  14.085 -87.763  0.00  0.00           C 0
+ATOM   3434   NZ LYS A 454      22.855  14.444 -88.349  0.00  0.00           N 0
+ATOM   4100   CG GLN A 542      23.218  15.870 -81.735  0.00  0.00           C 0
+ATOM   3432   CD LYS A 454      24.004  13.249 -86.491  0.00  0.00           C 0
+ATOM   3431   CG LYS A 454      25.372  12.823 -85.939  0.00  0.00           C 0
+ATOM   4321  ND2 ASN A 573      24.752  20.137 -81.298  0.52  7.66           N 0
+ATOM   4085    C ALA A 540      29.540  14.595 -81.457  0.00  0.00           C 0
+ATOM   3427   CA LYS A 454      26.493  11.515 -84.028  0.00  0.00           C 0
+ATOM   4086   CB ALA A 540      30.562  14.795 -83.767  0.00  0.00           C 0
+ATOM   3959  OD1 ASN A 522      29.603  18.606 -81.680  0.43  7.50           O 0
+ATOM   4088    N VAL A 541      28.865  15.672 -80.977  0.60  1.09           N 0
+ATOM   4092    O VAL A 541      26.774  17.731 -80.285  0.00  0.00           O 0
+ATOM   4090    C VAL A 541      26.620  16.545 -79.991  0.00  0.00           C 0
+ATOM   3429   CB LYS A 454      25.175  11.961 -84.684  0.00  0.00           C 0
+TER
+END

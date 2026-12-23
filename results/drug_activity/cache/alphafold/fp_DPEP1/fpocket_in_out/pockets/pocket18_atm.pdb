@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : 0.0600
+HEADER 1  - Drug Score                        : 0.0715
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8006
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6362
+HEADER 5  - Mean B-factor of pocket residues  : 0.3121
+HEADER 6  - Hydrophobicity Score              : 90.0000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 5.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 155.5745
+HEADER 10 - Pocket volume (convex hull)       : 0.6629
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.8182
+ATOM    103  CG1 VAL A  11     -17.768 -16.323  28.832  0.00  0.00           C 0
+ATOM    104  CG2 VAL A  11     -19.496 -17.506  30.137  0.00  0.00           C 0
+ATOM     82  CZ3 TRP A   8     -14.207 -22.159  27.761  0.00  0.00           C 0
+ATOM     80  CH2 TRP A   8     -13.665 -22.907  28.821  0.00  0.00           C 0
+ATOM     77  CE2 TRP A   8     -15.809 -23.982  29.131  0.00  0.00           C 0
+ATOM     81  CZ2 TRP A   8     -14.470 -23.825  29.517  0.00  0.00           C 0
+ATOM     64   CB LEU A   7     -21.100 -22.342  31.940  0.00  0.00           C 0
+ATOM     76  CD2 TRP A   8     -16.388 -23.240  28.059  0.00  0.00           C 0
+ATOM     79  NE1 TRP A   8     -16.832 -24.788  29.586  0.50  6.56           N 0
+ATOM     65    O LEU A   7     -21.087 -20.474  29.361  0.00  0.00           O 0
+ATOM     78  CE3 TRP A   8     -15.554 -22.321  27.386  0.00  0.00           C 0
+ATOM    101   CB VAL A  11     -19.022 -17.198  28.708  0.00  0.00           C 0
+ATOM     70   CA TRP A   8     -19.613 -21.961  27.520  0.00  0.00           C 0
+ATOM     75  CD1 TRP A   8     -17.990 -24.599  28.856  0.00  0.00           C 0
+ATOM     69    N TRP A   8     -20.464 -22.477  28.596  0.00  0.00           N 0
+ATOM     74   CG TRP A   8     -17.781 -23.650  27.913  0.00  0.00           C 0
+ATOM     63    C LEU A   7     -21.092 -21.695  29.471  0.00  0.00           C 0
+TER
+END

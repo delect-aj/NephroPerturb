@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : 0.0817
+HEADER 1  - Drug Score                        : 0.0778
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.2311
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5791
+HEADER 5  - Mean B-factor of pocket residues  : 0.9007
+HEADER 6  - Hydrophobicity Score              : 15.9091
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.8182
+HEADER 9  - Pocket volume (Monte Carlo)       : 395.9832
+HEADER 10 - Pocket volume (convex hull)       : 25.8475
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 12.7143
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.5833
+ATOM   2942  CD1 LEU A 392      45.625  -6.162 -19.755  0.00  0.00           C 0
+ATOM   2701   CD LYS A 364      45.634  -6.885 -26.808  0.00  0.00           C 0
+ATOM   2704    N SER A 365      44.139 -10.476 -24.115  0.49  4.37           N 0
+ATOM   2539   OG SER A 341      41.201  -6.959 -27.093  0.00  0.00           O 0
+ATOM   2707   CB SER A 365      43.399 -10.386 -21.744  0.00  0.00           C 0
+ATOM   2512   CB PHE A 338      35.670 -11.908 -22.228  0.00  0.00           C 0
+ATOM   2297   CG PRO A 308      35.552  -7.859 -20.690  0.00  0.00           C 0
+ATOM   2526   CD PRO A 339      34.894 -12.733 -25.789  0.00  0.00           C 0
+ATOM   1917   CB ALA A 257      32.348 -10.018 -21.484  0.00  0.00           C 0
+ATOM   2535   CA SER A 341      39.793  -8.376 -28.492  0.00  0.00           C 0
+ATOM   2531    O PRO A 340      39.505 -11.009 -29.268  0.00  0.00           O 0
+ATOM   2525   CG PRO A 339      35.173 -12.468 -27.265  0.00  0.00           C 0
+ATOM   3230  CE1 PHE A 429      37.494 -11.610 -31.612  0.00  0.00           C 0
+ATOM   2698   CB LYS A 364      43.986  -8.874 -26.765  0.00  0.00           C 0
+ATOM   2524    O PRO A 339      38.121 -11.542 -25.772  0.68  3.21           O 0
+ATOM   2537   CB SER A 341      39.894  -7.123 -27.619  0.00  0.00           C 0
+ATOM   2939   CB LEU A 392      43.594  -7.063 -18.504  0.00  0.00           C 0
+ATOM   2950  CD2 HIS A 393      39.928  -6.864 -18.066  0.00  0.00           C 0
+ATOM   2708    O SER A 365      41.428 -11.333 -23.984  0.69  1.07           O 0
+ATOM   2534    N SER A 341      40.198  -9.563 -27.718  0.59  1.09           N 0
+ATOM   2516  CD2 PHE A 338      38.169 -11.638 -21.857  0.00  0.00           C 0
+ATOM   2518  CE2 PHE A 338      39.289 -11.587 -21.007  0.00  0.00           C 0
+ATOM   2295   CB PRO A 308      36.396  -8.253 -19.478  0.00  0.00           C 0
+TER
+END

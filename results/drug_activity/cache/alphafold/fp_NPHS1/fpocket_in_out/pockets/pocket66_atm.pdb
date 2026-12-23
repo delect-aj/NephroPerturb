@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    66:
+HEADER 0  - Pocket Score                      : 0.0011
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9783
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5369
+HEADER 5  - Mean B-factor of pocket residues  : 0.2804
+HEADER 6  - Hydrophobicity Score              : 9.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 6.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 441.6211
+HEADER 10 - Pocket volume (convex hull)       : 26.8419
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   8284   NE ARG A1092      -5.613 -18.613 -39.918  0.50  5.47           N 0
+ATOM   8287   CZ ARG A1092      -5.677 -19.865 -39.496  0.00  0.00           C 0
+ATOM   8240    O ARG A1088     -11.856 -15.025 -41.119  0.00  0.00           O 0
+ATOM   8285  NH1 ARG A1092      -5.823 -20.866 -40.318  0.00  0.00           N 0
+ATOM   8271   CG ARG A1091      -7.412 -12.660 -37.570  0.00  0.00           C 0
+ATOM   8231    O GLN A1087     -14.105 -12.712 -37.414  0.00  0.00           O 0
+ATOM   8272   CD ARG A1091      -7.429 -13.478 -36.266  0.00  0.00           C 0
+ATOM   8273   NE ARG A1091      -7.320 -12.608 -35.076  0.00  0.00           N 0
+ATOM   8274  NH1 ARG A1091      -7.453 -14.220 -33.431  0.00  0.00           N 0
+ATOM   8276   CZ ARG A1091      -7.319 -12.976 -33.802  0.00  0.00           C 0
+ATOM   8283   CD ARG A1092      -5.724 -18.141 -41.315  0.00  0.00           C 0
+ATOM   8260    C LEU A1090      -8.664 -10.666 -40.206  0.00  0.00           C 0
+ATOM   8266    N ARG A1091      -8.566 -11.989 -40.391  0.00  0.00           N 0
+ATOM   8261   CB LEU A1090     -10.510  -8.856 -39.933  0.00  0.00           C 0
+ATOM   8262    O LEU A1090      -7.812 -10.050 -39.574  0.65  4.29           O 0
+ATOM   8270    O ARG A1091      -8.077 -14.490 -41.655  0.46  3.21           O 0
+ATOM   8269   CB ARG A1091      -7.463 -13.565 -38.816  0.00  0.00           C 0
+ATOM   8237   CA ARG A1088     -13.617 -14.291 -39.691  0.00  0.00           C 0
+ATOM   8286  NH2 ARG A1092      -5.586 -20.141 -38.225  0.00  0.00           N 0
+ATOM   8241   CG ARG A1088     -14.766 -16.028 -38.211  0.00  0.00           C 0
+ATOM   8242   CD ARG A1088     -15.371 -17.438 -38.138  0.00  0.00           C 0
+ATOM   8239   CB ARG A1088     -14.333 -15.660 -39.643  0.00  0.00           C 0
+TER
+END

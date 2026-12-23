@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    41:
+HEADER 0  - Pocket Score                      : 0.0622
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7826
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4965
+HEADER 5  - Mean B-factor of pocket residues  : 0.9752
+HEADER 6  - Hydrophobicity Score              : 46.7143
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 163.5896
+HEADER 10 - Pocket volume (convex hull)       : 1.8403
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   6640    N TRP A 875     -54.377  16.936  34.614  0.56  4.37           N 0
+ATOM   6699   CB LEU A 882     -55.445  16.957  39.886  0.00  0.00           C 0
+ATOM   6643   CB TRP A 875     -54.752  15.078  36.174  0.00  0.00           C 0
+ATOM   6700    O LEU A 882     -53.855  19.600  40.279  0.19  9.64           O 0
+ATOM   6638  CG2 THR A 874     -52.606  20.402  32.269  0.00  0.00           C 0
+ATOM   6636   CB THR A 874     -53.667  19.323  32.470  0.00  0.00           C 0
+ATOM   6644    O TRP A 875     -56.168  17.902  36.637  0.57  3.21           O 0
+ATOM   6692   CB PRO A 881     -57.368  22.059  37.980  0.00  0.00           C 0
+ATOM   6634   CA THR A 874     -53.080  17.940  32.804  0.00  0.00           C 0
+ATOM   6717   CG LEU A 884     -50.259  17.573  39.949  0.00  0.00           C 0
+ATOM   6718  CD1 LEU A 884     -49.460  17.708  38.654  0.00  0.00           C 0
+ATOM   6626    O PHE A 873     -50.381  18.205  31.951  0.70  7.50           O 0
+ATOM   6782  OE2 GLU A 891     -49.470  15.852  35.692  0.88  5.36           O 0
+TER
+END

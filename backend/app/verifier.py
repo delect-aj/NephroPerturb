@@ -15,7 +15,12 @@ NUMBER_RE = re.compile(r"(?<![A-Za-z0-9_.\-/])(-?\d+(?:\.\d+)?)(%?)")
 _NOISE_SPAN_RE = re.compile(
     r"(?:PMID[:\s#-]*\d{5,9}|NCT\d{8}|BRD-[A-Z0-9-]+|GSE\d+|SOP-\d|"
     r"T-?DIKI\s*v?\d+|ECFP\d*|Phase\s*[0-4]|Level-?\d|K-?PRL|v\d+\.\d+(?:\.\d+)?|"
+    r"41-ADMET|27-char|14-char|InChIKey-?14|\bM[1-5]\b|"
     r"https?://\S+|#\d{1,2}\b)",
+    re.I,
+)
+_METRIC_ANCHOR_RE = re.compile(
+    r"\b(?:RTPS|T-?DIKI|RenalConn|Vina|ligand\s+efficiency|LE|hERG|DILI|AMES|ClinTox|CYP3A4|QED|RMSD|risk[_ ]reduction|gl_risk_tau|tau)\s*(?:=|of|score|:)?\s*(-?\d+\.\d+)",
     re.I,
 )
 
@@ -28,7 +33,23 @@ class EvidencePool:
     compound_names: set[str] = field(default_factory=set)
     numbers: list[float] = field(default_factory=list)
     text_blobs: list[str] = field(default_factory=list)
+    entity_metrics: dict[str, list[float]] = field(default_factory=dict)
     _seen_text_numbers: set[str] | None = None
+
+    @staticmethod
+    def _collect_floats(obj, out: list[float]) -> None:
+        if obj is None or isinstance(obj, bool):
+            return
+        if isinstance(obj, (int, float)):
+            if abs(float(obj)) < 1e12:
+                out.append(float(obj))
+            return
+        if isinstance(obj, dict):
+            for v in obj.values():
+                EvidencePool._collect_floats(v, out)
+        elif isinstance(obj, (list, tuple)):
+            for v in obj:
+                EvidencePool._collect_floats(v, out)
 
     def ingest(self, obj) -> None:
         self._seen_text_numbers = None
@@ -54,8 +75,20 @@ class EvidencePool:
                 self.ncts.add(str(obj["nct_id"]).strip().upper())
             if obj.get("pert_id"):
                 self.pert_ids.add(str(obj["pert_id"]).strip().upper())
-            if obj.get("pert_iname"):
-                self.compound_names.add(str(obj["pert_iname"]).strip().lower())
+            for name_k in ("pert_iname", "drug_name", "compound_name", "lead_name", "ref_name", "compound", "symbol", "hgnc_symbol"):
+                val_n = obj.get(name_k)
+                if val_n and isinstance(val_n, str):
+                    nk = val_n.strip().lower()
+                    if len(nk) >= 3:
+                        self.compound_names.add(nk)
+                        bucket = self.entity_metrics.setdefault(nk, [])
+                        self._collect_floats(obj, bucket)
+            for token_key in ("symbol", "hgnc_symbol", "trait_label", "trait_id", "entrez_id", "chembl_id", "run_id", "pdb_id", "pocket_id", "inchikey", "compound_id", "source_ref"):
+                val = obj.get(token_key)
+                if val is not None and not isinstance(val, (dict, list)):
+                    tok = str(val).strip()
+                    if tok:
+                        self.text_blobs.append(tok)
             for pm in obj.get("pmids") or []:
                 self.pmids.add(str(pm).strip())
             for nct in obj.get("ncts") or []:
@@ -130,12 +163,42 @@ def verify_grounded_response(text: str, pool: EvidencePool) -> dict:
         if not matched:
             unmatched_nums.append(f"{raw}{pct}")
 
-    # Require >= 2 unmatched floats/numbers (or any invented negative/score float) to fail hard
+    # Zero-tolerance on ungrounded floats (prevent fabricated probabilities/scores)
     unmatched_floats = [n for n in unmatched_nums if "." in n or "%" in n]
-    if len(unmatched_floats) >= 2 or len(unmatched_nums) >= 3:
+    if len(unmatched_floats) >= 1 or len(unmatched_nums) >= 2:
         hard_violations.append(f"Ungrounded number(s): {', '.join(unmatched_nums[:5])}")
     elif unmatched_nums:
         soft_warnings.append(f"Minor unverified prose number(s): {', '.join(unmatched_nums[:3])}")
+
+    # Entity-metric pairing audit: prevent assigning compound A's metric to compound B
+    if pool.entity_metrics:
+        for sent in re.split(r"(?<=[.!?])\s+|\n+", body):
+            s_low = sent.lower()
+            matched_ents = [
+                e for e in pool.entity_metrics
+                if len(e) >= 4 and re.search(rf"(?<![a-z0-9]){re.escape(e)}(?![a-z0-9])", s_low)
+            ]
+            if len(matched_ents) == 1:
+                ent = matched_ents[0]
+                ent_vals = pool.entity_metrics[ent]
+                if not ent_vals:
+                    continue
+                for m_val in _METRIC_ANCHOR_RE.findall(sent):
+                    try:
+                        v = float(m_val)
+                    except ValueError:
+                        continue
+                    dec = len(m_val.split(".")[1]) if "." in m_val else 0
+                    tol = max(0.06, 0.55 * (10 ** (-dec)))
+                    ok_ent = any(
+                        abs(v - ev) <= tol or (v > 0 and ev < 0 and abs(v - abs(ev)) <= tol)
+                        for ev in ent_vals
+                    )
+                    if not ok_ent:
+                        hard_violations.append(
+                            f"Entity-metric mismatch: '{ent}' paired with {m_val}, not found in {ent}'s tool metrics"
+                        )
+                        break
 
     verified = len(hard_violations) == 0
     return {

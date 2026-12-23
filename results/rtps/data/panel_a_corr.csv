@@ -1,0 +1,17 @@
+kernel_x,kernel_y,spearman_r
+XSum,XSum,1.0
+XSum,Zhang,0.8564
+XSum,WTCS,0.8391
+XSum,Func,0.4154
+Zhang,XSum,0.8564
+Zhang,Zhang,1.0
+Zhang,WTCS,0.9614
+Zhang,Func,0.5106
+WTCS,XSum,0.8391
+WTCS,Zhang,0.9614
+WTCS,WTCS,1.0
+WTCS,Func,0.5048
+Func,XSum,0.4154
+Func,Zhang,0.5106
+Func,WTCS,0.5048
+Func,Func,1.0

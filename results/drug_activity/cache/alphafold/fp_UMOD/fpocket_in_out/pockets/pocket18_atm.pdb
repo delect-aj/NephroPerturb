@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : 0.0192
+HEADER 1  - Drug Score                        : 0.1423
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.7402
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5038
+HEADER 5  - Mean B-factor of pocket residues  : 0.9083
+HEADER 6  - Hydrophobicity Score              : 18.7500
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 212.4019
+HEADER 10 - Pocket volume (convex hull)       : 2.2859
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 18.0000
+HEADER 13 - Number of apolar alpha sphere     :    19
+HEADER 14 - Proportion of apolar alpha sphere : 0.9048
+ATOM    707  CE1 PHE A  98      41.815  20.309 -39.915  0.00  0.00           C 0
+ATOM    684   CG PRO A  95      40.987  26.339 -41.911  0.00  0.00           C 0
+ATOM    709   CZ PHE A  98      40.885  20.408 -40.966  0.00  0.00           C 0
+ATOM    708  CE2 PHE A  98      39.942  21.450 -40.974  0.00  0.00           C 0
+ATOM    705  CD1 PHE A  98      41.792  21.249 -38.869  0.00  0.00           C 0
+ATOM    762    O CYS A 106      45.591  21.966 -37.534  0.83  2.14           O 0
+ATOM    584  ND2 ASN A  80      47.614  22.567 -41.956  0.00  0.00           N 0
+ATOM    581   CB ASN A  80      46.915  24.843 -41.536  0.00  0.00           C 0
+ATOM    761   CB CYS A 106      44.468  24.752 -37.834  0.00  0.00           C 0
+ATOM    706  CD2 PHE A  98      39.918  22.382 -39.925  0.00  0.00           C 0
+ATOM    704   CG PHE A  98      40.830  22.276 -38.861  0.00  0.00           C 0
+ATOM    582    O ASN A  80      44.786  26.777 -41.138  0.71  3.21           O 0
+ATOM    579   CA ASN A  80      46.939  26.282 -42.092  0.00  0.00           C 0
+ATOM    685   CD PRO A  95      41.419  26.701 -40.493  0.00  0.00           C 0
+TER
+END

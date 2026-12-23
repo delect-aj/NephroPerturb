@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : 0.0667
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8177
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6391
+HEADER 5  - Mean B-factor of pocket residues  : 0.9645
+HEADER 6  - Hydrophobicity Score              : 17.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 217.4276
+HEADER 10 - Pocket volume (convex hull)       : 1.1409
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3529
+ATOM   5014   CA GLY A 662      -6.926  16.767 -13.680  0.00  0.00           C 0
+ATOM   5021    O GLU A 663      -6.817  18.349 -18.027  0.52  6.43           O 0
+ATOM   4991   CB VAL A 659     -12.153  16.449 -14.158  0.00  0.00           C 0
+ATOM   4988    N VAL A 659     -11.437  18.308 -15.662  0.47  1.09           N 0
+ATOM   4994  CG2 VAL A 659     -13.101  15.921 -15.247  0.00  0.00           C 0
+ATOM   5598  ND1 HIS A 737     -17.305  19.169 -17.365  0.39  5.47           N 0
+ATOM   4982  OG1 THR A 657     -14.324  19.376 -21.701  0.00  0.00           O 0
+ATOM   4979   CB THR A 657     -14.584  20.334 -20.695  0.00  0.00           C 0
+ATOM   4978    C THR A 657     -12.272  20.324 -19.771  0.00  0.00           C 0
+ATOM   4983    N ALA A 658     -12.046  20.530 -18.475  0.00  0.00           N 0
+ATOM   4985    C ALA A 658     -11.753  19.446 -16.280  0.00  0.00           C 0
+ATOM   4980    O THR A 657     -11.699  19.443 -20.415  0.52  6.43           O 0
+ATOM   4984   CA ALA A 658     -11.147  19.706 -17.663  0.00  0.00           C 0
+TER
+END

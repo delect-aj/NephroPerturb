@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    52:
+HEADER 0  - Pocket Score                      : -0.1675
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.0117
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4974
+HEADER 5  - Mean B-factor of pocket residues  : 0.1023
+HEADER 6  - Hydrophobicity Score              : 50.7143
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 223.9494
+HEADER 10 - Pocket volume (convex hull)       : 8.0975
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM   5861    O GLU A 734     -14.956  13.403 -26.575  0.00  0.00           O 0
+ATOM   5869   CB ALA A 735     -11.901  12.706 -23.987  0.00  0.00           C 0
+ATOM      5    O MET A   1     -13.881  19.967 -22.649  0.29  5.36           O 0
+ATOM   5855  CG1 VAL A 733     -14.951  14.769 -21.220  0.00  0.00           C 0
+ATOM      9    N SER A   2     -11.677  19.620 -22.386  0.64  1.09           N 0
+ATOM     10   CA SER A   2     -11.786  18.761 -21.206  0.00  0.00           C 0
+ATOM     12   CB SER A   2     -10.393  18.231 -20.828  0.00  0.00           C 0
+ATOM      1    N MET A   1     -12.811  20.799 -25.203  0.00  0.00           N 0
+ATOM   5896   CB PHE A 738     -10.054  14.072 -30.146  0.00  0.00           C 0
+ATOM   5870    O ALA A 735     -11.153  11.580 -26.845  0.71  1.07           O 0
+ATOM   5913  CE2 PHE A 739      -7.099  12.123 -26.682  0.00  0.00           C 0
+ATOM      3    C MET A   1     -12.722  20.289 -22.873  0.00  0.00           C 0
+ATOM   5900  CD2 PHE A 738     -12.183  15.465 -30.133  0.00  0.00           C 0
+ATOM   5902  CE2 PHE A 738     -12.977  16.499 -30.659  0.00  0.00           C 0
+ATOM   5867   CA ALA A 735     -12.725  12.481 -25.257  0.00  0.00           C 0
+TER
+END

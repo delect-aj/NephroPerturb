@@ -1,0 +1,11 @@
+model,family,auroc,auroc_se,auprc,brier,kappa,is_ours,show_roc
+T-DIKI,Multimodal Fusion,0.7843,0.0235,0.8445,0.196,0.4292,True,True
+Random Forest,Classical 2D ML,0.7642,0.0242,0.8382,0.2036,0.3477,False,True
+ElasticNet,Classical 2D ML,0.7601,0.0247,0.8282,0.1988,0.3831,False,False
+Naive Bayes,Classical 2D ML,0.7575,0.025,0.8279,0.2831,0.3759,False,False
+ADMET-AI,Transfer Learning,0.7525,0.0235,0.7933,0.2018,0.3731,False,True
+SVM-RBF,Classical 2D ML,0.7387,0.0262,0.8171,0.2071,0.2922,False,True
+MLP,Neural Network,0.7276,0.0258,0.8168,0.2686,0.2785,False,True
+LightGBM,Classical 2D ML,0.7265,0.0249,0.8056,0.2227,0.326,False,False
+Chemprop D-MPNN,Graph Neural Net,0.6884,0.0268,0.7119,0.2935,0.3039,False,True
+Uni-Mol,3D Pretrained,0.6149,0.0282,0.6977,0.2476,0.138,False,True

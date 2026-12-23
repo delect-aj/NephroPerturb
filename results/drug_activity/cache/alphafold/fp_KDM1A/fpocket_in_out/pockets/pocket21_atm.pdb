@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0286
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.9739
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6405
+HEADER 5  - Mean B-factor of pocket residues  : 0.9776
+HEADER 6  - Hydrophobicity Score              : -0.6667
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 209.6756
+HEADER 10 - Pocket volume (convex hull)       : 8.2986
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4348
+ATOM   1620    O LEU A 222      19.494  10.812  -2.482  0.39  3.21           O 0
+ATOM   1619   CB LEU A 222      19.587   7.654  -3.058  0.00  0.00           C 0
+ATOM   1630  OD1 ASP A 223      23.050   9.449  -0.098  0.00  0.00           O 0
+ATOM   2574   NZ LYS A 347      17.035  11.754  -0.191  0.00  0.00           N 0
+ATOM   1271   CB GLN A 180      16.078   4.076  -0.499  0.00  0.00           C 0
+ATOM   1273   CG GLN A 180      15.354   5.366  -0.929  0.00  0.00           C 0
+ATOM   1622  CD1 LEU A 222      18.752   5.313  -2.939  0.00  0.00           C 0
+ATOM   1246    O GLY A 176      18.373   2.369   1.163  0.00  0.00           O 0
+ATOM   1245    C GLY A 176      19.542   2.235   1.513  0.00  0.00           C 0
+ATOM   1223    N GLY A 173      23.670   3.911   4.674  0.00  0.00           N 0
+ATOM   1592  NE2 GLN A 219      26.069   5.836   1.242  0.53  4.37           N 0
+ATOM   1226    O GLY A 173      23.243   3.197   1.877  0.36  4.29           O 0
+ATOM   1244   CA GLY A 176      19.882   1.845   2.950  0.00  0.00           C 0
+ATOM   1214    O PRO A 171      19.233   2.925   5.736  0.34  5.36           O 0
+ATOM   1250   CB ALA A 177      21.649   2.968  -1.432  0.00  0.00           C 0
+ATOM   1248   CA ALA A 177      20.305   2.659  -0.778  0.00  0.00           C 0
+ATOM   1247    N ALA A 177      20.540   2.351   0.633  0.00  0.00           N 0
+ATOM   1590   CG GLN A 219      24.816   5.781  -0.832  0.00  0.00           C 0
+ATOM   1586   CA GLN A 219      23.540   5.498  -2.995  0.00  0.00           C 0
+TER
+END

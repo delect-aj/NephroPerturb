@@ -1,0 +1,17 @@
+symbol,pdb_id,label,biology,gate_status,passed,cocrystal_resname,rmsd_angstrom,redock_affinity_kcal_mol,reason
+NR3C2,2AA2,NR3C2 (2AA2),Aldosterone/MR (DKD),passed,True,AS4,0.282,-11.744,passed
+BRD4,3MXF,BRD4 (3MXF),BET Bromodomain (Inflammation),passed,True,JQ1,0.437,-8.353,passed
+PDE5A,2H42,PDE5A (2H42),cGMP PDE5 (Glomerular Hemodyn.),passed,True,VIA,0.605,-9.549,passed
+ROCK2,4WOT,ROCK2 (4WOT),Rho-Kinase (Podocyte/Fibrosis),passed,True,3SG,0.686,-12.096,passed
+PPARA,2P54,PPARA (2P54),PPAR-alpha (Tubular FAO),passed,True,735,0.894,-10.818,passed
+PPARG,3G9E,PPARG (3G9E),PPAR-gamma (Insulin/Podocyte),passed,True,RO7,0.918,-9.185,passed
+NR3C2,5MWP,NR3C2 (5MWP),MR Non-Steroidal (Finerenone-site),passed,True,ECV,1.1,-10.26,passed
+TGFBR1,3TZM,TGFBR1 (3TZM),ALK5 Kinase (Renal Fibrosis),passed,True,085,1.106,-11.429,passed
+MAPK14,3FLY,MAPK14 (3FLY),p38alpha MAPK (Glomerulonephritis),passed,True,FLY,1.22,-8.535,passed
+JAK2,3KRR,JAK2 (3KRR),JAK2 Kinase (DKD/LN),passed,True,DQX,1.257,-11.817,passed
+SLC5A2,7VSI,SLC5A2 (7VSI),SGLT2 Co-transporter (DKD),passed,True,7R3,1.951,-10.47,passed
+PPARG,2PRG,PPARG (2PRG),PPAR-gamma (Flex-Loop Blocked),blocked_rmsd,False,BRL,3.227,-8.342,redocking_rmsd_3.227_exceeds_2.5
+JAK2,4BBE,JAK2 (4BBE),JAK2 (DFG-Out Blocked),blocked_rmsd,False,3O4,3.35,-9.678,redocking_rmsd_3.35_exceeds_2.5
+TYK2,4GIH,TYK2 (4GIH),TYK2 (Subsite Shift Blocked),blocked_rmsd,False,0X5,7.065,-8.018,redocking_rmsd_7.065_exceeds_2.5
+GSK3B,1Q5K,GSK3B (1Q5K),GSK3B (Solvent-Exposed Blocked),blocked_rmsd,False,TMU,9.396,-7.616,redocking_rmsd_9.396_exceeds_2.5
+ACE,1O86,ACE (1O86),ACE (Active-Site Zn2+ Metal Gate),blocked_metal_cofactor,False,LPR/ZN,,,receptor_requires_manual_prep:unparameterized_metal_or_cofactor_in_pocket

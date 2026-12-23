@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.0654
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0231
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6671
+HEADER 5  - Mean B-factor of pocket residues  : 0.8957
+HEADER 6  - Hydrophobicity Score              : 17.8333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 153.8438
+HEADER 10 - Pocket volume (convex hull)       : 1.2363
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM   1470    N THR A 206      32.108 -12.788  -6.921  0.00  0.00           N 0
+ATOM   1471   CA THR A 206      31.737 -11.900  -8.032  0.00  0.00           C 0
+ATOM   1466   CG GLN A 205      35.045 -12.621  -4.278  0.00  0.00           C 0
+ATOM   1476  OG1 THR A 206      33.047 -13.308  -9.490  0.82  7.50           O 0
+ATOM   6442  NH1 ARG A 838      34.848  -9.812 -14.478  0.45  7.66           N 0
+ATOM   6443  NH2 ARG A 838      32.906  -9.398 -13.539  0.61  2.19           N 0
+ATOM   1475  CG2 THR A 206      31.703 -11.702 -10.573  0.00  0.00           C 0
+ATOM   1830  CD2 LEU A 248      31.480  -6.461 -11.559  0.00  0.00           C 0
+ATOM   1500  CG1 VAL A 209      32.937  -6.600  -7.887  0.00  0.00           C 0
+ATOM   1808  OD2 ASP A 245      34.790  -7.168 -13.833  0.50  1.07           O 0
+ATOM   1501  CG2 VAL A 209      33.664  -8.137  -6.101  0.00  0.00           C 0
+ATOM   1465    O GLN A 205      32.259 -11.159  -5.394  0.00  0.00           O 0
+ATOM   1498   CB VAL A 209      32.457  -7.716  -6.950  0.00  0.00           C 0
+TER
+END

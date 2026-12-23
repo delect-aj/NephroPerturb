@@ -1,0 +1,77 @@
+REMARK SMILES Cc1c(-c2ccc(O)cc2)n(Cc2ccc(OCC[NH+]3CCCCCC3)cc2)c2ccc([O-])cc12
+REMARK SMILES IDX 17 1 16 2 13 3 14 4 28 5 15 6 27 7 12 8 11 9 2 10 3 11 35 12
+REMARK SMILES IDX 34 13 29 14 32 15 30 16 31 17 1 18 33 19 4 20 5 21 10 22
+REMARK SMILES IDX 6 23 9 24 7 25 8 26 18 28 19 29 20 30 21 32 22 33 26 35
+REMARK SMILES IDX 25 36 24 37 23 38
+REMARK H PARENT 8 27 20 31
+REMARK Flexibility Score:  156.900
+ROOT
+ATOM      1  O   UNL     1       2.180   0.374  -0.700  1.00  0.00    -0.488 OA
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1       1.020   0.092  -0.040  1.00  0.00    +0.119 A 
+ATOM      3  C   UNL     1      -1.405  -0.700   1.147  1.00  0.00    -0.028 A 
+ATOM      4  C   UNL     1      -0.723  -1.558   0.275  1.00  0.00    +0.009 A 
+ATOM      5  C   UNL     1      -0.824   0.535   1.463  1.00  0.00    +0.009 A 
+ATOM      6  C   UNL     1       0.480  -1.164  -0.311  1.00  0.00    +0.047 A 
+ATOM      7  C   UNL     1       0.383   0.930   0.874  1.00  0.00    +0.047 A 
+BRANCH   3   8
+ATOM      8  C   UNL     1      -2.746  -1.086   1.736  1.00  0.00    +0.158 C 
+BRANCH   8   9
+ATOM      9  N   UNL     1      -3.721  -1.433   0.706  1.00  0.00    -0.336 N 
+ATOM     10  C   UNL     1      -5.195  -1.267  -0.965  1.00  0.00    -0.017 A 
+ATOM     11  C   UNL     1      -4.386  -0.530  -0.109  1.00  0.00    +0.052 A 
+ATOM     12  C   UNL     1      -5.010  -2.649  -0.646  1.00  0.00    +0.003 A 
+ATOM     13  C   UNL     1      -5.539  -3.855  -1.168  1.00  0.00    +0.002 A 
+ATOM     14  C   UNL     1      -4.098  -2.726   0.402  1.00  0.00    +0.049 A 
+ATOM     15  C   UNL     1      -5.185  -5.132  -0.686  1.00  0.00    -0.108 A 
+ATOM     16  C   UNL     1      -3.713  -3.962   0.935  1.00  0.00    +0.026 A 
+ATOM     17  C   UNL     1      -4.268  -5.125   0.375  1.00  0.00    -0.006 A 
+ATOM     18  C   UNL     1      -6.097  -0.753  -2.033  1.00  0.00    +0.047 C 
+ATOM     19  O   UNL     1      -5.659  -6.208  -1.175  1.00  0.00    -0.872 OA
+BRANCH  11  20
+ATOM     20  C   UNL     1      -4.192   0.917  -0.048  1.00  0.00    -0.001 A 
+ATOM     21  C   UNL     1      -3.257   1.535  -0.888  1.00  0.00    +0.014 A 
+ATOM     22  C   UNL     1      -4.944   1.694   0.839  1.00  0.00    +0.014 A 
+ATOM     23  C   UNL     1      -3.063   2.914  -0.825  1.00  0.00    +0.047 A 
+ATOM     24  C   UNL     1      -4.758   3.077   0.897  1.00  0.00    +0.047 A 
+ATOM     25  C   UNL     1      -3.815   3.674   0.064  1.00  0.00    +0.115 A 
+BRANCH  25  26
+ATOM     26  O   UNL     1      -3.607   5.023   0.084  1.00  0.00    -0.508 OA
+ATOM     27  H   UNL     1      -4.330   5.428   0.595  1.00  0.00    +0.293 HD
+ENDBRANCH  25  26
+ENDBRANCH  11  20
+ENDBRANCH   8   9
+ENDBRANCH   3   8
+ENDBRANCH   1   2
+BRANCH   1  28
+ATOM     28  C   UNL     1       2.470   1.744  -0.962  1.00  0.00    +0.290 C 
+BRANCH  28  29
+ATOM     29  C   UNL     1       3.569   2.266  -0.026  1.00  0.00    +0.304 C 
+BRANCH  29  30
+ATOM     30  N   UNL     1       4.857   1.431  -0.029  1.00  0.00    -0.332 N 
+ATOM     31  H   UNL     1       5.520   1.990   0.522  1.00  0.00    +0.348 HD
+BRANCH  30  32
+ATOM     32  C   UNL     1       4.690   0.104   0.688  1.00  0.00    +0.262 C 
+BRANCH  32  33
+ATOM     33  C   UNL     1       5.904  -0.216   1.550  1.00  0.00    +0.061 CG0
+ATOM     34  G   UNL     1       7.285   0.021   0.940  1.00  0.00    +0.000 G0
+ENDBRANCH  32  33
+ENDBRANCH  30  32
+BRANCH  30  35
+ATOM     35  C   UNL     1       5.439   1.268  -1.414  1.00  0.00    +0.262 C 
+BRANCH  35  36
+ATOM     36  C   UNL     1       6.938   0.996  -1.382  1.00  0.00    +0.061 C 
+BRANCH  36  37
+ATOM     37  C   UNL     1       7.381  -0.216  -0.562  1.00  0.00    +0.006 C 
+BRANCH  37  38
+ATOM     38  C   UNL     1       7.285   0.021   0.940  1.00  0.00    +0.006 CG0
+ATOM     39  G   UNL     1       5.904  -0.216   1.550  1.00  0.00    +0.000 G0
+ENDBRANCH  37  38
+ENDBRANCH  36  37
+ENDBRANCH  35  36
+ENDBRANCH  30  35
+ENDBRANCH  29  30
+ENDBRANCH  28  29
+ENDBRANCH   1  28
+TORSDOF 8

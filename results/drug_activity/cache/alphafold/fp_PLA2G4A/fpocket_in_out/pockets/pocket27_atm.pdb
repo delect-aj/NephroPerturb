@@ -1,0 +1,74 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : -0.0395
+HEADER 1  - Drug Score                        : 0.0527
+HEADER 2  - Number of alpha spheres           :    96
+HEADER 3  - Mean alpha-sphere radius          : 3.9371
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4351
+HEADER 5  - Mean B-factor of pocket residues  : 0.8426
+HEADER 6  - Hydrophobicity Score              : 8.2381
+HEADER 7  - Polarity Score                    :    12
+HEADER 8  - Amino Acid based volume Score     : 3.5238
+HEADER 9  - Pocket volume (Monte Carlo)       : 746.6072
+HEADER 10 - Pocket volume (convex hull)       : 251.4719
+HEADER 11 - Charge Score                      :    -3
+HEADER 12 - Local hydrophobic density Score   : 14.6667
+HEADER 13 - Number of apolar alpha sphere     :    24
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM   4587   CG PRO A 580       0.527  15.424  24.986  0.00  0.00           C 0
+ATOM   3317   CG GLU A 419       8.155  14.898  22.499  0.00  0.00           C 0
+ATOM   3345  OE1 GLU A 422       4.501  17.531  18.322  0.62  7.50           O 0
+ATOM   3346  OE2 GLU A 422       6.375  18.388  19.139  0.76  7.50           O 0
+ATOM   4583   CA PRO A 580       0.932  13.402  26.232  0.00  0.00           C 0
+ATOM   4585   CB PRO A 580       0.802  14.920  26.401  0.00  0.00           C 0
+ATOM   3319  OE1 GLU A 419       7.654  14.475  24.791  0.53  6.43           O 0
+ATOM   3293  CG2 THR A 416       6.574  10.427  24.112  0.00  0.00           C 0
+ATOM   4582    N PRO A 580       0.145  13.085  25.040  0.00  0.00           N 0
+ATOM   4575    O ARG A 579       0.541  10.861  25.147  0.77  5.36           O 0
+ATOM   4573    C ARG A 579      -0.000  11.821  24.605  0.00  0.00           C 0
+ATOM   4355    O LEU A 552       5.322  15.051   9.275  0.39  7.50           O 0
+ATOM   3334    O LEU A 421       9.433  15.712  13.421  0.53  6.43           O 0
+ATOM   3339   CA GLU A 422       8.559  17.341  15.535  0.00  0.00           C 0
+ATOM   3343   CG GLU A 422       6.418  17.479  16.902  0.00  0.00           C 0
+ATOM   3338    N GLU A 422       8.715  15.876  15.542  0.79  1.09           N 0
+ATOM   3332    C LEU A 421       9.148  15.180  14.489  0.00  0.00           C 0
+ATOM   4648   NZ LYS A 588       2.016  16.685  17.842  0.00  0.00           N 0
+ATOM   4647   CE LYS A 588       0.748  17.240  17.292  0.00  0.00           C 0
+ATOM   4363    O THR A 553       1.434  16.035   9.945  0.00  0.00           O 0
+ATOM   4680  CD1 LEU A 592      -1.061  17.467  12.888  0.00  0.00           C 0
+ATOM   4646   CD LYS A 588      -0.497  16.618  17.953  0.00  0.00           C 0
+ATOM   4588   CD PRO A 580      -0.316  14.304  24.385  0.00  0.00           C 0
+ATOM   4570    O ALA A 578      -0.304  11.269  20.703  0.00  0.00           O 0
+ATOM   3294  OG1 THR A 416       6.927  11.895  22.272  0.60  2.14           O 0
+ATOM   4383  ND2 ASN A 555      -0.574   8.228  14.438  0.65  4.37           N 0
+ATOM   4382   CG ASN A 555      -0.268   8.769  13.288  0.00  0.00           C 0
+ATOM   3310  OE1 GLU A 418       3.906   8.557  18.443  0.74  4.29           O 0
+ATOM   4384  OD1 ASN A 555       0.454   8.176  12.504  0.72  2.14           O 0
+ATOM   3333   CB LEU A 421       8.097  12.881  14.412  0.00  0.00           C 0
+ATOM   3302   CE MET A 417       6.812   6.766  14.915  0.00  0.00           C 0
+ATOM   1573    N GLY A 197       1.390   4.713  14.158  0.70  2.19           N 0
+ATOM   1799   OG SER A 228       3.845   4.312  10.782  0.56  1.07           O 0
+ATOM   3336  CD1 LEU A 421       6.982  10.644  14.160  0.00  0.00           C 0
+ATOM   4348   CA GLY A 551       2.901   9.968   9.816  0.00  0.00           C 0
+ATOM   4340  OD2 ASP A 549       5.613   5.730   9.402  0.00  0.00           O 0
+ATOM   3145   CB ALA A 396       8.424   7.264  11.061  0.00  0.00           C 0
+ATOM   4349    C GLY A 551       3.861  11.131  10.101  0.00  0.00           C 0
+ATOM   4656  OE1 GLU A 589      -0.635  14.092  15.485  0.76  9.64           O 0
+ATOM   4657  OE2 GLU A 589      -1.176  13.666  13.366  0.80  3.21           O 0
+ATOM   4569   CB ALA A 578       1.932   8.943  21.091  0.00  0.00           C 0
+ATOM   4568    C ALA A 578      -0.167  10.305  21.459  0.00  0.00           C 0
+ATOM   4350    O GLY A 551       3.766  11.738  11.158  0.51  7.50           O 0
+ATOM   4380   CB ASN A 555      -0.874  10.120  12.989  0.00  0.00           C 0
+ATOM   3308   CG GLU A 418       3.995  10.982  18.519  0.00  0.00           C 0
+ATOM   4563   CB SER A 577      -2.114   9.788  17.320  0.00  0.00           C 0
+ATOM   4566    N ALA A 578      -0.010   8.749  19.590  0.69  1.09           N 0
+ATOM   3307    O GLU A 418       7.264  14.278  17.619  0.00  0.00           O 0
+ATOM   1574   CA GLY A 197       1.782   4.483  15.559  0.00  0.00           C 0
+ATOM   3312    N GLU A 419       7.744  13.555  19.683  0.00  0.00           N 0
+ATOM   3306   CB GLU A 418       4.898  12.171  18.944  0.00  0.00           C 0
+ATOM   3304   CA GLU A 418       6.263  12.196  18.231  0.00  0.00           C 0
+TER
+END

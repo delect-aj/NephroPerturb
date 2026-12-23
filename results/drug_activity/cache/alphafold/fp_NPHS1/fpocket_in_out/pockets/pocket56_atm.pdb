@@ -1,0 +1,34 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    56:
+HEADER 0  - Pocket Score                      : 0.0290
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9916
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7420
+HEADER 5  - Mean B-factor of pocket residues  : 0.2370
+HEADER 6  - Hydrophobicity Score              : 64.6667
+HEADER 7  - Polarity Score                    :     0
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 185.4194
+HEADER 10 - Pocket volume (convex hull)       : 0.9626
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   8120    N LEU A1072     -40.908   6.819 -41.168  0.73  1.09           N 0
+ATOM   8131   CB LEU A1073     -41.727   1.890 -43.047  0.00  0.00           C 0
+ATOM   8121   CA LEU A1072     -40.869   6.345 -42.559  0.00  0.00           C 0
+ATOM   8122    C LEU A1072     -40.380   4.884 -42.592  0.00  0.00           C 0
+ATOM   8118    C GLY A1071     -41.757   7.656 -40.567  0.00  0.00           C 0
+ATOM   8134  CD1 LEU A1073     -42.582   0.132 -41.476  0.00  0.00           C 0
+ATOM   8119    O GLY A1071     -41.638   7.873 -39.368  0.00  0.00           O 0
+ATOM   8116    N GLY A1071     -44.131   8.369 -40.528  0.57  5.47           N 0
+ATOM   8117   CA GLY A1071     -42.903   8.330 -41.333  0.00  0.00           C 0
+ATOM   8128    N LEU A1073     -40.826   4.112 -43.585  0.71  3.28           N 0
+ATOM   8124    O LEU A1072     -39.631   4.456 -41.718  0.39  7.50           O 0
+ATOM   8133   CG LEU A1073     -41.322   0.766 -42.071  0.00  0.00           C 0
+TER
+END

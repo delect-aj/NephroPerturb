@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    39:
+HEADER 0  - Pocket Score                      : -0.0826
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8474
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5239
+HEADER 5  - Mean B-factor of pocket residues  : 0.9629
+HEADER 6  - Hydrophobicity Score              : 32.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 274.3541
+HEADER 10 - Pocket volume (convex hull)       : 9.8514
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM    520   CZ PHE A  63      28.494 -12.731 -31.295  0.00  0.00           C 0
+ATOM    495   CD ARG A  61      25.481 -11.769 -25.353  0.00  0.00           C 0
+ATOM    518  CE1 PHE A  63      29.370 -13.768 -30.926  0.00  0.00           C 0
+ATOM    492   CB ARG A  61      27.364 -10.225 -25.923  0.00  0.00           C 0
+ATOM    497  NH1 ARG A  61      23.823 -14.096 -25.101  0.00  0.00           N 0
+ATOM    579    O TRP A  71      23.727 -10.460 -32.209  0.00  0.00           O 0
+ATOM    604  OE1 GLU A  73      25.015  -8.658 -28.077  0.83  3.21           O 0
+ATOM    602   CG GLU A  73      22.928  -8.426 -29.245  0.00  0.00           C 0
+ATOM    504    O HIS A  62      31.221 -11.494 -26.795  0.55  7.50           O 0
+ATOM    499   CZ ARG A  61      23.355 -12.922 -24.775  0.00  0.00           C 0
+ATOM    498  NH2 ARG A  61      22.119 -12.840 -24.371  0.00  0.00           N 0
+ATOM    496   NE ARG A  61      24.098 -11.838 -24.857  0.40  3.28           N 0
+ATOM    603   CD GLU A  73      23.821  -8.293 -28.005  0.00  0.00           C 0
+ATOM    605  OE2 GLU A  73      23.311  -7.872 -26.944  0.57  2.14           O 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : 0.0578
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1083
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5425
+HEADER 5  - Mean B-factor of pocket residues  : 0.8848
+HEADER 6  - Hydrophobicity Score              : 20.1000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 280.9630
+HEADER 10 - Pocket volume (convex hull)       : 7.3177
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3889
+ATOM   1953   CB ALA A 266       3.455 -17.691 -31.276  0.00  0.00           C 0
+ATOM   1959    O CYS A 267       3.359 -15.709 -26.536  0.55  4.29           O 0
+ATOM   1978    O TYR A 271       0.517 -14.880 -28.792  0.00  0.00           O 0
+ATOM   1971   CA GLY A 270       0.226 -17.525 -25.095  0.00  0.00           C 0
+ATOM   1737    N SER A 238       5.832 -20.603 -30.878  0.38  2.19           N 0
+ATOM   1740   CB SER A 238       6.794 -19.625 -28.840  0.00  0.00           C 0
+ATOM   1996   OH TYR A 272      -0.737 -20.337 -30.897  0.00  0.00           O 0
+ATOM   1742   OG SER A 238       7.130 -20.945 -28.445  0.00  0.00           O 0
+ATOM   1970    N GLY A 270       1.205 -16.661 -24.417  0.00  0.00           N 0
+ATOM   1966    N GLY A 269       3.378 -15.416 -23.124  0.00  0.00           N 0
+ATOM   1962   CA ALA A 268       5.204 -14.819 -24.666  0.00  0.00           C 0
+ATOM   1972    C GLY A 270      -0.797 -16.804 -25.979  0.00  0.00           C 0
+ATOM   1728    O PRO A 236       2.012 -20.595 -33.034  0.54  2.14           O 0
+ATOM   1732   CA SER A 237       4.457 -21.847 -32.494  0.00  0.00           C 0
+ATOM   1997   CZ TYR A 272      -0.995 -19.020 -31.109  0.00  0.00           C 0
+TER
+END

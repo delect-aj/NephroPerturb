@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    68:
+HEADER 0  - Pocket Score                      : -0.0164
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0272
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4627
+HEADER 5  - Mean B-factor of pocket residues  : 0.0910
+HEADER 6  - Hydrophobicity Score              : 0.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 224.8638
+HEADER 10 - Pocket volume (convex hull)       : 1.4394
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   8996    N ARG A1181      42.808  34.891 -25.277  0.70  5.47           N 0
+ATOM   8992   CG GLU A1180      41.405  37.745 -23.258  0.00  0.00           C 0
+ATOM   9001   CG ARG A1181      44.833  37.003 -24.958  0.00  0.00           C 0
+ATOM   8978  OE1 GLU A1178      38.425  41.832 -28.052  0.65  7.50           O 0
+ATOM   8976   CG GLU A1178      36.988  40.123 -27.214  0.00  0.00           C 0
+ATOM   8977   CD GLU A1178      37.472  41.584 -27.276  0.00  0.00           C 0
+ATOM   9003   NE ARG A1181      45.409  39.390 -24.628  0.00  0.00           N 0
+ATOM   9005  NH2 ARG A1181      44.405  41.410 -24.275  0.00  0.00           N 0
+ATOM   8986  CG2 VAL A1179      37.323  39.056 -22.523  0.00  0.00           C 0
+ATOM   8988   CA GLU A1180      40.659  35.481 -24.241  0.00  0.00           C 0
+ATOM   8980    N VAL A1179      37.079  37.585 -25.093  0.80  3.28           N 0
+ATOM   8994  OE1 GLU A1180      42.297  39.638 -22.087  0.61  7.50           O 0
+ATOM   8979  OE2 GLU A1178      36.964  42.426 -26.502  0.00  0.00           O 0
+TER
+END

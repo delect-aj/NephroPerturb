@@ -1,0 +1,11 @@
+cohort,disease,high_tdiki_before,high_tdiki_after
+DKD_glom,DKD,17,0
+DKD_tub,DKD,13,0
+LN_glom,LN,20,0
+LN_tub,LN,16,0
+CKD,CKD,18,0
+LN2,LN,26,0
+AKI,AKI,23,0
+ERCB_DKD_glom,DKD,10,0
+ERCB_IgAN_glom,IgAN,27,0
+ERCB_LN_glom,LN,23,0

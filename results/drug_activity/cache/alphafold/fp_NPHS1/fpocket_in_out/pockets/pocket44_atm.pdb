@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    44:
+HEADER 0  - Pocket Score                      : 0.0595
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9079
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5289
+HEADER 5  - Mean B-factor of pocket residues  : 0.8830
+HEADER 6  - Hydrophobicity Score              : 1.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 221.8492
+HEADER 10 - Pocket volume (convex hull)       : 5.1406
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1176
+ATOM   4710  NH1 ARG A 624       4.203  21.513 -66.288  0.00  0.00           N 0
+ATOM   4427  NH1 ARG A 586      -0.173  23.706 -73.297  0.00  0.00           N 0
+ATOM   4425   CD ARG A 586      -0.488  25.104 -70.816  0.00  0.00           C 0
+ATOM   4429   CZ ARG A 586       0.614  24.705 -73.005  0.00  0.00           C 0
+ATOM   4426   NE ARG A 586       0.481  25.390 -71.886  0.57  2.19           N 0
+ATOM   4365   OG SER A 579       6.083  24.738 -71.166  0.24  9.64           O 0
+ATOM   4383   CB ASP A 581       2.702  24.777 -64.983  0.00  0.00           C 0
+ATOM   4422   CB ARG A 586      -1.097  25.423 -68.427  0.00  0.00           C 0
+ATOM   4409    O GLY A 584      -1.280  22.355 -64.440  0.48  8.57           O 0
+ATOM   4428  NH2 ARG A 586       1.549  25.010 -73.860  0.42  5.47           N 0
+ATOM   4370    O TRP A 580       2.686  26.955 -67.565  0.66  2.14           O 0
+ATOM   4386  OD1 ASP A 581       4.921  24.041 -65.522  0.00  0.00           O 0
+ATOM   4424   CG ARG A 586      -0.131  25.855 -69.534  0.00  0.00           C 0
+ATOM   4363   CB SER A 579       5.378  25.903 -71.538  0.00  0.00           C 0
+TER
+END

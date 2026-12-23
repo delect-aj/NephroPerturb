@@ -4,7 +4,7 @@ Strictly deterministic workflow:
 1. Parse intent & parameter slots (0-LLM rules by default; optional DeepSeek).
 2. Resolve aliases/names/cohort IDs deterministically.
 3. Invoke the pre-wired scoring/lookup tool (zero LLM reasoning).
-4. Run NephroSafe annotation pass (T-DIKI v2 + DIRIL counts).
+4. Run NephroSafe annotation pass (T-DIKI v3 + DIRIL counts).
 5. Format verified template summary & structured response contract.
 """
 import re
@@ -259,7 +259,7 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
 
     if sop_id == "OUT_OF_SCOPE":
         msg = plan.get("message") or (
-            "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."
+            "This question is outside RenalKB–NephroAgent's scope (kidney disease drug repurposing)."
         )
         steps.append({"name": "Standardize inputs", "tool": "guardrail", "status": "skipped",
                       "detail": "Rejected as out-of-scope before database calls", "ms": 0.0})
@@ -410,7 +410,7 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
         resolved = {
             "up_genes": up_genes,
             "down_genes": down_genes,
-            "context": params.get("context") or "kprl",
+            "context": params.get("context") or "pan",
             "kidney_compartment": params.get("kidney_compartment"),
             "filters": filters,
         }
@@ -440,7 +440,7 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
             tool_name = "nephro_profile_compound"
             endpoint = f"GET /api/v1/compound/{resolved['pert_id']}"
             raw_res = tools["compound"](resolved["pert_id"])
-            call_detail = f"{endpoint} -> {len(raw_res.get('targets', []))} targets, {len(raw_res.get('top_up_genes', []))} K-PRL up genes"
+            call_detail = f"{endpoint} -> {len(raw_res.get('targets', []))} targets, {len(raw_res.get('top_up_genes', []))} perturbation up genes"
         elif sop_id == "SOP-3":
             tool_name = "nephro_query_pathway_tf"
             endpoint = "POST /api/v1/query/pathway-tf"
@@ -527,7 +527,7 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
             facts = [
                 {"label": "Context", "value": resolved["context"]},
                 {"label": "Resolved genes", "value": f"Up {prov.get('n_up', len(resolved['up_genes']))} / Down {prov.get('n_down', len(resolved['down_genes']))}"},
-                {"label": "Matrix version", "value": prov.get("matrix_version") or "kprl-2026.11"},
+                {"label": "Matrix version", "value": prov.get("matrix_version") or "lincs2020-direct-cell-v2"},
                 {"label": "NephroSafe Flags", "value": f"{flagged} / {len(rows)} top candidates flagged"},
             ]
             summary = (
@@ -551,7 +551,7 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
         diril_str = _fmt_diril(tdiki.get("diril_label"))
         steps.append({
             "name": "Safety check", "tool": "nephrosafe_profile", "status": "done",
-            "detail": f"T-DIKI v2 tier={tier} (p={_fmt_num(prob, 3)}) · DIRIL={diril_str}",
+            "detail": f"T-DIKI v3 tier={tier} (p={_fmt_num(prob, 3)}) · DIRIL={diril_str}",
             "ms": _ms(t0),
         })
         name = c.get("pert_iname") or c.get("pert_id") or resolved["pert_id"]
@@ -571,7 +571,7 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
             "columns": [
                 {"key": "gene", "label": "Gene"},
                 {"key": "direction", "label": "Direction"},
-                {"key": "z", "label": "K-PRL Z-score"},
+                {"key": "z", "label": "Perturbation Z-score"},
             ],
             "rows": (
                 [{"gene": g["symbol"], "direction": "Up-regulated", "z": _fmt_num(g.get("z"), 2)} for g in up_g[:10]]
@@ -581,8 +581,8 @@ def run_agent(text: str, use_llm: bool, tools: dict) -> dict:
         summary = (
             f"{name} ({c.get('pert_id')}, {c.get('clinical_phase') or 'Preclinical/Unknown'}) — "
             f"MoA: {c.get('moa') or 'not annotated'}. "
-            f"T-DIKI v2 risk tier is {tier} (p={_fmt_num(prob, 3)}); FDA DIRIL status: {diril_str}. "
-            f"Showing top {len(up_g[:10])} up and {len(dn_g[:10])} down K-PRL genes."
+            f"T-DIKI v3 risk tier is {tier} (p={_fmt_num(prob, 3)}); FDA DIRIL status: {diril_str}. "
+            f"Showing top {len(up_g[:10])} up and {len(dn_g[:10])} down perturbation genes."
         )
         links = [
             {"label": f"Full Compound Card ({name})", "href": f"/compound/?id={quote(c.get('pert_id') or resolved['pert_id'], safe='')}"},

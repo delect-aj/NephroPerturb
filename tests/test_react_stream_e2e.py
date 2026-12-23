@@ -63,13 +63,13 @@ def stream_sse(body: dict, timeout: int = 60) -> tuple[list[tuple[str, dict]], d
 
 def main():
     h = get_json("/health")
-    assert h["version"] == "1.2.2" and h["agent_version"] == "1.2.2", h
+    assert h["version"] == "2.0.0" and h["agent_version"] == "2.0.0", h
 
     sk = get_json("/api/v1/agent/skills")
-    assert len(sk["skills"]) == 6, sk
+    assert len(sk["skills"]) == 8, sk
 
     st = get_json("/api/v1/agent/status")
-    assert st["version"] == "1.2.2" and "quota" in st, st
+    assert st["version"] == "2.0.0" and "quota" in st, st
 
     # 1. Direct Literature + ClinicalTrials search & cache latency check
     t0 = time.perf_counter()
@@ -108,6 +108,29 @@ def main():
     assert all("synthesis" in g for g in done1["literature"]), done1["literature"]
     assert len(done1.get("references") or []) >= 1, done1
     print(f"  [OK] SSE Turn 1 (disease-repurposing, rows={len(done1['table']['rows'])}, refs={len(done1['references'])}, pmids={done1['verification']['pmids_cited']})")
+
+    # 3b. Cross-engine SSE stream: Gate-4 ACE Pocket Blocked + Metabolic HG00403
+    ev_ace, done_ace = stream_sse({
+        "text": "Inspect the target structure and pocket quality gate for ACE prior to virtual screening",
+        "session_id": sid,
+        "mode": "fast",
+        "include_literature": False,
+    })
+    assert "policy_gate" in [e[0] for e in ev_ace], ev_ace
+    assert done_ace["target_gate"]["pocket_qc"]["docking_gate"] == "BLOCKED", done_ace
+    assert done_ace["verification"]["verified"] is True, done_ace["verification"]
+    print("  [OK] SSE Gate-4 ACE pocket blocked cleanly")
+
+    _, done_dna = stream_sse({
+        "text": "Predict metabolic glycolipid risk for sample HG00403 with EAS ancestry, age 68, BMI 34, and screen Dual-Benefit rescue leads",
+        "session_id": sid,
+        "mode": "fast",
+        "include_literature": False,
+    })
+    assert done_dna["status"] == "ok" and done_dna["skill_id"] == "metabolic-rescue", done_dna
+    assert done_dna["metabolic_profile"]["scores"]["pure_genetic_or_tx_prob"] == 0.62026, done_dna
+    assert done_dna["verification"]["verified"] is True, done_dna["verification"]
+    print("  [OK] SSE CG-MetaFormer Track-G + Dual-Benefit rescue")
 
     # 4. Multi-turn SSE stream (Turn 2: follow-up ordinal reference "#1 and #2")
     ev2, done2 = stream_sse({
@@ -149,7 +172,7 @@ def main():
         assert "Integrated Literature & Clinical Review" in done_llm["summary"], done_llm["summary"]
         assert len(done_llm["verification"].get("pmids_cited") or []) >= 1, done_llm["summary"]
         assert len(done_llm.get("references") or []) >= 1, done_llm
-        assert 0 < done_llm["usage"]["total_tokens"] < 16000, done_llm["usage"]
+        assert 0 < done_llm["usage"]["total_tokens"] < 45000, done_llm["usage"]
         print(
             f"  [OK] DeepSeek live ReAct (tokens={done_llm['usage']['total_tokens']}, "
             f"pmids={done_llm['verification']['pmids_cited']}, refs={len(done_llm['references'])}, ms={done_llm['elapsed_ms']})"

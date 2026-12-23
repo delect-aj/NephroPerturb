@@ -5,9 +5,9 @@ import AgentDrawer from "@/components/AgentDrawer";
 import { AgentProvider } from "@/components/AgentContext";
 
 export const metadata: Metadata = {
-  title: "NephroPerturb · Kidney Drug-Perturbation Knowledge Base",
+  title: "RenalKB–NephroAgent · Kidney Drug Discovery & Safety Platform",
   description:
-    "Kidney-context LINCS perturbation knowledge base with NephroSafe nephrotoxicity guardrails and deterministic SOP Agent/MCP orchestration.",
+    "Kidney perturbation knowledge base integrating RTPS 2.0, T-DIKI v3 nephrotoxicity, CG-MetaFormer glycolipid rescue, Target CADD & 41-ADMET, and Policy-Gated Agent/MCP orchestration.",
   icons: { icon: "/favicon.svg" },
 };
 

@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    51:
+HEADER 0  - Pocket Score                      : -0.2180
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0797
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4592
+HEADER 5  - Mean B-factor of pocket residues  : 0.6088
+HEADER 6  - Hydrophobicity Score              : 3.1667
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 2.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 284.3519
+HEADER 10 - Pocket volume (convex hull)       : 3.6446
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.4000
+ATOM   2948   CB HIS A 394      -4.638 -18.701   5.294  0.00  0.00           C 0
+ATOM   2951  CD2 HIS A 394      -4.782 -16.205   4.716  0.00  0.00           C 0
+ATOM   2918   OG SER A 390      -5.213 -14.009   7.346  0.56  9.64           O 0
+ATOM   2962  NE2 GLN A 395      -2.967 -20.924   8.541  0.00  0.00           N 0
+ATOM    109    O THR A  19      -0.270 -11.056   5.376  0.33  4.29           O 0
+ATOM   2954  NE2 HIS A 394      -4.536 -15.427   3.585  0.59  3.28           N 0
+ATOM    113   CA GLY A  20       1.628 -12.868   4.349  0.00  0.00           C 0
+ATOM   2953  CE1 HIS A 394      -4.043 -16.241   2.649  0.00  0.00           C 0
+ATOM    122  OG1 THR A  21       3.080 -16.753   3.284  0.00  0.00           O 0
+ATOM    115    O GLY A  20       2.639 -14.184   2.572  0.00  0.00           O 0
+ATOM   2952  ND1 HIS A 394      -4.003 -17.504   3.109  0.00  0.00           N 0
+ATOM   2950   CG HIS A 394      -4.467 -17.498   4.406  0.00  0.00           C 0
+ATOM    121  CG2 THR A  21       3.524 -17.188   5.560  0.00  0.00           C 0
+TER
+END

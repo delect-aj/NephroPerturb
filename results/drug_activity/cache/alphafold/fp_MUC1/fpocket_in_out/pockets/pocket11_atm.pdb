@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0812
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8734
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6149
+HEADER 5  - Mean B-factor of pocket residues  : 0.2104
+HEADER 6  - Hydrophobicity Score              : 6.7143
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 224.8929
+HEADER 10 - Pocket volume (convex hull)       : 6.7465
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2105
+ATOM    838    O ALA A 121      64.899  39.862 -67.006  0.66  3.21           O 0
+ATOM    970    N PRO A 142      64.157  38.234 -62.959  0.00  0.00           N 0
+ATOM    963    O SER A 140      60.793  40.585 -63.042  0.82  3.21           O 0
+ATOM    831   CB SER A 120      60.431  41.139 -67.553  0.00  0.00           C 0
+ATOM    971   CA PRO A 142      64.523  36.968 -63.614  0.00  0.00           C 0
+ATOM    969    O ALA A 141      62.293  37.486 -61.941  0.59  7.50           O 0
+ATOM    962   CB SER A 140      58.121  39.727 -62.391  0.00  0.00           C 0
+ATOM    833   OG SER A 120      59.078  41.026 -67.155  0.69  8.57           O 0
+ATOM    679  CG1 VAL A  98      64.194  35.532 -68.591  0.00  0.00           C 0
+ATOM    984  OD2 ASP A 143      63.849  31.401 -64.006  0.78  9.64           O 0
+ATOM    983  OD1 ASP A 143      63.753  32.185 -61.923  0.57  3.21           O 0
+ATOM    977    N ASP A 143      65.514  34.772 -63.128  0.00  0.00           N 0
+ATOM    982   CG ASP A 143      64.353  31.935 -62.995  0.00  0.00           C 0
+ATOM    680  CG2 VAL A  98      65.246  33.389 -68.001  0.00  0.00           C 0
+ATOM    973   CB PRO A 142      65.352  37.391 -64.830  0.00  0.00           C 0
+TER
+END

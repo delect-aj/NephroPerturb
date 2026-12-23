@@ -15,12 +15,15 @@ export default function CompoundView({ id, onSelectCompound }: { id: string; onS
   const { fill } = useAgent();
   const [data, setData] = useState<any>(null);
   const [explain, setExplain] = useState<any>(null);
+  const [admetRes, setAdmetRes] = useState<any>(null);
+  const [admetBusy, setAdmetBusy] = useState(false);
   const [error, setError] = useState("");
 
   useEffect(() => {
     if (!id) return;
     setData(null);
     setExplain(null);
+    setAdmetRes(null);
     setError("");
     apiJson(`/api/v1/compound/${encodeURIComponent(id)}`)
       .then(setData)
@@ -29,6 +32,19 @@ export default function CompoundView({ id, onSelectCompound }: { id: string; onS
       .then(setExplain)
       .catch(() => {});
   }, [id]);
+
+  async function runAdmetAudit(cid: string) {
+    setAdmetBusy(true);
+    try {
+      const d = await apiJson("/api/v1/admet/audit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ compounds: [cid] }),
+      });
+      setAdmetRes(d?.records?.[0] || null);
+    } catch {}
+    setAdmetBusy(false);
+  }
 
   const moduleItems = useMemo(() => {
     if (!data?.functional_activity?.renal_modules) return [];
@@ -105,20 +121,89 @@ export default function CompoundView({ id, onSelectCompound }: { id: string; onS
             <div>{c.lipinski_violations ?? "—"}</div>
             <div>PAINS alerts</div>
             <div>{c.pains_alerts ?? "—"}</div>
-            <div>Kidney Shrinkage Weight (λ)</div>
-            <div>{c.kprl_lambda != null ? Number(c.kprl_lambda).toFixed(3) : "—"}</div>
             <div>Signatures merged</div>
             <div>{c.n_sigs ?? "—"}</div>
+            <div>Data Release</div>
+            <div className="mono small">{c.data_release || "L1000_Phase1_2"}</div>
           </div>
+          {data.genetic_causal && (
+            <div style={{ marginTop: 12, paddingTop: 10, borderTop: "1px solid var(--line)" }}>
+              <h2 style={{ marginBottom: 6 }}>Pure-Human Target Genetic Causality</h2>
+              <div className="kv">
+                <div>Genetic Causal Score</div>
+                <div>{Number(data.genetic_causal.genetic_causal_score || 0).toFixed(3)}</div>
+                <div>MoA / Risk Polarity</div>
+                <div>
+                  {data.genetic_causal.dir_concordance === 1 ? (
+                    <span className="badge green">Concordant</span>
+                  ) : data.genetic_causal.genetic_conflict_flag === 1 ? (
+                    <span className="badge red">Conflict Flag</span>
+                  ) : (
+                    <span className="badge grey">Neutral / Unmapped</span>
+                  )}
+                </div>
+                <div>Min Target gnomAD LOEUF</div>
+                <div>
+                  {data.genetic_causal.gnomad_loeuf_min != null
+                    ? Number(data.genetic_causal.gnomad_loeuf_min).toFixed(3)
+                    : "—"}
+                </div>
+                <div>Target Renal Specificity</div>
+                <div>{data.genetic_causal.tissue_specificity_class || "—"}</div>
+              </div>
+            </div>
+          )}
         </div>
 
         <div className="card">
-          <h2>Kidney safety & mechanism</h2>
+          <div className="row" style={{ marginBottom: 8 }}>
+            <h2 style={{ margin: 0 }}>Kidney safety &amp; T-DIKI v3 mechanism</h2>
+            <span className="spacer" />
+            <button
+              type="button"
+              className="ghost mini"
+              disabled={admetBusy}
+              onClick={() => runAdmetAudit(c.pert_id || label)}
+            >
+              {admetBusy ? "Auditing..." : "Run 41-ADMET Audit"}
+            </button>
+          </div>
           <div className="kv">
-            <div>Predicted Risk Probability (T-DIKI v2)</div>
+            <div>Predicted Risk Probability (T-DIKI v3)</div>
             <div>{Number(data.tdiki?.prob || 0).toFixed(3)}</div>
             <div>Chemical Structure Risk Score</div>
             <div>{data.tdiki?.struct != null ? Number(data.tdiki.struct).toFixed(3) : "—"}</div>
+            <div>3D Conformer / Transporter Score</div>
+            <div className="mono small">
+              3D: {explain?.tdiki_3d != null ? Number(explain.tdiki_3d).toFixed(3) : "—"} · Tr:{" "}
+              {explain?.tdiki_transporter != null ? Number(explain.tdiki_transporter).toFixed(3) : "—"}
+            </div>
+            <div>Applicability Domain / Conformal Unc.</div>
+            <div>
+              {(() => {
+                const inDom =
+                  explain?.applicability_domain?.in_domain ??
+                  (explain?.tdiki_in_domain != null ? Boolean(explain.tdiki_in_domain) : null);
+                const adSim = explain?.applicability_domain?.ad_sim ?? explain?.tdiki_ad_sim;
+                const uncert =
+                  explain?.tdiki_uncert ??
+                  explain?.uncertainty?.empirical_uncertainty ??
+                  explain?.conformal_uncertainty;
+                return (
+                  <>
+                    {inDom != null ? (
+                      <span className={`badge ${inDom ? "green" : "amber"}`}>
+                        {inDom ? "In-Domain" : "Out-of-Domain"}
+                      </span>
+                    ) : "—"}{" "}
+                    <span className="small muted mono">
+                      {adSim != null ? `sim=${Number(adSim).toFixed(3)}` : ""}
+                      {uncert != null ? ` · u=${Number(uncert).toFixed(3)}` : ""}
+                    </span>
+                  </>
+                );
+              })()}
+            </div>
             <div>Renal Epithelial Transcriptomic Risk</div>
             <div>
               {data.tdiki?.tx != null
@@ -134,9 +219,83 @@ export default function CompoundView({ id, onSelectCompound }: { id: string; onS
               <DirilBadge value={data.tdiki?.diril_label} />
             </div>
           </div>
+
+          {admetRes && (
+            <div style={{ marginTop: 10, padding: "8px 10px", borderRadius: 8, border: "1px solid var(--line)", background: "var(--panel-soft)" }}>
+              <div className="row" style={{ gap: 6, marginBottom: 4 }}>
+                <strong className="small">41-ADMET Systemic Verdict:</strong>
+                <span className={`badge ${admetRes.admet_verdict === "Clean" ? "green" : admetRes.admet_verdict === "Caution" ? "amber" : "red"}`}>
+                  {admetRes.admet_verdict}
+                </span>
+                <span className="small muted mono">{admetRes.source}</span>
+              </div>
+              {admetRes.summary_metrics && (
+                <div className="small mono muted">
+                  hERG={admetRes.summary_metrics.hERG ?? "—"} · DILI={admetRes.summary_metrics.DILI ?? "—"} · AMES={admetRes.summary_metrics.AMES ?? "—"} · CYP3A4={admetRes.summary_metrics.CYP3A4 ?? "—"}
+                </div>
+              )}
+              {admetRes.red_flags?.length > 0 && (
+                <div className="small" style={{ color: "var(--bad)", marginTop: 3 }}>
+                  Flags: {admetRes.red_flags.join(" · ")}
+                </div>
+              )}
+            </div>
+          )}
+
+          {(() => {
+            const trMap = explain?.transporter_activity_clues || explain?.transporters || {};
+            const entries = Object.entries(trMap).filter(([, v]) => typeof v === "number");
+            if (!entries.length) return null;
+            return (
+              <div style={{ marginTop: 12 }}>
+                <h2>Renal Transporter Clues (pH 7.4 → 6.0)</h2>
+                <div className="grid cols-3" style={{ gap: 6 }}>
+                  {entries.map(([k, v]: [string, any]) => (
+                    <div key={k} className="fact-tile">
+                      <div className="small muted mono">{k}</div>
+                      <div className="mono" style={{ fontWeight: 700, fontSize: 12.5 }}>{Number(v).toFixed(3)}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
+
+          {explain?.ionization_3d_profile && Object.keys(explain.ionization_3d_profile).length > 0 && (
+            <div style={{ marginTop: 10 }}>
+              <div className="small muted" style={{ marginBottom: 4 }}>3D Conformational &amp; Ionization Profile (pH 7.4 → 6.0)</div>
+              <div className="chip-row">
+                {Object.entries(explain.ionization_3d_profile).map(([k, v]: [string, any]) => (
+                  <span key={k} className="badge grey mono">{k}={v}</span>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {(() => {
+            const alerts: any[] = Array.isArray(explain?.nephro_smarts_alerts)
+              ? explain.nephro_smarts_alerts
+              : Array.isArray(explain?.alerts)
+                ? explain.alerts
+                : Array.isArray(explain?.alerts?.nephro_smarts_alerts)
+                  ? explain.alerts.nephro_smarts_alerts
+                  : [];
+            if (!alerts.length) return null;
+            return (
+              <div style={{ marginTop: 10 }}>
+                <div className="small muted" style={{ marginBottom: 4 }}>NEPHRO_SMARTS Alerts</div>
+                <div className="chip-row">
+                  {alerts.map((a: any, i: number) => (
+                    <span key={i} className="badge red">{typeof a === "string" ? a : a.name || a.alert || JSON.stringify(a)}</span>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
+
           {explain?.contributions?.length ? (
             <>
-              <h2 style={{ marginTop: 16 }}>T-DIKI attribution (structure contributions)</h2>
+              <h2 style={{ marginTop: 16 }}>T-DIKI v3 attribution (structure contributions)</h2>
               <table>
                 <thead>
                   <tr>
@@ -186,7 +345,7 @@ export default function CompoundView({ id, onSelectCompound }: { id: string; onS
 
       <div className="grid cols-2" style={{ marginTop: 16 }}>
         <div className="card">
-          <h2>Top up / down genes (K-PRL)</h2>
+          <h2>Top up / down genes</h2>
           <div className="grid cols-2">
             <table>
               <thead>

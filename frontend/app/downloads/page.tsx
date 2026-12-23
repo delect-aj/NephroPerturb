@@ -30,18 +30,22 @@ export default function DownloadsPage() {
       )}
       <div className="split-aside">
         <div className="card">
-          <h2>Release &amp; Provenance</h2>
+          <h2>Release &amp; Pure-Human Attribution</h2>
           <div className="kv">
             <div>Matrix version</div>
-            <div>kprl-2026.11</div>
+            <div>lincs2020-direct-cell (Pure Homo sapiens 9606)</div>
             <div>LINCS sources</div>
-            <div>GSE92742 + GSE70138</div>
+            <div>GSE92742 + GSE70138 + LINCS 2020 + ChemPert</div>
             <div>Gene space</div>
-            <div>12,328 (978 LM / 10,174 BING)</div>
-            <div>Compounds</div>
-            <div>21,299 (9,888 IK-14 scaffolds)</div>
-            <div>Citation</div>
-            <div>NephroPerturb, 2026</div>
+            <div>19,528 HGNC human (12,328 L1000 / 10,174 BING)</div>
+            <div>Genetics &amp; Networks</div>
+            <div>Open Targets v25 + Susztak Kidney Biobank + gnomAD + HumanBase</div>
+            <div>Single-Cell Atlases</div>
+            <div>KPMP (Nature 2023) + Humphreys DKD + Obstructive Nephropathy</div>
+            <div>Open Licenses</div>
+            <div className="small">
+              HPA v26.0 (CC BY-SA 3.0) · HumanBase / Open Targets / ChEMBL / CZ CELLxGENE (CC BY 4.0) · Broad LINCS / GTEx v10 / ChemPert / Susztak Biobank
+            </div>
           </div>
         </div>
 

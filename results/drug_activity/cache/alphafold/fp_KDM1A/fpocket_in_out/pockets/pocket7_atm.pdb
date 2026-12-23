@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.0316
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.8214
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5198
+HEADER 5  - Mean B-factor of pocket residues  : 0.9655
+HEADER 6  - Hydrophobicity Score              : 1.6250
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 299.6251
+HEADER 10 - Pocket volume (convex hull)       : 15.6765
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5238
+ATOM   1336  NH2 ARG A 187      15.068 -11.533   0.920  0.00  0.00           N 0
+ATOM   1315  CD2 HIS A 185      20.452  -6.094   2.790  0.00  0.00           C 0
+ATOM   1305   CB PRO A 184      17.249  -8.283  -1.417  0.00  0.00           C 0
+ATOM   1303   CA PRO A 184      17.543  -6.797  -1.271  0.00  0.00           C 0
+ATOM   1325  OD1 ASP A 186      20.104  -9.673   0.908  0.66  2.14           O 0
+ATOM   1318  NE2 HIS A 185      21.003  -6.747   3.887  0.00  0.00           N 0
+ATOM   1260   CB PHE A 179      16.447  -0.379   2.276  0.00  0.00           C 0
+ATOM   1298    O LEU A 183      17.039  -4.105  -1.450  0.53  4.29           O 0
+ATOM   1257    N PHE A 179      17.543  -0.736   0.122  0.00  0.00           N 0
+ATOM   1264  CD2 PHE A 179      14.279  -1.106   3.348  0.00  0.00           C 0
+ATOM   1215   CG PRO A 171      17.646  -0.874   6.435  0.00  0.00           C 0
+ATOM   1258   CA PHE A 179      16.235  -0.627   0.775  0.00  0.00           C 0
+ATOM   1238    O GLU A 175      19.978  -0.733   1.793  0.67  1.07           O 0
+ATOM   1309    N HIS A 185      19.653  -5.948  -0.373  0.00  0.00           N 0
+ATOM   1312   CB HIS A 185      21.333  -4.647   0.859  0.00  0.00           C 0
+ATOM   1213   CB PRO A 171      19.008  -0.243   6.150  0.00  0.00           C 0
+ATOM   1242  OE2 GLU A 175      23.222  -3.268   6.124  0.00  0.00           O 0
+ATOM   1237   CB GLU A 175      22.430  -1.847   3.848  0.00  0.00           C 0
+TER
+END

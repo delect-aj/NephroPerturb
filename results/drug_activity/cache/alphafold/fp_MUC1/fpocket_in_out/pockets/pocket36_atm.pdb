@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    36:
+HEADER 0  - Pocket Score                      : -0.1797
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.9634
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5165
+HEADER 5  - Mean B-factor of pocket residues  : 0.2715
+HEADER 6  - Hydrophobicity Score              : -4.4444
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 2.5556
+HEADER 9  - Pocket volume (Monte Carlo)       : 253.7502
+HEADER 10 - Pocket volume (convex hull)       : 19.2861
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 11.0000
+HEADER 13 - Number of apolar alpha sphere     :    12
+HEADER 14 - Proportion of apolar alpha sphere : 0.5455
+ATOM   1034    C THR A 151      72.068  40.932 -51.504  0.00  0.00           C 0
+ATOM   1030    O SER A 150      74.131  37.635 -51.195  0.53  1.07           O 0
+ATOM   1039    N ALA A 152      70.802  40.511 -51.438  0.63  4.37           N 0
+ATOM   1029   CB SER A 150      75.509  38.126 -53.938  0.00  0.00           C 0
+ATOM   1006   CB PRO A 146      73.160  35.322 -55.461  0.00  0.00           C 0
+ATOM    876   CG PRO A 126      74.100  39.197 -60.288  0.00  0.00           C 0
+ATOM   1031   OG SER A 150      76.581  38.211 -54.862  0.79  3.21           O 0
+ATOM   1008   CG PRO A 146      71.652  35.205 -55.665  0.00  0.00           C 0
+ATOM   1036    O THR A 151      72.418  41.858 -52.234  0.81  4.29           O 0
+ATOM   1042   CB ALA A 152      68.666  40.091 -52.541  0.00  0.00           C 0
+ATOM    910   CB ALA A 132      71.090  44.649 -57.644  0.00  0.00           C 0
+ATOM   1040   CA ALA A 152      69.694  41.159 -52.147  0.00  0.00           C 0
+ATOM    898    O SER A 130      76.396  42.368 -55.977  0.68  2.14           O 0
+ATOM    907    N ALA A 132      73.085  45.209 -56.361  0.71  2.19           N 0
+ATOM    991  OG1 THR A 144      68.810  36.714 -59.186  0.39  9.64           O 0
+ATOM    988   CB THR A 144      69.610  36.431 -60.307  0.00  0.00           C 0
+ATOM    990  CG2 THR A 144      69.350  37.514 -61.351  0.00  0.00           C 0
+ATOM   1050   CD PRO A 153      68.649  43.699 -53.331  0.00  0.00           C 0
+TER
+END

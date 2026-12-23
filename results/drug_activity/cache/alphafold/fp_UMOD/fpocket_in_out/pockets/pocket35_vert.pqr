@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    35:
+HEADER 0  - Pocket Score                      : -0.1054
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9481
+HEADER 4  - Mean alpha-sphere SA              : 0.6470
+HEADER 5  - Mean B-factor                     : 0.6441
+HEADER 6  - Hydrophobicity Score              : 30.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 4.6667
+HEADER 9  - Real volume (approximation)       : 195.3157
+HEADER 10 - Charge Score                      :     0
+HEADER 11 - Local hydrophobic density Score   : 0.0000
+HEADER 12 - Number of apolar alpha sphere     :     1
+HEADER 13 - Proportion of apolar alpha sphere : 0.0625
+ATOM      1    O STP    35      58.414  72.574 -24.518    0.00     4.31
+ATOM      2    O STP    35      58.864  71.906 -24.797    0.00     3.81
+ATOM      3    O STP    35      57.168  71.908 -23.216    0.00     4.41
+ATOM      4    O STP    35      57.291  71.977 -23.180    0.00     4.50
+ATOM      5    O STP    35      57.012  71.756 -23.316    0.00     4.26
+ATOM      6    O STP    35      57.561  72.032 -23.089    0.00     4.63
+ATOM      7    O STP    35      59.767  70.124 -24.595    0.00     3.47
+ATOM      8    O STP    35      59.776  70.135 -24.396    0.00     3.59
+ATOM      9    O STP    35      59.777  70.134 -24.396    0.00     3.59
+ATOM     10    O STP    35      59.776  70.135 -24.398    0.00     3.59
+ATOM     11    O STP    35      59.755  70.041 -24.094    0.00     3.74
+ATOM     12    C STP    35      59.080  70.169 -23.632    0.00     3.70
+ATOM     13    O STP    35      60.196  69.844 -23.952    0.00     3.58
+ATOM     14    O STP    35      59.310  70.570 -23.518    0.00     4.05
+ATOM     15    O STP    35      59.273  70.530 -23.521    0.00     4.01
+ATOM     16    O STP    35      59.853  70.502 -22.964    0.00     3.93
+TER
+END

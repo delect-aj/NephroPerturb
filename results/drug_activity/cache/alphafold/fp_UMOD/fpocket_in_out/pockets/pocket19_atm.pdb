@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : 0.0168
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7750
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5256
+HEADER 5  - Mean B-factor of pocket residues  : 0.7450
+HEADER 6  - Hydrophobicity Score              : 21.8571
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 135.2313
+HEADER 10 - Pocket volume (convex hull)       : 1.6706
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2353
+ATOM    372    N CYS A  50      56.734  62.945 -30.494  0.68  5.47           N 0
+ATOM    362    O THR A  48      58.435  66.936 -30.110  0.62  5.36           O 0
+ATOM    214    N ALA A  29      55.595  68.936 -32.967  0.60  1.09           N 0
+ATOM    217   CB ALA A  29      54.552  67.606 -31.212  0.00  0.00           C 0
+ATOM    203    O SER A  27      56.881  67.405 -36.308  0.00  0.00           O 0
+ATOM    376    O CYS A  50      56.730  60.871 -32.388  0.48  6.43           O 0
+ATOM    370  CG2 THR A  49      61.104  64.401 -30.539  0.00  0.00           C 0
+ATOM    366   CA THR A  49      58.702  64.168 -29.754  0.00  0.00           C 0
+ATOM    368   CB THR A  49      60.072  63.482 -29.887  0.00  0.00           C 0
+ATOM    375   CB CYS A  50      54.399  62.480 -31.075  0.00  0.00           C 0
+ATOM    452   CG LEU A  61      52.048  65.195 -34.645  0.00  0.00           C 0
+ATOM    377   SG CYS A  50      53.765  64.041 -30.400  0.00  0.00           S 0
+ATOM    439    O ASP A  59      54.933  61.865 -35.459  0.00  0.00           O 0
+TER
+END

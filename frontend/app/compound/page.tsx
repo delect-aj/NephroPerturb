@@ -35,7 +35,7 @@ export default function CompoundIndexPage() {
         <h1>Compound Explorer</h1>
       </div>
       <div className="sub">
-        2D structure, K-PRL signature, T-DIKI v2 risk attribution, and scaffold siblings.
+        2D structure, perturbation signature, T-DIKI v3 3D/transporter attribution, 41-ADMET audit, and scaffold siblings.
       </div>
       <div className="card" style={{ marginBottom: 14 }}>
         <div className="row">

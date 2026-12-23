@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : -0.0149
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.0170
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6152
+HEADER 5  - Mean B-factor of pocket residues  : 0.8280
+HEADER 6  - Hydrophobicity Score              : 24.3333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 233.7651
+HEADER 10 - Pocket volume (convex hull)       : 5.1391
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM    592  CG2 VAL A  79       3.723  -4.115 -13.547  0.00  0.00           C 0
+ATOM   2154  CD1 ILE A 279       3.864  -4.929  -9.514  0.00  0.00           C 0
+ATOM    621  ND2 ASN A  83      -0.894  -6.541 -10.648  0.38  8.75           N 0
+ATOM    581    O LYS A  78       2.032  -7.039 -15.547  0.00  0.00           O 0
+ATOM   2123  CD1 LEU A 275       1.283  -8.178  -8.307  0.00  0.00           C 0
+ATOM   2152  CG1 ILE A 279       5.073  -5.828  -9.816  0.00  0.00           C 0
+ATOM    546   OH TYR A  74       6.899  -7.197 -13.426  0.00  0.00           O 0
+ATOM   2175  OD2 ASP A 282       8.537  -9.738 -13.123  0.00  0.00           O 0
+ATOM   2118   CA LEU A 275       3.181  -8.427  -5.663  0.00  0.00           C 0
+ATOM   2144   CA GLY A 278       7.712  -9.502  -7.285  0.00  0.00           C 0
+ATOM   2112    O GLN A 274       5.243 -10.029  -4.671  0.47  3.21           O 0
+ATOM   2121    O LEU A 275       5.034  -7.433  -6.811  0.00  0.00           O 0
+ATOM   2147    N ILE A 279       7.293  -7.445  -8.540  0.00  0.00           N 0
+ATOM   2145    C GLY A 278       8.090  -8.506  -8.382  0.00  0.00           C 0
+TER
+END

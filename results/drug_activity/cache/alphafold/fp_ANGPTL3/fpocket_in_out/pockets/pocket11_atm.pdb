@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    11:
+HEADER 0  - Pocket Score                      : 0.0061
+HEADER 1  - Drug Score                        : 0.0167
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9151
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6473
+HEADER 5  - Mean B-factor of pocket residues  : 0.9501
+HEADER 6  - Hydrophobicity Score              : 53.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.8000
+HEADER 9  - Pocket volume (Monte Carlo)       : 196.8003
+HEADER 10 - Pocket volume (convex hull)       : 2.0007
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 12.5714
+HEADER 13 - Number of apolar alpha sphere     :    14
+HEADER 14 - Proportion of apolar alpha sphere : 0.8750
+ATOM    476    O VAL A  61      17.162  30.034 -44.295  0.57  1.07           O 0
+ATOM    534  CD1 ILE A  68      10.358  29.459 -43.784  0.00  0.00           C 0
+ATOM    477  CG1 VAL A  61      18.011  29.126 -47.291  0.00  0.00           C 0
+ATOM    508   CB LYS A  65      15.825  27.516 -42.662  0.00  0.00           C 0
+ATOM    505    N LYS A  65      14.941  29.799 -42.457  0.48  1.09           N 0
+ATOM    506   CA LYS A  65      14.711  28.395 -42.069  0.00  0.00           C 0
+ATOM    503  CG2 THR A  64      12.745  32.445 -44.323  0.00  0.00           C 0
+ATOM    510   CG LYS A  65      15.605  26.020 -42.384  0.00  0.00           C 0
+ATOM    533  CG2 ILE A  68       9.392  27.280 -41.772  0.00  0.00           C 0
+ATOM    473   CA VAL A  61      18.039  31.382 -46.069  0.00  0.00           C 0
+ATOM    478  CG2 VAL A  61      18.103  31.216 -48.594  0.00  0.00           C 0
+ATOM    469  CE1 PHE A  60      15.238  35.832 -47.258  0.00  0.00           C 0
+ATOM    467  CD1 PHE A  60      16.599  35.484 -47.192  0.00  0.00           C 0
+ATOM    501   CB THR A  64      14.219  32.561 -43.945  0.00  0.00           C 0
+ATOM    504  OG1 THR A  64      14.588  33.888 -44.215  0.89  3.21           O 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    53:
+HEADER 0  - Pocket Score                      : 0.0414
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8044
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6068
+HEADER 5  - Mean B-factor of pocket residues  : 0.7810
+HEADER 6  - Hydrophobicity Score              : 22.4286
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 106.0399
+HEADER 10 - Pocket volume (convex hull)       : 0.8077
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2941
+ATOM   4947    N VAL A 653     -10.301  25.603 -31.360  0.00  0.00           N 0
+ATOM   4933    O GLU A 651     -10.852  24.606 -34.353  0.00  0.00           O 0
+ATOM   5066   OG SER A 669      -3.122  23.881 -34.731  0.00  0.00           O 0
+ATOM   4953  CG2 VAL A 653     -10.464  22.755 -30.495  0.00  0.00           C 0
+ATOM   4939   CA GLN A 652      -9.696  26.947 -33.321  0.00  0.00           C 0
+ATOM   4946  OE1 GLN A 652      -6.350  27.859 -32.065  0.55  2.14           O 0
+ATOM   4945  NE2 GLN A 652      -7.546  27.154 -30.361  0.00  0.00           N 0
+ATOM   4921    O LEU A 649      -6.624  26.017 -37.324  0.74  7.50           O 0
+ATOM   5061    N SER A 669      -3.159  26.439 -33.295  0.00  0.00           N 0
+ATOM   5056    C VAL A 668      -2.771  25.879 -32.154  0.00  0.00           C 0
+ATOM   5064   CB SER A 669      -3.314  25.130 -35.365  0.00  0.00           C 0
+ATOM   5050   CB PRO A 667      -5.293  22.801 -29.037  0.00  0.00           C 0
+ATOM   5055   CA VAL A 668      -3.384  26.420 -30.866  0.00  0.00           C 0
+ATOM   5049    C PRO A 667      -4.444  25.183 -29.029  0.00  0.00           C 0
+ATOM   5054    N VAL A 668      -3.417  25.361 -29.855  0.00  0.00           N 0
+ATOM   5052   CG PRO A 667      -6.719  23.068 -28.560  0.00  0.00           C 0
+TER
+END

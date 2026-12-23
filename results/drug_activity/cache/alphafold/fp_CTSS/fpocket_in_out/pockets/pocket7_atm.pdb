@@ -1,0 +1,49 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     7:
+HEADER 0  - Pocket Score                      : 0.0649
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    30
+HEADER 3  - Mean alpha-sphere radius          : 3.9713
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6195
+HEADER 5  - Mean B-factor of pocket residues  : 0.9778
+HEADER 6  - Hydrophobicity Score              : 28.0000
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 425.8400
+HEADER 10 - Pocket volume (convex hull)       : 41.2512
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM    662  ND1 HIS A  79       3.687  10.338  -8.363  0.00  0.00           N 0
+ATOM   1092  CE2 TYR A 132       4.470   9.932  -3.266  0.00  0.00           C 0
+ATOM    660   CG HIS A  79       5.054  10.454  -8.210  0.00  0.00           C 0
+ATOM   2410  ND2 ASN A 303       2.832  15.435  -7.890  0.51  5.47           N 0
+ATOM    286  CD1 TYR A  35       5.904  14.448 -10.642  0.00  0.00           C 0
+ATOM    284    O TYR A  35       9.759  15.197  -7.871  0.00  0.00           O 0
+ATOM    281   CA TYR A  35       8.582  15.892  -9.840  0.00  0.00           C 0
+ATOM    277    O THR A  34       7.281  18.338 -10.260  0.36  6.43           O 0
+ATOM    282    C TYR A  35       9.666  16.038  -8.763  0.00  0.00           C 0
+ATOM   2411  OD1 ASN A 303       0.902  15.962  -8.746  0.77  7.50           O 0
+ATOM   2401  ND1 HIS A 302      -2.767  15.452  -3.086  0.00  0.00           N 0
+ATOM   2397   CB HIS A 302      -2.716  15.081  -5.643  0.00  0.00           C 0
+ATOM   2409   CG ASN A 303       1.710  15.098  -8.478  0.00  0.00           C 0
+ATOM   2380    O TRP A 300       1.216   9.554  -5.152  0.00  0.00           O 0
+ATOM   2407   CB ASN A 303       1.500  13.634  -8.814  0.00  0.00           C 0
+ATOM    663  CE1 HIS A  79       3.243   9.457  -7.454  0.00  0.00           C 0
+ATOM    658   CB HIS A  79       5.987  11.290  -9.047  0.00  0.00           C 0
+ATOM   1093   OH TYR A 132       6.837   9.649  -3.465  0.00  0.00           O 0
+ATOM    661  CD2 HIS A  79       5.416   9.627  -7.179  0.00  0.00           C 0
+ATOM   2404    N ASN A 303      -0.615  13.360  -7.620  0.00  0.00           N 0
+ATOM   2391   CA GLY A 301      -0.348  11.359  -3.699  0.00  0.00           C 0
+ATOM   1094   CZ TYR A 132       5.766  10.048  -2.731  0.00  0.00           C 0
+ATOM   1091  CE1 TYR A 132       5.942  10.576  -1.432  0.00  0.00           C 0
+ATOM   2394    N HIS A 302      -1.539  13.045  -4.979  0.00  0.00           N 0
+ATOM   1090  CD2 TYR A 132       3.363  10.365  -2.520  0.00  0.00           C 0
+ATOM   1088   CG TYR A 132       3.530  10.884  -1.228  0.00  0.00           C 0
+ATOM   1086   CB TYR A 132       2.311  11.322  -0.443  0.00  0.00           C 0
+TER
+END

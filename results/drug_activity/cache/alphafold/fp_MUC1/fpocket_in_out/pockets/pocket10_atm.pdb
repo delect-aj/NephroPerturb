@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.0770
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9394
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7458
+HEADER 5  - Mean B-factor of pocket residues  : 0.0529
+HEADER 6  - Hydrophobicity Score              : 3.8000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 297.4418
+HEADER 10 - Pocket volume (convex hull)       : 8.4277
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   6793  NE2 HIS A1019     -37.533  46.089  22.181  0.54  5.47           N 0
+ATOM   6784    N HIS A1019     -34.666  42.316  22.825  0.61  4.37           N 0
+ATOM   6778    O HIS A1018     -34.026  41.993  24.890  0.00  0.00           O 0
+ATOM   6792  CE1 HIS A1019     -38.198  45.204  21.424  0.00  0.00           C 0
+ATOM   6768   CA THR A1017     -34.286  46.183  26.998  0.00  0.00           C 0
+ATOM   6772  CG2 THR A1017     -34.770  47.994  25.234  0.00  0.00           C 0
+ATOM   6766   OG SER A1016     -36.680  48.555  28.188  0.29  4.29           O 0
+ATOM   6776    C HIS A1018     -33.939  42.694  23.892  0.00  0.00           C 0
+ATOM   6790  CD2 HIS A1019     -36.185  45.735  22.114  0.00  0.00           C 0
+ATOM   6774    N HIS A1018     -33.682  45.005  24.892  0.67  1.09           N 0
+ATOM   6769    C THR A1017     -33.522  45.078  26.226  0.00  0.00           C 0
+ATOM   6761    N SER A1016     -36.802  45.796  30.578  0.69  3.28           N 0
+ATOM   6762   CA SER A1016     -36.172  46.608  29.519  0.00  0.00           C 0
+ATOM   6767    N THR A1017     -33.935  46.130  28.438  0.58  3.28           N 0
+ATOM   6771    O THR A1017     -32.746  44.359  26.844  0.00  0.00           O 0
+ATOM   6759    O SER A1015     -36.487  44.772  32.484  0.00  0.00           O 0
+ATOM   6765    O SER A1016     -34.027  46.565  30.588  0.00  0.00           O 0
+ATOM   6763    C SER A1016     -34.639  46.438  29.533  0.00  0.00           C 0
+TER
+END

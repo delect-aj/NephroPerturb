@@ -1,0 +1,7 @@
+mode,pure_dna_prob,calibrated_prob,gl_risk_tau
+"Pure DNA Only
+(has_demo = 0)",0.61685,0.61685,92.86
+"DNA + Low-Risk Demo
+(Age 27, BMI 20)",0.61685,0.25741,92.86
+"DNA + High-Risk Demo
+(Age 72, BMI 35)",0.61685,0.92586,92.86

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    36:
+HEADER 0  - Pocket Score                      : -0.0793
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8074
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5184
+HEADER 5  - Mean B-factor of pocket residues  : 0.9825
+HEADER 6  - Hydrophobicity Score              : 0.4000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 234.4247
+HEADER 10 - Pocket volume (convex hull)       : 4.7936
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   3963   CB SER A 517     -21.887 -10.806  26.438  0.00  0.00           C 0
+ATOM   3207   CG GLU A 426     -20.802 -18.280  25.768  0.00  0.00           C 0
+ATOM   3965   OG SER A 517     -20.590 -10.597  26.966  0.00  0.00           O 0
+ATOM   3960    N SER A 517     -22.549 -12.107  28.429  0.00  0.00           N 0
+ATOM   3205   CB GLU A 426     -22.214 -17.944  26.265  0.00  0.00           C 0
+ATOM   3179   CA VAL A 423     -23.060 -15.359  22.651  0.00  0.00           C 0
+ATOM   3184  CG2 VAL A 423     -21.943 -13.139  22.214  0.00  0.00           C 0
+ATOM   3174  CD2 HIS A 422     -18.240 -17.061  22.011  0.00  0.00           C 0
+ATOM   3177  NE2 HIS A 422     -17.714 -17.689  23.142  0.00  0.00           N 0
+ATOM   3183  CG1 VAL A 423     -24.144 -13.144  23.333  0.00  0.00           C 0
+ATOM   3964    O SER A 517     -24.659 -12.193  26.462  0.81  1.07           O 0
+ATOM   3182    O VAL A 423     -24.656 -16.260  24.206  0.00  0.00           O 0
+ATOM   3956   CB PRO A 516     -22.887 -15.070  29.311  0.00  0.00           C 0
+ATOM   3954   CA PRO A 516     -22.860 -13.804  30.176  0.00  0.00           C 0
+ATOM   3210  OE2 GLU A 426     -19.899 -18.860  27.910  0.00  0.00           O 0
+TER
+END

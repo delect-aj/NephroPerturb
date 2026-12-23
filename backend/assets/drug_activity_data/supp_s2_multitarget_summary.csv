@@ -1,0 +1,5 @@
+target,pdb_id,cohort,direction,redock_rmsd,n_screened,n_tier1,n_tier2,n_tier3,n_tier4_disqualified,n_references,top_lead,top_lead_vina,top_lead_le,top_lead_tdiki,top_lead_verdict
+TGFBR1,3TZM,Human_KPMP_MYOF_FIB,inhibit,1.106,79,0,70,1,8,2,beclomethasone-dipropionate,-6.716,0.1866,0.09041,tradeoff_candidate
+NR3C2,2AA2,DKD_tub,inhibit,0.282,92,4,50,29,9,3,VAMOROLONE,-10.291,0.3958,0.09885,pk_or_potency_preferred_candidate
+PPARA,2P54,Human_KPMP_DKD_PT,enhance,0.894,95,19,64,9,3,3,MK-0767,-9.618,0.3206,0.36962,tradeoff_candidate
+JAK2,3KRR,ERCB_LN_glom,inhibit,1.257,97,23,68,1,5,3,PEFICITINIB,-9.301,0.3875,0.31117,tradeoff_candidate

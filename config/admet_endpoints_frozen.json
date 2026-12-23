@@ -1,0 +1,474 @@
+{
+  "tool": "admet-ai",
+  "version": "2.0.1",
+  "license": "MIT",
+  "python_bin": "/public/home/dongb/miniforge3/envs/nephro_admet/bin/python",
+  "n_admet_endpoints": 41,
+  "n_physchem_endpoints": 11,
+  "admet_endpoints": [
+    {
+      "id": "HIA_Hou",
+      "name": "Human Intestinal Absorption",
+      "category": "Absorption",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "higher_is_better"
+    },
+    {
+      "id": "Bioavailability_Ma",
+      "name": "Oral Bioavailability",
+      "category": "Absorption",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "higher_is_better"
+    },
+    {
+      "id": "Solubility_AqSolDB",
+      "name": "Aqueous Solubility",
+      "category": "Absorption",
+      "task_type": "regression",
+      "units": "log(mol/L)",
+      "species": "-",
+      "favorable_direction": "higher_is_better"
+    },
+    {
+      "id": "Lipophilicity_AstraZeneca",
+      "name": "Lipophilicity",
+      "category": "Absorption",
+      "task_type": "regression",
+      "units": "log-ratio",
+      "species": "-",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "HydrationFreeEnergy_FreeSolv",
+      "name": "Hydration Free Energy",
+      "category": "Absorption",
+      "task_type": "regression",
+      "units": "kcal/mol",
+      "species": "-",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "Caco2_Wang",
+      "name": "Cell Effective Permeability",
+      "category": "Absorption",
+      "task_type": "regression",
+      "units": "log(10^-6 cm/s)",
+      "species": "human",
+      "favorable_direction": "higher_is_better"
+    },
+    {
+      "id": "PAMPA_NCATS",
+      "name": "PAMPA Permeability",
+      "category": "Absorption",
+      "task_type": "classification",
+      "units": "-",
+      "species": "artificial membrane",
+      "favorable_direction": "higher_is_better"
+    },
+    {
+      "id": "Pgp_Broccatelli",
+      "name": "P-glycoprotein Inhibition",
+      "category": "Absorption",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human pgp / mouse cells",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "BBB_Martins",
+      "name": "Blood-Brain Barrier Penetration",
+      "category": "Distribution",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "PPBR_AZ",
+      "name": "Plasma Protein Binding Rate",
+      "category": "Distribution",
+      "task_type": "regression",
+      "units": "%",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "VDss_Lombardo",
+      "name": "Volume of Distribution at Steady State",
+      "category": "Distribution",
+      "task_type": "regression",
+      "units": "L/kg",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "Half_Life_Obach",
+      "name": "Half Life",
+      "category": "Excretion",
+      "task_type": "regression",
+      "units": "hr",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "Clearance_Hepatocyte_AZ",
+      "name": "Drug Clearance (Hepatocyte)",
+      "category": "Excretion",
+      "task_type": "regression",
+      "units": "uL/min/10^6 cells",
+      "species": "human & rat",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "Clearance_Microsome_AZ",
+      "name": "Drug Clearance (Microsome)",
+      "category": "Excretion",
+      "task_type": "regression",
+      "units": "uL/min/mg",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "CYP1A2_Veith",
+      "name": "CYP1A2 Inhibition",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "CYP2C19_Veith",
+      "name": "CYP2C19 Inhibition",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "CYP2C9_Veith",
+      "name": "CYP2C9 Inhibition",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "CYP2D6_Veith",
+      "name": "CYP2D6 Inhibition",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "CYP3A4_Veith",
+      "name": "CYP3A4 Inhibition",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "CYP2C9_Substrate_CarbonMangels",
+      "name": "CYP2C9 Substrate",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "CYP2D6_Substrate_CarbonMangels",
+      "name": "CYP2D6 Substrate",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "CYP3A4_Substrate_CarbonMangels",
+      "name": "CYP3A4 Substrate",
+      "category": "Metabolism",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "hERG",
+      "name": "hERG Blocking",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "ClinTox",
+      "name": "Clinical Toxicity",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "AMES",
+      "name": "Mutagenicity",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "salmonella typhimurium",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "DILI",
+      "name": "Drug Induced Liver Injury",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "Carcinogens_Lagunin",
+      "name": "Carcinogenicity",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "rodent",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "LD50_Zhu",
+      "name": "Acute Toxicity LD50",
+      "category": "Toxicity",
+      "task_type": "regression",
+      "units": "log(1/(mol/kg))",
+      "species": "rat",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "Skin_Reaction",
+      "name": "Skin Reaction",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "mouse",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-AR",
+      "name": "Androgen Receptor (Full Length)",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-AR-LBD",
+      "name": "Androgen Receptor (Ligand Binding Domain)",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-AhR",
+      "name": "Aryl Hydrocarbon Receptor",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-Aromatase",
+      "name": "Aromatase",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-ER",
+      "name": "Estrogen Receptor (Full Length)",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-ER-LBD",
+      "name": "Estrogen Receptor (Ligand Binding Domain)",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "NR-PPAR-gamma",
+      "name": "Peroxisome Proliferator-Activated Receptor Gamma",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "context_dependent"
+    },
+    {
+      "id": "SR-ARE",
+      "name": "Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "SR-ATAD5",
+      "name": "ATPase Family AAA Domain-Containing Protein 5 (ATAD5)",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "SR-HSE",
+      "name": "Heat Shock Factor Response Element",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "SR-MMP",
+      "name": "Mitochondrial Membrane Potential",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    },
+    {
+      "id": "SR-p53",
+      "name": "Tumor Protein p53",
+      "category": "Toxicity",
+      "task_type": "classification",
+      "units": "-",
+      "species": "human",
+      "favorable_direction": "lower_is_better"
+    }
+  ],
+  "physchem_endpoints": [
+    {
+      "id": "molecular_weight",
+      "name": "Molecular Weight",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "Dalton",
+      "species": "-"
+    },
+    {
+      "id": "logP",
+      "name": "LogP",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "log-ratio",
+      "species": "-"
+    },
+    {
+      "id": "hydrogen_bond_acceptors",
+      "name": "Hydrogen Bond Acceptors",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "#",
+      "species": "-"
+    },
+    {
+      "id": "hydrogen_bond_donors",
+      "name": "Hydrogen Bond Donors",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "#",
+      "species": "-"
+    },
+    {
+      "id": "Lipinski",
+      "name": "Lipinski Rule of 5",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "# of 4",
+      "species": "-"
+    },
+    {
+      "id": "QED",
+      "name": "Quantitative Estimate of Druglikeness (QED)",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "-",
+      "species": "-"
+    },
+    {
+      "id": "stereo_centers",
+      "name": "Stereo Centers",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "#",
+      "species": "-"
+    },
+    {
+      "id": "tpsa",
+      "name": "Topological Polar Surface Area (TPSA)",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "\u00c5^2",
+      "species": "-"
+    },
+    {
+      "id": "PAINS_alert",
+      "name": "PAINS Alert",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "#",
+      "species": "-"
+    },
+    {
+      "id": "BRENK_alert",
+      "name": "BRENK Alert",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "#",
+      "species": "-"
+    },
+    {
+      "id": "NIH_alert",
+      "name": "NIH Alert",
+      "category": "Physicochemical",
+      "task_type": "regression",
+      "units": "#",
+      "species": "-"
+    }
+  ],
+  "notes": [
+    "All ADMET endpoints run locally on CPU via Chemprop-MPNN ensembles (zero external network calls).",
+    "BBB_Martins is context_dependent: low BBB penetration can be a CNS-sparing advantage for peripheral kidney targets.",
+    "Physicochemical descriptors and structural alerts are kept separate from ADMET success claims."
+  ]
+}

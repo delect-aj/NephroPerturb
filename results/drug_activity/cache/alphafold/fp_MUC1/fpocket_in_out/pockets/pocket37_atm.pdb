@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    37:
+HEADER 0  - Pocket Score                      : -0.1819
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8627
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4008
+HEADER 5  - Mean B-factor of pocket residues  : 0.1361
+HEADER 6  - Hydrophobicity Score              : 5.1667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 2.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 333.3426
+HEADER 10 - Pocket volume (convex hull)       : 19.7815
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   6466  CD2 HIS A 974     -86.048  -8.450  83.026  0.00  0.00           C 0
+ATOM   6465   CG HIS A 974     -86.261  -7.770  81.857  0.00  0.00           C 0
+ATOM   6166   CB PRO A 928     -80.361  -4.791  82.279  0.00  0.00           C 0
+ATOM   6463   CB HIS A 974     -85.459  -7.933  80.593  0.00  0.00           C 0
+ATOM   6476  ND2 ASN A 975     -86.048  -3.380  82.077  0.00  0.00           N 0
+ATOM   6473   CB ASN A 975     -84.884  -4.019  80.045  0.00  0.00           C 0
+ATOM   6468  CE1 HIS A 974     -87.592  -6.941  83.401  0.00  0.00           C 0
+ATOM   6302  CD1 LEU A 948     -84.302  -5.606  89.678  0.00  0.00           C 0
+ATOM   6469  NE2 HIS A 974     -86.886  -7.909  84.001  0.73  4.37           N 0
+ATOM   6170    N GLY A 929     -78.569  -7.560  81.557  0.71  4.37           N 0
+ATOM   6464    O HIS A 974     -84.372  -7.168  77.865  0.00  8.57           O 0
+ATOM   6165    C PRO A 928     -78.601  -6.275  81.195  0.00  0.00           C 0
+ATOM   6167    O PRO A 928     -78.407  -5.900  80.037  0.64  4.29           O 0
+ATOM   6171   CA GLY A 929     -78.251  -8.658  80.636  0.00  0.00           C 0
+ATOM   6305   CA GLY A 949     -80.390 -10.305  86.025  0.00  0.00           C 0
+ATOM   6299   CB LEU A 948     -82.575  -6.849  88.317  0.00  0.00           C 0
+ATOM   6296    N LEU A 948     -80.279  -6.002  88.311  0.59  3.28           N 0
+ATOM   6168   CG PRO A 928     -80.273  -3.352  82.785  0.00  0.00           C 0
+ATOM   6300    O LEU A 948     -80.826  -7.487  85.851  0.71  3.21           O 0
+TER
+END

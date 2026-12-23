@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : 0.0747
+HEADER 1  - Drug Score                        : 0.0009
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9861
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6158
+HEADER 5  - Mean B-factor of pocket residues  : 0.9260
+HEADER 6  - Hydrophobicity Score              : 3.4286
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 198.3080
+HEADER 10 - Pocket volume (convex hull)       : 4.2685
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4667
+ATOM   4228   CD PRO A 559       0.973  39.176 -47.800  0.00  0.00           C 0
+ATOM   4216   CG ARG A 558       4.646  41.941 -47.938  0.00  0.00           C 0
+ATOM   4214   CB ARG A 558       3.397  41.665 -48.793  0.00  0.00           C 0
+ATOM   4219  NH1 ARG A 558       4.947  43.410 -44.821  0.00  0.00           N 0
+ATOM   5507  OE2 GLU A 725       5.119  41.070 -43.660  0.67  1.07           O 0
+ATOM   4863    O LEU A 643       3.644  38.263 -46.013  0.00  0.00           O 0
+ATOM   5503    O GLU A 725       2.390  42.206 -40.004  0.59  8.57           O 0
+ATOM   4879    N ARG A 645       1.669  38.076 -41.401  0.76  2.19           N 0
+ATOM   4868   CA TYR A 644       2.573  37.413 -43.560  0.00  0.00           C 0
+ATOM   4882   CB ARG A 645       0.468  39.219 -39.588  0.00  0.00           C 0
+ATOM   4884   CG ARG A 645      -0.977  38.955 -40.035  0.00  0.00           C 0
+ATOM   4227   CG PRO A 559      -0.268  38.314 -47.586  0.00  0.00           C 0
+ATOM   4870   CB TYR A 644       1.496  36.535 -44.232  0.00  0.00           C 0
+ATOM   4904  OE1 GLU A 647      -3.215  36.152 -43.179  0.00  0.00           O 0
+ATOM   4886   NE ARG A 645      -3.282  39.767 -39.956  0.38  1.09           N 0
+ATOM   4885   CD ARG A 645      -1.891  40.101 -39.618  0.00  0.00           C 0
+TER
+END

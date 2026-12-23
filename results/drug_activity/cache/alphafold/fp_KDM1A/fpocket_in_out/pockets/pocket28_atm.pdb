@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0539
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 4.2296
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6258
+HEADER 5  - Mean B-factor of pocket residues  : 0.9715
+HEADER 6  - Hydrophobicity Score              : 3.2222
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1111
+HEADER 9  - Pocket volume (Monte Carlo)       : 453.3839
+HEADER 10 - Pocket volume (convex hull)       : 38.0429
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4091
+ATOM   5130    O PHE A 666     -12.662  29.890   3.697  0.00  0.00           O 0
+ATOM   5422   CG PRO A 701     -10.176  29.186   5.609  0.00  0.00           C 0
+ATOM   2430   OH TYR A 325     -12.011  30.872   1.322  0.00  0.00           O 0
+ATOM   5141    O ASP A 667     -11.806  32.769   6.917  0.46  7.50           O 0
+ATOM   5423   CD PRO A 701      -8.714  28.968   5.261  0.00  0.00           C 0
+ATOM   2412    N ASN A 324      -6.218  31.420  -3.050  0.70  3.28           N 0
+ATOM   2403    O LYS A 322      -8.592  29.736  -4.538  0.71  2.14           O 0
+ATOM   2429  CE2 TYR A 325     -11.416  30.134  -0.865  0.00  0.00           C 0
+ATOM   2409   CA GLY A 323      -7.192  32.040  -5.204  0.00  0.00           C 0
+ATOM   2427  CD2 TYR A 325     -10.670  29.287  -1.703  0.00  0.00           C 0
+ATOM   5412    N ALA A 700      -5.086  26.947   4.147  0.00  0.00           N 0
+ATOM   2415   CB ASN A 324      -5.138  31.622  -0.870  0.00  0.00           C 0
+ATOM   5413   CA ALA A 700      -6.355  27.659   4.057  0.00  0.00           C 0
+ATOM   5407    O LYS A 699      -4.533  27.678   6.197  0.48  8.57           O 0
+ATOM   2428  CE1 TYR A 325     -10.318  29.176   1.094  0.00  0.00           C 0
+ATOM   2418  ND2 ASN A 324      -4.684  33.941  -0.319  0.00  0.00           N 0
+ATOM   2431   CZ TYR A 325     -11.246  30.079   0.533  0.00  0.00           C 0
+ATOM   5405    C LYS A 699      -4.303  26.969   5.226  0.00  0.00           C 0
+ATOM   5406   CB LYS A 699      -1.881  26.894   4.551  0.00  0.00           C 0
+ATOM   5415   CB ALA A 700      -6.661  27.913   2.575  0.00  0.00           C 0
+ATOM   2416    O ASN A 324      -5.047  28.617  -1.030  0.63  3.21           O 0
+ATOM   5409   CD LYS A 699       0.599  27.021   3.988  0.00  0.00           C 0
+TER
+END

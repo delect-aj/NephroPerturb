@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    64:
+HEADER 0  - Pocket Score                      : 0.0105
+HEADER 1  - Drug Score                        : 0.0028
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 4.0983
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5588
+HEADER 5  - Mean B-factor of pocket residues  : 0.2844
+HEADER 6  - Hydrophobicity Score              : 42.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.8134
+HEADER 10 - Pocket volume (convex hull)       : 6.0925
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.5238
+ATOM   8193    O GLY A1082     -21.842 -11.371 -44.799  0.09  6.43           O 0
+ATOM   8219  CD1 TRP A1086     -16.328  -8.161 -43.856  0.00  0.00           C 0
+ATOM   8208   CB LEU A1085     -17.247 -14.980 -44.210  0.00  0.00           C 0
+ATOM   8255  NH1 ARG A1089     -14.559 -13.920 -48.798  0.00  0.00           N 0
+ATOM   8188  CG1 VAL A1081     -23.872 -16.032 -49.473  0.00  0.00           C 0
+ATOM   8187    O VAL A1081     -23.181 -12.990 -49.377  0.00  0.00           O 0
+ATOM   8197    O GLY A1083     -21.245 -14.785 -43.845  0.39  6.43           O 0
+ATOM   8211  CD1 LEU A1085     -17.320 -16.820 -45.906  0.00  0.00           C 0
+ATOM   8253   CD ARG A1089     -13.544 -13.583 -46.110  0.00  0.00           C 0
+ATOM   8192    C GLY A1082     -22.656 -12.036 -45.434  0.00  0.00           C 0
+ATOM   8191   CA GLY A1082     -23.015 -11.652 -46.883  0.00  0.00           C 0
+ATOM   8218   CG TRP A1086     -17.209  -8.308 -42.836  0.00  0.00           C 0
+ATOM   8216   CB TRP A1086     -17.787  -9.610 -42.358  0.00  0.00           C 0
+ATOM   8213    N TRP A1086     -17.442 -12.056 -42.278  0.50  1.09           N 0
+ATOM   8207    C LEU A1085     -16.735 -13.173 -42.485  0.00  0.00           C 0
+ATOM   8214   CA TRP A1086     -16.776 -10.747 -42.137  0.00  0.00           C 0
+TER
+END

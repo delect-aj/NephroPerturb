@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.0757
+HEADER 1  - Drug Score                        : 0.0226
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 4.1029
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6539
+HEADER 5  - Mean B-factor of pocket residues  : 0.0880
+HEADER 6  - Hydrophobicity Score              : 85.5000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 6.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.7073
+HEADER 10 - Pocket volume (convex hull)       : 1.0229
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.7647
+ATOM     57  CD2 TRP A   8      49.277  32.702 -74.726  0.00  0.00           C 0
+ATOM     67   CB MET A   9      48.204  36.352 -69.931  0.00  0.00           C 0
+ATOM     64    N MET A   9      47.107  34.453 -71.089  0.67  3.28           N 0
+ATOM     60  NE1 TRP A   8      50.417  31.059 -73.772  0.62  2.19           N 0
+ATOM     68    O MET A   9      46.815  36.793 -72.697  0.79  6.43           O 0
+ATOM     58  CE2 TRP A   8      50.530  32.018 -74.752  0.00  0.00           C 0
+ATOM     70   SD MET A   9      50.153  36.651 -68.019  0.00  0.00           S 0
+ATOM     63  CZ3 TRP A   8      50.150  34.129 -76.527  0.00  0.00           C 0
+ATOM     61  CH2 TRP A   8      51.367  33.424 -76.535  0.00  0.00           C 0
+ATOM     62  CZ2 TRP A   8      51.562  32.359 -75.639  0.00  0.00           C 0
+ATOM     69   CG MET A   9      48.592  35.875 -68.534  0.00  0.00           C 0
+ATOM     56  CD1 TRP A   8      49.182  31.101 -73.157  0.00  0.00           C 0
+ATOM     55   CG TRP A   8      48.424  32.082 -73.707  0.00  0.00           C 0
+ATOM     59  CE3 TRP A   8      49.118  33.772 -75.635  0.00  0.00           C 0
+TER
+END

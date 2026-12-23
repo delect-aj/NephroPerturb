@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    31:
+HEADER 0  - Pocket Score                      : -0.0635
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.9363
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5422
+HEADER 5  - Mean B-factor of pocket residues  : 0.9689
+HEADER 6  - Hydrophobicity Score              : 14.8333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 226.1756
+HEADER 10 - Pocket volume (convex hull)       : 7.2332
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   3773  OE1 GLU A 493     -33.917 -38.418  54.959  0.00  0.00           O 0
+ATOM   3392   CG LYS A 447     -36.148 -35.444  48.850  0.00  0.00           C 0
+ATOM   3390   CB LYS A 447     -36.357 -34.459  50.006  0.00  0.00           C 0
+ATOM   3393   CD LYS A 447     -34.647 -35.663  48.624  0.00  0.00           C 0
+ATOM   3391    O LYS A 447     -38.531 -34.152  52.496  0.70  2.14           O 0
+ATOM   3453   NZ LYS A 454     -40.271 -40.916  54.614  0.00  0.00           N 0
+ATOM   3422   CB LEU A 451     -38.188 -34.809  55.691  0.00  0.00           C 0
+ATOM   3419    N LEU A 451     -40.368 -34.830  54.634  0.00  0.00           N 0
+ATOM   3414   CB ASN A 450     -41.781 -35.774  51.941  0.00  0.00           C 0
+ATOM   3417  ND2 ASN A 450     -42.005 -36.001  49.536  0.00  0.00           N 0
+ATOM   3810  CD1 LEU A 497     -32.931 -34.177  53.968  0.00  0.00           C 0
+ATOM   3426  CD2 LEU A 451     -35.855 -34.880  56.511  0.00  0.00           C 0
+ATOM   3420   CA LEU A 451     -39.681 -35.103  55.892  0.00  0.00           C 0
+ATOM   3425  CD1 LEU A 451     -37.348 -36.744  57.118  0.00  0.00           C 0
+ATOM   3388   CA LYS A 447     -37.831 -34.083  50.225  0.00  0.00           C 0
+TER
+END

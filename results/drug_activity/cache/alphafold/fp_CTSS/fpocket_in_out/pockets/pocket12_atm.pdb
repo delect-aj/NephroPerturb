@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : 0.0083
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7450
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5058
+HEADER 5  - Mean B-factor of pocket residues  : 0.9978
+HEADER 6  - Hydrophobicity Score              : 29.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 165.0055
+HEADER 10 - Pocket volume (convex hull)       : 2.9718
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1333
+ATOM    983    N ASP A 120     -20.603   8.116  -4.724  0.60  3.28           N 0
+ATOM   1024  OE2 GLU A 123     -22.247  12.557  -5.512  0.46  7.50           O 0
+ATOM    986   CB ASP A 120     -19.025   9.785  -5.555  0.00  0.00           C 0
+ATOM   1023  OE1 GLU A 123     -20.944  13.171  -7.200  0.00  0.00           O 0
+ATOM    990  OD2 ASP A 120     -17.068  10.816  -6.479  0.56  4.29           O 0
+ATOM   2322   OH TYR A 293     -17.792   7.010 -11.713  0.37  4.29           O 0
+ATOM   2345  CD2 LEU A 295     -15.246   7.931  -6.474  0.00  0.00           C 0
+ATOM    980    O VAL A 119     -19.774   6.273  -5.710  0.00  0.00           O 0
+ATOM   2254    O TYR A 285     -20.401   4.637  -8.316  0.00  0.00           O 0
+ATOM    973   CB SER A 118     -23.319   6.340  -9.540  0.00  0.00           C 0
+ATOM    974    O SER A 118     -24.575   6.216  -6.585  0.00  0.00           O 0
+ATOM    978    C VAL A 119     -20.724   6.906  -5.258  0.00  0.00           C 0
+ATOM    972    C SER A 118     -23.572   5.744  -7.123  0.00  0.00           C 0
+ATOM    976    N VAL A 119     -22.394   5.685  -6.509  0.00  0.00           N 0
+TER
+END

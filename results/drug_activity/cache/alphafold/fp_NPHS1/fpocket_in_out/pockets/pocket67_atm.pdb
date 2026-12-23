@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    67:
+HEADER 0  - Pocket Score                      : -0.0048
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.3327
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7255
+HEADER 5  - Mean B-factor of pocket residues  : 0.9320
+HEADER 6  - Hydrophobicity Score              : 26.4286
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.2857
+HEADER 9  - Pocket volume (Monte Carlo)       : 192.5901
+HEADER 10 - Pocket volume (convex hull)       : 0.5079
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4667
+ATOM   4579   CA VAL A 608       4.599  35.561 -66.932  0.00  0.00           C 0
+ATOM   4576    O SER A 607       5.459  35.336 -69.723  0.81  2.14           O 0
+ATOM   4448   CA GLY A 589       3.121  34.163 -71.123  0.00  0.00           C 0
+ATOM   4457  CG2 VAL A 590       3.696  38.224 -73.286  0.00  0.00           C 0
+ATOM   4574    C SER A 607       6.286  35.527 -68.834  0.00  0.00           C 0
+ATOM   4578    N VAL A 608       5.952  35.659 -67.539  0.00  0.00           N 0
+ATOM   4575   CB SER A 607       8.106  37.159 -69.273  0.00  0.00           C 0
+ATOM   4580    C VAL A 608       4.437  36.514 -65.727  0.00  0.00           C 0
+ATOM   4261  OD1 ASN A 564       7.667  39.137 -65.551  0.56  1.07           O 0
+ATOM   4260  ND2 ASN A 564       7.525  41.306 -65.645  0.56  9.84           N 0
+ATOM   4588   CB LEU A 609       2.268  39.097 -64.787  0.00  0.00           C 0
+ATOM   4585    N LEU A 609       3.202  36.919 -65.397  0.47  2.19           N 0
+ATOM   4442    O GLU A 588       1.411  33.634 -69.046  0.50  7.50           O 0
+TER
+END

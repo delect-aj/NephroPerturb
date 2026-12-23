@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    76:
+HEADER 0  - Pocket Score                      : -0.0529
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9951
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5510
+HEADER 5  - Mean B-factor of pocket residues  : 0.0323
+HEADER 6  - Hydrophobicity Score              : -39.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.6667
+HEADER 9  - Pocket volume (Monte Carlo)       : 312.3549
+HEADER 10 - Pocket volume (convex hull)       : 3.9338
+HEADER 11 - Charge Score                      :    -3
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.5000
+ATOM   8872  OE2 GLU A1165      35.429  24.025 -46.921  0.54  9.64           O 0
+ATOM   8888  OE1 GLU A1167      33.385  31.563 -48.931  0.00  0.00           O 0
+ATOM   8870   CD GLU A1165      35.243  24.870 -46.016  0.00  0.00           C 0
+ATOM   8871  OE1 GLU A1165      36.168  25.523 -45.476  0.00  0.00           O 0
+ATOM   8869   CG GLU A1165      33.838  25.036 -45.408  0.00  0.00           C 0
+ATOM   8879  OD1 ASP A1166      31.031  26.075 -50.037  0.81  5.36           O 0
+ATOM   8867   CB GLU A1165      32.649  24.809 -46.372  0.00  0.00           C 0
+ATOM   8889  OE2 GLU A1167      32.038  31.087 -50.609  0.00  0.00           O 0
+ATOM   8887   CD GLU A1167      32.335  31.052 -49.390  0.00  0.00           C 0
+ATOM   8886   CG GLU A1167      31.342  30.437 -48.374  0.00  0.00           C 0
+ATOM   8873    N ASP A1166      30.197  26.500 -47.247  0.61  2.19           N 0
+ATOM   8865   CA GLU A1165      31.306  25.047 -45.633  0.00  0.00           C 0
+ATOM   8881    N GLU A1167      28.500  29.342 -46.993  0.00  0.00           N 0
+TER
+END

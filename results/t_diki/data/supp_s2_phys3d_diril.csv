@@ -1,0 +1,1269 @@
+feature,feature_label,class_label,value,p_value
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,2.806720036020774e-11,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0003150242272412,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,3.3566869920689815,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9997568156677815,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,6.501771178616174e-05,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,3.4315451358566067e-07,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999999999999999,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.3354626648833929,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9879338904254003,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9529366764834365,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.4822391835149066,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.3451406766300495,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999999777268122,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,2.669171001637277e-06,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.553695969680097,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0167061269832957e-06,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.7478866723613585,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,4.821864793191581e-05,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.999955524813833,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,5.1963156598339904e-05,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.9999373788001005,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9999999876422967,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0005816204799961646,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9999999999938869,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.8752191675596321,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.5239633463508716,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9997935395438546,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.11272931264638969,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.999704694119626,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.032569180410545774,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.06487593087502623,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9999999999999999,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.00468803290093498,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,2.272820125218489,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,3.068921365088899e-06,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.004480450920466989,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9999919014361007,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9996449218595079,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.633183822140378e-06,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.5470247061450794,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9931053459201141,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.632336339613552,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.16089804137017616,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.9999993492993349,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.5465104731509417,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.8598941123633339,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.44121592853197017,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.9982826468378461,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.18333418720881062,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0028032577941810833,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,6.570822077372174e-06,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.01559583281203183,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.9999230047815462,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.021541538761343085,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0004926446650764079,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,3.3188198443260066e-17,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.860690062948825,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999738046350214,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.942863284607851,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999999999999997,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999999999999998,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999833142626448,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.9999734297107121,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,3.221598823039153e-05,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.581723770925551,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.8293270647406865,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.27540962668108004,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.7162626004667232,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999996640191293,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9867452254989701,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.025485064230258668,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999999999999999,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,2.4465412488650733,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.00021537736620838273,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.7627109033209879,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.00011618659140183293,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.1199926897981887,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9998965059007452,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.10416319559327127,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.00010016851376117533,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.003517719281375886,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,2.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0011906894415839788,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.8540442983970482,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0007497892786729734,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,3.6646177110610386e-05,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.7961518121856672,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.6491014168997581,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,5.1303086441483864e-09,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.5329485308628268,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.14044416057562795,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,5.99999901653556,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,5.167257787460731e-05,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,8.784059310962223e-06,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.991449295175756,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999606375695966,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,3.253686045264633e-08,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.00678739315301658,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.7275412387937636,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9899850552306816,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.014127108610735272,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9999967784482665,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.027947369518067002,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.5707283508301639,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,2.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,3.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,2.4658266740606822,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.00022441644343896032,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,7.697587927449556,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,5.000000117183182,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.9999991672617177,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.00044317117537730303,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,7.983163938541045,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.999999972550975,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.007613753500668624,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.5737405782452165,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.07757575108934557,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.6084461578731838,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,2.8479607855451886e-22,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0000825399045965,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0000000000000002,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.9985817924884302,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.035084350228715,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.9954923345970137,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.0000000000589846,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,1.9996687164225724,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.6042758342629213,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Non-toxic,1.7193206140188315,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.9992337178217112,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.006243117094950972,0.001120653296947051
+intra_hb_pairs_mean,Intramolecular H-bonds,Nephrotoxic,0.0,0.001120653296947051
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,3.11857781780086e-12,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1111461138030268,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.4195858740086227,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14282240223825451,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,9.288244540880248e-06,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.2,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,4.90220733693801e-08,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.12499999999999999,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.025804820375645608,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.058113758260317665,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.09529366764834366,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.053582131501656284,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.05752344610500825,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.19999999554536244,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,4.4486183360621286e-07,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.19421199621001212,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,1.1296734744258841e-07,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.08309851915126205,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,8.036441321985968e-06,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1999911049627666,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,5.7736840664822115e-06,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.2,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.24999217235001256,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.11111110973803297,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,8.308863999945209e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1666666666656478,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.12503130965137602,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.16666666666666666,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.06549541829385895,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.11108817106042829,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.014091164080798711,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.3999409388239252,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.005428196735090963,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.012975186175005246,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0007813388168224967,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.324688589316927,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,4.384173378698427e-07,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0007467418200778315,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1666653169060168,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1999289843719016,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,1.633183822140378e-07,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.03217792389088702,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.24827633648002853,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1632336339613552,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.02011225517127202,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.24999991866241686,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.03903646236792441,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.125,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.09554379026259266,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.040110538957451834,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1111111111111111,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.12478533085473076,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.014102629785293124,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0003504072242726354,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,5.475685064476811e-07,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0019494791015039787,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1666602503984622,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0026926923451678856,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,7.037780929662969e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,5.531366407210011e-18,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.13290643306777322,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.16666230077250357,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.24285791057598138,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.11111111111111108,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.12499999999999997,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0909075740238768,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.24999667871383902,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,4.602284032913076e-06,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.16666666666666666,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.19390792364185036,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.1658654129481373,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.039344232383011435,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.07958473338519147,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0909090603653754,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1644575375831617,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0031856330287823335,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.19999999999999998,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.125,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1881954806819287,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,1.957976056439843e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.08474565592455421,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,1.9364431900305487e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.10181751725438079,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.125,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1666494176501242,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.010416319559327127,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,1.4309787680167905e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.00031979266194326236,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.18181818181818182,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.00023813788831679575,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.21351107459926205,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,9.372365983412168e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,7.329235422122077e-06,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.12829655801326195,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.10818356948329301,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.09090909090909091,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.125,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,6.412885805185483e-10,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.06661856635785335,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.046814720191875984,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.2,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.4285713583239686,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,1.2918144468651828e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,1.0980074138702779e-06,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.08262077459797966,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.12499507969619958,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,4.067107556580791e-09,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0007541547947796201,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.13288778759952027,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1111111111111111,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.08999864138460742,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.001765888576341909,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1999993556896533,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0019962406798619287,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.06341426120335154,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.11764705882352941,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.2,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14285714285714285,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.2054855561717235,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,1.4961096229264021e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.45279928984997386,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.11111111371518183,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.12499994795385735,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,6.33101679110433e-05,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.29567273846448316,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1428571408964982,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.000951719187583578,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.03585878614032603,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.006464645924112131,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.06084461578731838,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,2.3733006546209904e-23,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0909165945367815,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.07142857142857144,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.12491136203052688,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.08625702918572625,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.14253516675692954,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.05555555555883248,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.1052457219169775,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.060427583426292134,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Non-toxic,0.15630187400171194,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.09083942889288284,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0006243117094950972,0.0023257811454003973
+polar_folding_ratio,Polar folding ratio,Nephrotoxic,0.0,0.0023257811454003973
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.039730551090470696,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.37499292974270126,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.12211046828925598,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.17757461247007975,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.5093366274192674,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2039451134646822,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.08540634968780303,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2610737525235524,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2039451134646822,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.4049172366607718,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.007613642829580103,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.004413898818788398,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.044317761431033054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.6254979477569902,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.05470165384396031,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.08837933995639546,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.30158469253979536,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.6322598608514638,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.04051094001624311,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.007613642829580103,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.17757461247007975,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.029942205506979125,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.019034107073950146,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2743803603989956,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2180855524863229,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.003026432489017708,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.16724099486322921,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.3315089994578658,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.011435718227542857,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.04051094001624311,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.10713936553576636,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2039451134646822,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.04051094001624311,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.13356330875079392,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.009859686392825417,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.017997535242507245,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.07424206834910341,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.49496107149521373,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0818633381702698,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.4650188659882346,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.17757461247007975,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.10713936553576636,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.10713936553576636,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2743803603989956,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.4049172366607718,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.004413898818788398,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2648805739383424,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0068332539038078455,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.11094618695055636,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2648805739383424,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0068332539038078455,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2610737525235524,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.33828881114124854,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.37499292974270126,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.5588516236485579,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.007613642829580103,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.33448198972645843,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.051675221354942624,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.007613642829580103,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.04051094001624311,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.39541745020011865,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0068332539038078455,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431347,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431338,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.3711861083279114,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.017997535242507245,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.27604485527704203,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.16724099486322921,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.007621269821166177,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.16724099486322921,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.07424206834910341,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.08540634968780303,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431347,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.4078902269293644,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.017997535242507245,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.14931480043005582,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.33448198972645843,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.07424206834910341,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.33828881114124854,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.1455079790152658,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.16724099486322921,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.03755584833655923,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.007613642829580103,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.3382964381328346,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.006052864978035416,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.003026432489017708,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.051675221354942624,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.13356330875079392,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.021804356657297297,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038144484063762363,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.04051094001624311,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0068332539038078455,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.022584745583069665,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.33448198972645843,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.17104781627801913,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.022584745583069665,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.04051856700782941,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.4049172366607718,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.11011235580435896,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.6292868705828712,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.1305368762617762,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.031664043050122936,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.018777924168279614,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2977778711250054,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.07043524693431347,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.2610737525235524,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13815051909135612,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.5221475050471048,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.13434369767656618,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.037007657303452235,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.007613642829580103,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.051675221354942624,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.0,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Non-toxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.014971102753489562,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.0038068214147900514,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.036704118601452985,0.002824776809368791
+dq_74_to_60,Charge shift pH 7.4 -> 6.0,Nephrotoxic,0.5017229845896876,0.002824776809368791
+span_3d_max_mean,3D molecular span,Non-toxic,7.915682797528616,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.467199496078752,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.520611512245123,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.075797367665821,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.559935283615648,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.428059909222531,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,20.023880035660284,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.03670981588723,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.999497938008764,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.67598768919201,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.262522741868503,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.629053975300149,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.344014768513283,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.337736849844099,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.3016647857401,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.682355816439514,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.772269171845234,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.698450786641757,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.125535635266374,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.926673130446652,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.695348680221528,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.69945878522536,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.568456864723746,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.947037458720281,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.517469135459477,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.537859360836996,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.00234733286804,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.040453816451226,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.063505461325855,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.233074153458657,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.191376504959146,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.617191662661652,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.06551332881946,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.507315066734438,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.5098370678423,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.39238455243779,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.567781324647511,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,4.938130803146197,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.315940162476103,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.271464501652256,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.77729077530009,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.017930912803305,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.309325604529885,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.305906976570178,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.426721644181908,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.39774791441084,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.946856983816531,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.773937869917951,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.500238340136294,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,7.340004036022688,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.443124344560555,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.571691706798635,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.748715405505315,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,7.881596588238281,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.340965972677925,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,20.33369531461951,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.770561003134267,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.481132142783625,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.018578339028876,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.029222252811095,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.988511538066788,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,5.331508361745488,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.954062250400353,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,17.848946282245173,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,17.970000271793367,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.969960254530527,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.212872384730087,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,18.02994623692783,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.840206973090517,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,5.049687728641447,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.210828095192575,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,5.839736699497542,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,3.890055451484014,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.607246881916053,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.109692147685138,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.679361753511218,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.04864311774444,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.14628917652983,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.058260297197773,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.058864302522935,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.238348283302006,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.516970738229778,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.409714361438068,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.535247342650466,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.112978819616616,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.060762817927237,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.980880187509698,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.067468463210844,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.23640709520111,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.770555610985008,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.482843933547013,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.008733415268502,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.59023971422479,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.677349825597092,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.44494727133417,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.634780001504545,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.331132844012718,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.106211334871539,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.114204640455926,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.023058214270938,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.394670475753075,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.875589156142144,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.16968112901255,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,5.438595963847815,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.076364619485336,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.030029333413179,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.089885804425323,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.269413026918691,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.939448804545352,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,7.598959020807642,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.621215027130596,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.868493044240607,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.56303281929541,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.819749879683421,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.969007824143156,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,18.102201767418233,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.874901678889891,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.2319641061969335,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,3.707071999859789,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.014273815188233,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.550069936195989,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.12969954539237,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.460774216283662,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.12779372625073,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.530673140119634,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,3.2136890080128175,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.7110867675179,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.132313651323104,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.592389714132854,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.457229426529319,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.361308716776263,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.233568330939352,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.909023124420804,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.340755011564525,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.542611572693087,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.154505052970586,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.852570387945707,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,4.290412600731013,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,17.272657835099828,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.227738754871945,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.844141152277226,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.060630552835855,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.707719585538275,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.488313757069689,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.021690341839184,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.64356214106999,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.899077061300362,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.76085577253254,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.973363569174328,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.872863528175365,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.179155580173681,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.994031623230319,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.43337106651983,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.761756483071103,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.24036577016256,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.415093268692404,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.287785036965479,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.892908629965662,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.413266468567349,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.474141293733576,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.093249559632294,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.208938209240106,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.112331275531497,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.746502338814427,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.312433288305956,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.500474651891079,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.070628288592905,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.029640551225313,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.562043791354952,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.259644984255946,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.637726581925108,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.16186249762497,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.378063072925137,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.492809384909952,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.484119923235299,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.37660847288573,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.428050217812892,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.234483759424531,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.325008561364807,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.594651815610252,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.953183970506103,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.528066062554164,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.446319999043011,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.516294743700385,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.593773983276847,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.63772981566809,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.512345869913371,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.548643591503348,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.671129059128262,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.567935688882294,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.89135407628452,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.63468214873937,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.082719120118258,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.842910417332641,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.530336571867378,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.546622249475309,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.687411005068126,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.189460050453935,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.459013998518405,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.68055241281265,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.759755749239716,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.061602461183758,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.56648396992821,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.214418065265034,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.001807164848632,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.186576135852524,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.769187149545955,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.485989558324114,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.2165921836583,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.366681872805257,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.013546143597932,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.661717117185592,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.103946567014345,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.971456759424317,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.252328963541846,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,6.620764818284687,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.202641705778735,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.485560458984931,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.013855623630214,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,7.948325642408443,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.918934449958487,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.45990019371505,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,4.979417346128497,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.541724782519477,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.348720228859714,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.254493221579553,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.003004128487122,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.832401305854837,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.418183223857095,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.906688376508754,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.256026841286905,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,19.08990746610914,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.889092632374165,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.67019865121046,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.248298119248787,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,5.51701156699266,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.80490756638818,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.632985525443713,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.191854732149618,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.624450359965488,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.061701755844478,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.215435580570015,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.40567263461769,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,10.471842303166472,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.663888387997755,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.457922260887724,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.566597315876475,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.482982919650288,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.007007510787018,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.609925463375872,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.673340627246745,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,5.877325539268839,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.555457073291806,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,6.434437889781659,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,5.049547173534578,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.140591435553157,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.1075065536317,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.432972120571064,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.40870160901785,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,10.503301258509731,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,5.855264945262069,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,9.766907133419403,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.285959524363488,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,15.257780860598075,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,8.306449521289565,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,11.020289787297035,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.826744071662558,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.704284865896007,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,9.872459433721197,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.403232197263852,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,7.6231074195978605,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.489694275140057,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.203420635025159,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.512243455370164,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.115470492971955,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.981443614062599,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.410747587478735,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.891644756244908,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,7.372350470951899,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,8.387140532696536,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,17.298579082752266,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.778752302022683,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,12.629051735744726,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,19.642819719585482,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.82751929857979,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,13.088916686892462,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,12.648315933488343,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,14.808450983525201,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.48144254469757,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.501290973348997,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,21.459318522106297,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,19.27488996175449,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,18.709178262419016,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.790370377306107,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,23.63404392500789,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,18.34086706216853,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,16.30564989138818,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,20.12547781527765,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.43027077023857,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,25.347598462890748,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.539586785713038,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.1362287770999,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.700289759373298,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.241968166426677,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,11.644146093669981,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,17.89246135125076,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.669069605328044,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.835190065944154,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.24898784455549,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.783093128731856,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,15.99666971728918,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,16.791458130247353,0.019527979166828358
+span_3d_max_mean,3D molecular span,Non-toxic,13.305212862011095,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.724237430995876,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.962422345798277,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,14.506455139092829,0.019527979166828358
+span_3d_max_mean,3D molecular span,Nephrotoxic,18.97258660804666,0.019527979166828358

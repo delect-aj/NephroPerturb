@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    18:
+HEADER 0  - Pocket Score                      : -0.0621
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0761
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7494
+HEADER 5  - Mean B-factor of pocket residues  : 0.1751
+HEADER 6  - Hydrophobicity Score              : -15.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 352.3233
+HEADER 10 - Pocket volume (convex hull)       : 21.1247
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM    296   CA GLY A  41      -1.714  29.980 -39.740  0.00  0.00           C 0
+ATOM    297    C GLY A  41      -0.253  29.956 -39.289  0.00  0.00           C 0
+ATOM    299    N THR A  42       0.139  28.867 -38.623  0.25  2.19           N 0
+ATOM    300   CA THR A  42       1.419  28.170 -38.862  0.00  0.00           C 0
+ATOM    295    N GLY A  41      -2.674  30.602 -38.827  0.48  1.09           N 0
+ATOM    303    O THR A  42       0.795  26.477 -37.290  0.36  9.64           O 0
+ATOM    306    N ASP A  43       1.797  25.816 -39.217  0.00  0.00           N 0
+ATOM    301    C THR A  42       1.312  26.726 -38.375  0.00  0.00           C 0
+ATOM    320  OG1 THR A  44      -1.712  22.661 -36.457  0.00  0.00           O 0
+ATOM    286    O PRO A  39      -3.368  31.565 -35.725  0.52  1.07           O 0
+ATOM    319  CG2 THR A  44      -1.042  24.003 -34.661  0.00  0.00           C 0
+ATOM    314    N THR A  44       0.893  23.250 -37.210  0.00  0.00           N 0
+ATOM    307   CA ASP A  43       2.129  24.400 -39.006  0.00  0.00           C 0
+ATOM    312  OD1 ASP A  43       2.937  22.009 -40.160  0.00  0.00           O 0
+ATOM    318    O THR A  44       0.442  20.248 -36.227  0.55  4.29           O 0
+TER
+END

@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.1243
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.8283
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5187
+HEADER 5  - Mean B-factor of pocket residues  : 0.9225
+HEADER 6  - Hydrophobicity Score              : 6.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 287.9333
+HEADER 10 - Pocket volume (convex hull)       : 17.9051
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1818
+ATOM   6033  CD1 ILE A 793     -41.410  22.426  -7.676  0.00  0.00           C 0
+ATOM   6101  NH2 ARG A 802     -42.827  24.822  -5.271  0.00  0.00           N 0
+ATOM   6049  NH2 ARG A 795     -40.942  26.782 -11.575  0.36  5.47           N 0
+ATOM   6100  NH1 ARG A 802     -44.423  23.872  -6.502  0.43  3.28           N 0
+ATOM   6046   CD ARG A 795     -37.310  26.664 -11.013  0.00  0.00           C 0
+ATOM   6081  NH1 ARG A 800     -36.213  26.026  -6.336  0.63  5.47           N 0
+ATOM   6043   CB ARG A 795     -34.972  25.756 -10.788  0.00  0.00           C 0
+ATOM   6082  NH2 ARG A 800     -36.162  27.629  -4.784  0.64  9.84           N 0
+ATOM   6083   CZ ARG A 800     -36.645  26.490  -5.195  0.00  0.00           C 0
+ATOM   6048  NH1 ARG A 795     -39.594  28.456 -10.976  0.00  0.00           N 0
+ATOM   6044    O ARG A 795     -32.291  25.736  -9.806  0.00  0.00           O 0
+ATOM   6068  OG1 THR A 798     -31.179  26.158  -5.692  0.83  6.43           O 0
+ATOM   6065   CB THR A 798     -32.113  25.208  -6.147  0.00  0.00           C 0
+ATOM   6015  OE1 GLU A 791     -44.156  21.408  -9.718  0.48  6.43           O 0
+ATOM   6050   CZ ARG A 795     -39.737  27.201 -11.306  0.00  0.00           C 0
+ATOM   6079   CD ARG A 800     -38.127  24.517  -4.734  0.00  0.00           C 0
+ATOM   6047   NE ARG A 795     -38.712  26.368 -11.363  0.00  0.00           N 0
+ATOM   6080   NE ARG A 800     -37.525  25.836  -4.458  0.00  0.00           N 0
+ATOM   6032  CG2 ILE A 793     -39.164  22.654  -9.759  0.00  0.00           C 0
+TER
+END

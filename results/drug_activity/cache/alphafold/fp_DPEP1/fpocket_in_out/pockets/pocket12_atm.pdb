@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    12:
+HEADER 0  - Pocket Score                      : 0.1387
+HEADER 1  - Drug Score                        : 0.0407
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8782
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5708
+HEADER 5  - Mean B-factor of pocket residues  : 0.9982
+HEADER 6  - Hydrophobicity Score              : 43.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 294.0907
+HEADER 10 - Pocket volume (convex hull)       : 11.5141
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.7500
+ATOM   1784  NE2 GLN A 225      20.232   3.260  -1.171  0.00  0.00           N 0
+ATOM   1570  NE2 GLN A 197      17.597   5.671 -10.416  0.70  7.66           N 0
+ATOM   1783   CD GLN A 225      18.971   2.893  -1.230  0.00  0.00           C 0
+ATOM   1571  OE1 GLN A 197      17.911   7.671  -9.575  0.00  0.00           O 0
+ATOM   1761    O ALA A 222      14.169   3.884  -3.874  0.00  0.00           O 0
+ATOM   1760   CB ALA A 222      14.266   1.438  -6.211  0.00  0.00           C 0
+ATOM   1569   CD GLN A 197      17.131   6.795  -9.915  0.00  0.00           C 0
+ATOM   1787   CA LEU A 226      14.904   7.324  -2.648  0.00  0.00           C 0
+ATOM   1782   CG GLN A 225      17.924   3.862  -0.692  0.00  0.00           C 0
+ATOM   1792  CD1 LEU A 226      16.113   8.911  -5.073  0.00  0.00           C 0
+ATOM   1781    O GLN A 225      16.268   6.585  -0.302  0.00  0.00           O 0
+ATOM   1789   CB LEU A 226      14.638   7.051  -4.138  0.00  0.00           C 0
+ATOM   1785  OE1 GLN A 225      18.707   1.801  -1.703  0.00  0.00           O 0
+ATOM   1758   CA ALA A 222      14.327   1.633  -4.691  0.00  0.00           C 0
+ATOM   1568   CG GLN A 197      15.621   6.942  -9.788  0.00  0.00           C 0
+ATOM   1780   CB GLN A 225      16.482   3.394  -0.931  0.00  0.00           C 0
+ATOM   1793  CD2 LEU A 226      14.325   7.911  -6.453  0.00  0.00           C 0
+ATOM   1533  CD1 LEU A 192      12.110   4.620  -7.887  0.00  0.00           C 0
+ATOM   1786    N LEU A 226      14.823   6.045  -1.936  0.00  0.00           N 0
+ATOM   1530   CB LEU A 192      13.114   3.701  -9.947  0.00  0.00           C 0
+ATOM   1531    O LEU A 192      15.479   3.202 -11.683  0.43  2.14           O 0
+TER
+END

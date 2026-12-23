@@ -1,0 +1,281 @@
+drug,met_id,met_label,module,d_metab
+bardoxolone-methyl,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,-0.01389312744140625
+bardoxolone-methyl,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,-0.011213302612304688
+bardoxolone-methyl,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,0.01092529296875
+bardoxolone-methyl,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,0.010356903076171875
+bardoxolone-methyl,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,-0.015472412109375
+bardoxolone-methyl,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,0.0149993896484375
+bardoxolone-methyl,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,0.0148773193359375
+bardoxolone-methyl,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,0.0146026611328125
+bardoxolone-methyl,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,0.0115203857421875
+bardoxolone-methyl,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,0.01137542724609375
+bardoxolone-methyl,MET_SDMA,[M3] Symmetric Dimethylargi,M3,0.011138916015625
+bardoxolone-methyl,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,0.010602951049804688
+bardoxolone-methyl,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,0.0020904541015625
+bardoxolone-methyl,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,-0.00261688232421875
+bardoxolone-methyl,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,0.002288818359375
+bardoxolone-methyl,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,-0.0020904541015625
+bardoxolone-methyl,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.0093841552734375
+bardoxolone-methyl,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.01123046875
+bardoxolone-methyl,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.0082550048828125
+bardoxolone-methyl,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.0095977783203125
+vorinostat,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.007625579833984375
+vorinostat,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.0102996826171875
+vorinostat,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.00811767578125
+vorinostat,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.00811767578125
+vorinostat,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.01220703125
+vorinostat,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0126190185546875
+vorinostat,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0126495361328125
+vorinostat,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.012603759765625
+vorinostat,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.0084228515625
+vorinostat,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.00823974609375
+vorinostat,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00794219970703125
+vorinostat,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.00848388671875
+vorinostat,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0163116455078125
+vorinostat,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0159759521484375
+vorinostat,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0160675048828125
+vorinostat,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.01580810546875
+vorinostat,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.0093231201171875
+vorinostat,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.010772705078125
+vorinostat,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.01068115234375
+vorinostat,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.0085296630859375
+romidepsin,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.006023406982421875
+romidepsin,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.008941650390625
+romidepsin,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.0067596435546875
+romidepsin,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.006744384765625
+romidepsin,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.010589599609375
+romidepsin,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0110321044921875
+romidepsin,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0107879638671875
+romidepsin,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.011474609375
+romidepsin,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.0070343017578125
+romidepsin,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.006683349609375
+romidepsin,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00658416748046875
+romidepsin,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.007293701171875
+romidepsin,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0177764892578125
+romidepsin,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0176544189453125
+romidepsin,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0177154541015625
+romidepsin,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.017425537109375
+romidepsin,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.02081298828125
+romidepsin,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.020751953125
+romidepsin,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.021514892578125
+romidepsin,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.01983642578125
+cerulenin,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.002994537353515625
+cerulenin,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.00212860107421875
+cerulenin,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.003143310546875
+cerulenin,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.003143310546875
+cerulenin,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.006805419921875
+cerulenin,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0059356689453125
+cerulenin,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0058746337890625
+cerulenin,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.0057373046875
+cerulenin,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.0041046142578125
+cerulenin,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.004364013671875
+cerulenin,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00380706787109375
+cerulenin,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0044708251953125
+cerulenin,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0082855224609375
+cerulenin,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0088043212890625
+cerulenin,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.008270263671875
+cerulenin,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.008026123046875
+cerulenin,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.0059814453125
+cerulenin,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.0059814453125
+cerulenin,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.005401611328125
+cerulenin,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.006622314453125
+budesonide,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.004421234130859375
+budesonide,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.005859375
+budesonide,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.0041046142578125
+budesonide,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.0040283203125
+budesonide,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.00494384765625
+budesonide,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0053253173828125
+budesonide,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0050201416015625
+budesonide,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.005279541015625
+budesonide,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.00494384765625
+budesonide,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.004913330078125
+budesonide,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00484466552734375
+budesonide,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0049285888671875
+budesonide,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0034637451171875
+budesonide,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0037994384765625
+budesonide,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0037689208984375
+budesonide,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.003509521484375
+budesonide,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.001617431640625
+budesonide,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.001678466796875
+budesonide,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.000701904296875
+budesonide,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.00201416015625
+pioglitazone,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.003185272216796875
+pioglitazone,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.0056610107421875
+pioglitazone,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.003997802734375
+pioglitazone,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.004058837890625
+pioglitazone,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.003570556640625
+pioglitazone,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0036773681640625
+pioglitazone,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0037384033203125
+pioglitazone,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.00372314453125
+pioglitazone,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.004302978515625
+pioglitazone,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.0042572021484375
+pioglitazone,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00435638427734375
+pioglitazone,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0042266845703125
+pioglitazone,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0024871826171875
+pioglitazone,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0025634765625
+pioglitazone,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0025787353515625
+pioglitazone,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.0023193359375
+pioglitazone,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.000640869140625
+pioglitazone,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.00152587890625
+pioglitazone,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.00146484375
+pioglitazone,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.001251220703125
+rosiglitazone,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.002620697021484375
+rosiglitazone,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.003143310546875
+rosiglitazone,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.0026092529296875
+rosiglitazone,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.002655029296875
+rosiglitazone,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.002716064453125
+rosiglitazone,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0031280517578125
+rosiglitazone,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0028533935546875
+rosiglitazone,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.00311279296875
+rosiglitazone,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.003570556640625
+rosiglitazone,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.0034637451171875
+rosiglitazone,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00348663330078125
+rosiglitazone,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.003448486328125
+rosiglitazone,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,0.000885009765625
+rosiglitazone,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,-0.0006561279296875
+rosiglitazone,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,0.0006103515625
+rosiglitazone,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,-0.0008544921875
+rosiglitazone,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.005615234375
+rosiglitazone,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.004669189453125
+rosiglitazone,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.0054931640625
+rosiglitazone,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.005523681640625
+tamoxifen,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.003459930419921875
+tamoxifen,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.006622314453125
+tamoxifen,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.0033721923828125
+tamoxifen,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.0034637451171875
+tamoxifen,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.00653076171875
+tamoxifen,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0066375732421875
+tamoxifen,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0062408447265625
+tamoxifen,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.006622314453125
+tamoxifen,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.00506591796875
+tamoxifen,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.00506591796875
+tamoxifen,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00508880615234375
+tamoxifen,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0051116943359375
+tamoxifen,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.00567626953125
+tamoxifen,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0061187744140625
+tamoxifen,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0061798095703125
+tamoxifen,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.0062255859375
+tamoxifen,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.0077362060546875
+tamoxifen,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.006805419921875
+tamoxifen,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.0077667236328125
+tamoxifen,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.0078277587890625
+progesterone,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.003017425537109375
+progesterone,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.0032958984375
+progesterone,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.0024261474609375
+progesterone,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.0024261474609375
+progesterone,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.00274658203125
+progesterone,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0027313232421875
+progesterone,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0027618408203125
+progesterone,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.002716064453125
+progesterone,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.00341796875
+progesterone,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.00335693359375
+progesterone,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00341033935546875
+progesterone,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0033721923828125
+progesterone,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0015106201171875
+progesterone,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.001434326171875
+progesterone,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0014801025390625
+progesterone,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.0015106201171875
+progesterone,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,0.00042724609375
+progesterone,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,3.0517578125e-05
+progesterone,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.000457763671875
+progesterone,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,0.00054931640625
+dexamethasone,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,-0.000354766845703125
+dexamethasone,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.00124359130859375
+dexamethasone,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,7.62939453125e-05
+dexamethasone,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,0.0001983642578125
+dexamethasone,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,-0.000213623046875
+dexamethasone,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0003204345703125
+dexamethasone,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,0.0
+dexamethasone,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.000335693359375
+dexamethasone,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.0008544921875
+dexamethasone,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.0007781982421875
+dexamethasone,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00066375732421875
+dexamethasone,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.00066375732421875
+dexamethasone,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,0.00140380859375
+dexamethasone,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,-0.0011444091796875
+dexamethasone,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,0.0010986328125
+dexamethasone,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,-0.0013580322265625
+dexamethasone,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,0.0050048828125
+dexamethasone,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,0.0047607421875
+dexamethasone,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,0.00469970703125
+dexamethasone,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,0.005859375
+sirolimus,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,-0.002166748046875
+sirolimus,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,-0.00020599365234375
+sirolimus,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,0.0013427734375
+sirolimus,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,0.001312255859375
+sirolimus,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,-0.0016937255859375
+sirolimus,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,0.00128173828125
+sirolimus,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,0.001678466796875
+sirolimus,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,0.0012359619140625
+sirolimus,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,0.00138092041015625
+sirolimus,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,0.001007080078125
+sirolimus,MET_SDMA,[M3] Symmetric Dimethylargi,M3,0.00102996826171875
+sirolimus,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,0.00098419189453125
+sirolimus,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,0.0031585693359375
+sirolimus,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,-0.002471923828125
+sirolimus,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,0.002410888671875
+sirolimus,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,-0.00266265869140625
+sirolimus,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,0.00347900390625
+sirolimus,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,0.002655029296875
+sirolimus,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,0.0030517578125
+sirolimus,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,0.00421142578125
+cyclosporin-a,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.003643035888671875
+cyclosporin-a,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.003143310546875
+cyclosporin-a,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.003570556640625
+cyclosporin-a,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.0035400390625
+cyclosporin-a,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.003936767578125
+cyclosporin-a,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0042266845703125
+cyclosporin-a,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0039215087890625
+cyclosporin-a,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.00421142578125
+cyclosporin-a,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.0039520263671875
+cyclosporin-a,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.0040740966796875
+cyclosporin-a,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00399017333984375
+cyclosporin-a,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0041351318359375
+cyclosporin-a,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.00408935546875
+cyclosporin-a,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.004638671875
+cyclosporin-a,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0044403076171875
+cyclosporin-a,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.004180908203125
+cyclosporin-a,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,-0.001434326171875
+cyclosporin-a,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,-0.001434326171875
+cyclosporin-a,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,-0.001678466796875
+cyclosporin-a,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,-0.00115966796875
+tacrolimus,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.004955291748046875
+tacrolimus,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.005950927734375
+tacrolimus,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.0042572021484375
+tacrolimus,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.0042266845703125
+tacrolimus,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.003936767578125
+tacrolimus,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0039825439453125
+tacrolimus,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0039825439453125
+tacrolimus,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.00396728515625
+tacrolimus,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.0048370361328125
+tacrolimus,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.0052490234375
+tacrolimus,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00499725341796875
+tacrolimus,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0048980712890625
+tacrolimus,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0024566650390625
+tacrolimus,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.00262451171875
+tacrolimus,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.00274658203125
+tacrolimus,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.0024871826171875
+tacrolimus,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,0.002197265625
+tacrolimus,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,0.002044677734375
+tacrolimus,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,0.002532958984375
+tacrolimus,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,0.002471923828125
+atorvastatin,MET_OMEGA3_PCT,[M1] Omega-3 Fatty Acids to,M1,0.004589080810546875
+atorvastatin,MET_LINOLEIC_PCT,[M1] Linoleic Acid to Total,M1,0.0042266845703125
+atorvastatin,MET_VLDL_LARGE,[M1] Large VLDL Particle Li,M1,-0.004150390625
+atorvastatin,MET_VLDL_TG,[M1] VLDL Triglycerides,M1,-0.004364013671875
+atorvastatin,MET_ALPHA_KG,[M2] Alpha-Ketoglutarate,M2,0.004119873046875
+atorvastatin,MET_MALONYL_CARN,[M2] Malonylcarnitine (CPT1,M2,-0.0037994384765625
+atorvastatin,MET_HEXANOYLGLYCINE,[M2] Urinary Hexanoylglycin,M2,-0.0042266845703125
+atorvastatin,MET_OCTANOYL_CARN,[M2] Octanoylcarnitine (C8 ,M2,-0.004241943359375
+atorvastatin,MET_ALLANTOIN,[M3] Allantoin (Urate Ox.),M3,-0.00469970703125
+atorvastatin,MET_FRUCTOSE_1P,[M3] Fructose-1-Phosphate L,M3,-0.0042572021484375
+atorvastatin,MET_SDMA,[M3] Symmetric Dimethylargi,M3,-0.00423431396484375
+atorvastatin,MET_TRIMETHYLAMINE_N_OX,[M3] TMAO (Endothelial),M3,-0.0045166015625
+atorvastatin,MET_ALPHA_HB,[M4] Alpha-Hydroxybutyrate ,M4,-0.0076751708984375
+atorvastatin,MET_GLUTAMINE,[M4] Glutamine / Ammoniagen,M4,0.0080108642578125
+atorvastatin,MET_N_ACETYL_ORN,[M4] N-Acetylornithine (NAT8),M4,-0.0080718994140625
+atorvastatin,MET_GLYCINE,[M4] Plasma Glycine (Insuli,M4,0.008331298828125
+atorvastatin,MET_PROLINE_HYDROXY,[M5] Hydroxyproline (ECM),M5,0.0028076171875
+atorvastatin,MET_S1P,[M5] Sphingosine-1-Phosphat,M5,0.00225830078125
+atorvastatin,MET_KYNURENINE,[M5] Kynurenine / Trp,M5,0.0015869140625
+atorvastatin,MET_PAI1_FIBROSIS,[M5] PAI-1 / TGF-b ECM,M5,0.000946044921875

@@ -5,6 +5,7 @@ Leaves `store/` and upstream `data/` completely untouched.
 Produces a <2 GB gene-major, active-row-compacted, K-PRL-delta-deduplicated,
 bit-packed runtime store designed for 1-core / <=1 GB RAM deployment.
 """
+import argparse
 import gzip
 import json
 import shutil
@@ -19,13 +20,13 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from common import paths  # noqa: E402
+from common import load_settings, paths, resolve_store  # noqa: E402
 
 FUNC_NAMES = ("progeny", "collectri", "renal_modules")
 
 
 def build_context(ctx_name, z_path, ranks_path, absranks_path, tau_path,
-                  active_mask, out_dir, cp_ids, func_src_ctx):
+                  active_mask, out_dir, cp_ids, func_src_ctx, store_src=None):
     out_dir.mkdir(parents=True, exist_ok=True)
     active_idx = np.flatnonzero(active_mask).astype(np.int32)
     np.save(out_dir / "active_idx.npy", active_idx)
@@ -68,7 +69,7 @@ def build_context(ctx_name, z_path, ranks_path, absranks_path, tau_path,
     np.savez(out_dir / "tau_quantiles.npz", **tau_lite)
 
     # 5. Functional activity blocks (single float16 matrix + float32 L2 row norms)
-    src_store = paths()["store"] / "matrices"
+    src_store = (store_src or paths()["store"]) / "matrices"
     act_pids = [cp_ids[i] for i in active_idx]
     func_payload = {}
     for fname in FUNC_NAMES:
@@ -86,7 +87,7 @@ def build_context(ctx_name, z_path, ranks_path, absranks_path, tau_path,
 
 
 def build_top_genes(store_src, out_path, top_n=50):
-    kprl = np.load(store_src / "matrices" / "kprl_cp_zscore.npy", mmap_mode="r")
+    kprl = np.load(store_src / "matrices" / "pan_cp_zscore.npy", mmap_mode="r")
     n_cp = kprl.shape[0]
     up_idx = np.empty((n_cp, top_n), dtype=np.uint16)
     up_z = np.empty((n_cp, top_n), dtype=np.float16)
@@ -144,6 +145,11 @@ def precompute_tdiki_explain(store_src, db_path, top_n=15):
         tdiki_prob REAL,
         tdiki_tier TEXT,
         tdiki_tx REAL,
+        tdiki_3d REAL,
+        tdiki_transporter REAL,
+        tdiki_uncert REAL,
+        tdiki_ad_sim REAL,
+        tdiki_in_domain INTEGER,
         contributions_json TEXT
     )""")
 
@@ -163,15 +169,30 @@ def precompute_tdiki_explain(store_src, db_path, top_n=15):
                  "value": round(float(xs_used[i, j]), 5)}
                 for j in order
             ]
+        def _opt_float(col_name):
+            if trow is None or col_name not in trow.index or pd.isna(trow[col_name]):
+                return None
+            return float(trow[col_name])
+
+        def _opt_int(col_name):
+            if trow is None or col_name not in trow.index or pd.isna(trow[col_name]):
+                return None
+            return int(trow[col_name])
+
         rows.append((
             pid,
             float(probs_struct[i]),
-            None if trow is None or pd.isna(trow["tdiki_prob"]) else float(trow["tdiki_prob"]),
+            _opt_float("tdiki_prob"),
             "NA" if trow is None else str(trow.get("tdiki_tier", "NA")),
-            None if trow is None or pd.isna(trow.get("tdiki_tx")) else float(trow["tdiki_tx"]),
+            _opt_float("tdiki_tx"),
+            _opt_float("tdiki_3d"),
+            _opt_float("tdiki_transporter"),
+            _opt_float("tdiki_uncert"),
+            _opt_float("tdiki_ad_sim"),
+            _opt_int("tdiki_in_domain"),
             json.dumps(contribs),
         ))
-    con.executemany("INSERT INTO tdiki_explain VALUES (?,?,?,?,?,?)", rows)
+    con.executemany("INSERT INTO tdiki_explain VALUES (?,?,?,?,?,?,?,?,?,?,?)", rows)
     con.commit()
     con.close()
     print(f"[tdiki_explain] inserted {len(rows)} rows into SQLite")
@@ -180,7 +201,7 @@ def precompute_tdiki_explain(store_src, db_path, top_n=15):
 def precompute_target_mimicry(store_src, db_path, top_k=50):
     cp_index = pd.read_parquet(store_src / "cp_index.parquet")
     genetic = pd.read_parquet(store_src / "genetic_index.parquet")
-    kprl = np.asarray(np.load(store_src / "matrices" / "kprl_cp_zscore.npy"), dtype=np.float32)
+    kprl = np.asarray(np.load(store_src / "matrices" / "pan_cp_zscore.npy"), dtype=np.float32)
     gen_mat = np.load(store_src / "matrices" / "genetic_consensus.npy", mmap_mode="r")
 
     kprl_norm = np.linalg.norm(kprl, axis=1) + 1e-9
@@ -239,7 +260,8 @@ def precompute_target_mimicry(store_src, db_path, top_k=50):
     print(f"[target_mimicry] indexed {len(syms)} genes x top-{top_k} in SQLite")
 
 
-def copy_compact_assets(store_src, lite_dir):
+def copy_compact_assets(store_src, lite_dir, base_store=None):
+    base_store = base_store or store_src
     for rel in [
         "genes/gene_universe.parquet",
         "cp_index.parquet",
@@ -256,9 +278,27 @@ def copy_compact_assets(store_src, lite_dir):
         "annotations/networks/progeny.csv",
         "annotations/networks/collectri.csv",
     ]:
+        src = store_src / rel
+        if not src.exists():
+            src = base_store / rel
         dst = lite_dir / rel
         dst.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(store_src / rel, dst)
+        shutil.copy2(src, dst)
+
+    for opt_rel in [
+        "matrices/genetic_causal_cp.parquet",
+        "annotations/human_genes.parquet",
+        "annotations/target_genetics_human.parquet",
+        "annotations/clinical_reference_drugs.parquet",
+        "annotations/target_mechanism_edges.parquet",
+    ]:
+        src = store_src / opt_rel
+        if not src.exists():
+            src = base_store / opt_rel
+        if src.exists():
+            dst = lite_dir / opt_rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
 
     # Bit-pack ECFP4 fingerprints: (21299, 2048) -> (21299, 256) uint8
     fps = np.load(store_src / "chem" / "ecfp4_cp.npy")
@@ -279,9 +319,21 @@ def copy_compact_assets(store_src, lite_dir):
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--release", default="phase1_2", help="phase1_2 | lincs2020")
+    ap.add_argument("--out-dir", default=None)
+    args = ap.parse_args()
+
     t0 = time.time()
-    store_src = paths()["store"]
-    lite_dir = store_src.parent / "store_lite"
+    cfg = load_settings()
+    base_store = paths()["store"]
+    store_src = resolve_store(args.release, cfg)
+    if args.out_dir:
+        lite_dir = Path(args.out_dir)
+    elif (args.release or "phase1_2").lower() in ("lincs2020", "lincs2020_human"):
+        lite_dir = Path(cfg["lincs2020"]["lite_dir"])
+    else:
+        lite_dir = base_store.parent / "store_lite"
     if lite_dir.exists():
         shutil.rmtree(lite_dir)
     lite_dir.mkdir(parents=True, exist_ok=True)
@@ -289,19 +341,13 @@ def main():
     cp_index = pd.read_parquet(store_src / "cp_index.parquet")
     cp_ids = cp_index["pert_id"].tolist()
     n_cp = len(cp_ids)
+    assert n_cp < 65536, f"n_cp={n_cp} exceeds uint16 limit"
     mdir = store_src / "matrices"
 
-    # Verify K-PRL delta mask against Pan-Cell
     pan_z = np.load(mdir / "pan_cp_zscore.npy", mmap_mode="r")
-    kprl_z = np.load(mdir / "kprl_cp_zscore.npy", mmap_mode="r")
-    kprl_diff_mask = np.abs(kprl_z - pan_z).max(axis=1) > 1e-6
-    print(f"[verify] K-PRL differs from Pan-Cell on {int(kprl_diff_mask.sum())}/{n_cp} rows")
-
     contexts = [
         ("pan", "pan_cp_zscore.npy", "pan_cp_ranks.npy", "pan_absranks.npy",
          "tau_null_tables_pan.npz", np.ones(n_cp, dtype=bool), "pan"),
-        ("kprl_delta", "kprl_cp_zscore.npy", "kprl_ranks.npy", "kprl_absranks.npy",
-         "tau_null_tables_kprl.npz", kprl_diff_mask, "kprl"),
     ]
     for ctx in ("renal_epi", "renal_immune", "renal_endo"):
         z_fn = f"{ctx}_cp_zscore.npy"
@@ -316,12 +362,12 @@ def main():
     for name, z_fn, r_fn, ar_fn, tau_fn, mask, f_ctx in contexts:
         build_context(
             name, mdir / z_fn, mdir / r_fn, mdir / ar_fn, mdir / tau_fn,
-            mask, lite_dir / "matrices" / name, cp_ids, f_ctx,
+            mask, lite_dir / "matrices" / name, cp_ids, f_ctx, store_src=store_src,
         )
         manifest_ctx[name] = {"n_active": int(mask.sum())}
 
     build_top_genes(store_src, lite_dir / "matrices" / "compound_top_genes.npz", top_n=50)
-    copy_compact_assets(store_src, lite_dir)
+    copy_compact_assets(store_src, lite_dir, base_store=base_store)
 
     db_dst = lite_dir / "nephroperturb.db"
     shutil.copy2(store_src / "nephroperturb.db", db_dst)

@@ -8,6 +8,8 @@ max_steps: 4
 allowed_tools:
   - find_safe_analogs
   - profile_compound
+  - get_target_mechanism_edges
+  - get_screening_run
   - search_literature
 requires_literature: true
 output_sections:
@@ -31,3 +33,9 @@ Write one flowing paragraph describing the molecular targets, signaling pathways
 Write **one to two cohesive prose paragraphs** synthesizing the neighbor's published renal efficacy and safety findings with inline `[PMID:<digits>]` citations, noting whether kidney evidence is well established or unexplored.
 ### 4. Translational Recommendation & Next Steps
 Write 2 concise sentences on the expected pharmacological profile and the safest direction for scaffold optimization. Do NOT write a manual References section (auto-appended). Never invent identifiers or numbers.
+
+
+## Screening & Mechanism Evidence Grounding Rules
+- If an explicit `run_id` is supplied, call `get_screening_run(run_id=...)` (never pass raw file paths in prose).
+- Always distinguish **Disease Therapeutic Direction** (target hypothesis), **Compound Functional Direction** (per-edge evidence; `unknown` if missing), and **Computational Binding Hypothesis** (Vina/pocket/contacts).
+- NEVER treat LINCS knockdown mimicry or ECFP4 similarity as direct physical binding proof, and NEVER attribute neighbor literature to novel uncharacterized library compounds.

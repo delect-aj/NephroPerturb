@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    16:
+HEADER 0  - Pocket Score                      : 0.1157
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 4.0550
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6445
+HEADER 5  - Mean B-factor of pocket residues  : 0.1917
+HEADER 6  - Hydrophobicity Score              : -9.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 474.2294
+HEADER 10 - Pocket volume (convex hull)       : 13.7813
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0526
+ATOM   9408    O SER A1231      17.638  29.008   4.603  0.00  0.00           O 0
+ATOM   9404    N SER A1231      15.911  31.011   6.086  0.46  2.19           N 0
+ATOM   9384    O GLU A1228      19.483  33.343   9.559  0.00  0.00           O 0
+ATOM   9409   OG SER A1231      17.623  32.065   4.076  0.16  4.29           O 0
+ATOM   9396    N ASP A1230      16.344  32.077   8.845  0.00  0.00           N 0
+ATOM   9391    C PRO A1229      16.427  31.544  10.071  0.00  0.00           C 0
+ATOM   9405   CA SER A1231      15.790  30.533   4.691  0.00  0.00           C 0
+ATOM   9398    C ASP A1230      15.160  32.010   6.578  0.00  0.00           C 0
+ATOM   9402  OD1 ASP A1230      12.276  31.918   8.623  0.00  0.00           O 0
+ATOM   9414    O LEU A1232      13.754  26.264   3.812  0.00  0.00           O 0
+ATOM   9400    O ASP A1230      14.601  32.791   5.809  0.58  2.14           O 0
+ATOM   9393    O PRO A1229      15.432  31.106  10.646  0.00  0.00           O 0
+ATOM   9397   CA ASP A1230      15.053  32.144   8.120  0.00  0.00           C 0
+ATOM   9406    C SER A1231      16.435  29.158   4.441  0.00  0.00           C 0
+ATOM   9410    N LEU A1232      15.631  28.167   4.017  0.00  0.00           N 0
+ATOM   9390   CA PRO A1229      17.809  31.443  10.753  0.00  0.00           C 0
+ATOM   9392   CB PRO A1229      17.796  30.490  11.957  0.00  0.00           C 0
+ATOM   9461  NH1 ARG A1237       9.027  22.443  10.691  0.00  0.00           N 0
+ATOM   9462  NH2 ARG A1237      11.081  22.120  11.500  0.00  0.00           N 0
+TER
+END

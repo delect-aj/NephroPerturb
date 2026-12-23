@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    15:
+HEADER 0  - Pocket Score                      : -0.0302
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.5719
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4222
+HEADER 5  - Mean B-factor of pocket residues  : 0.4216
+HEADER 6  - Hydrophobicity Score              : 61.5714
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 81.7549
+HEADER 10 - Pocket volume (convex hull)       : 0.4812
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6875
+ATOM   1193  CD1 LEU A 151     -17.932   1.303   8.828  0.00  0.00           C 0
+ATOM   1896   CB SER A 247     -17.463  -3.821   8.892  0.00  0.00           C 0
+ATOM   2925  CD2 LEU A 378     -14.405   1.432  10.293  0.00  0.00           C 0
+ATOM   1215   CB ASN A 154     -19.905  -1.009  12.706  0.00  0.00           C 0
+ATOM   1868  CD2 LEU A 243     -18.664  -3.422  15.660  0.00  0.00           C 0
+ATOM   1898   OG SER A 247     -16.253  -4.289   9.437  0.63  4.29           O 0
+ATOM   1865    O LEU A 243     -18.055  -6.015  11.928  0.00  0.00           O 0
+ATOM   1256  CD1 LEU A 158     -15.470  -0.428  15.449  0.00  0.00           C 0
+ATOM   2924  CD1 LEU A 378     -14.444   1.129  12.714  0.00  0.00           C 0
+ATOM   1875  CG2 VAL A 244     -13.602  -5.378  13.573  0.00  0.00           C 0
+ATOM   1870   CA VAL A 244     -15.259  -6.499  12.020  0.00  0.00           C 0
+ATOM   1863    C LEU A 243     -17.566  -6.507  12.945  0.00  0.00           C 0
+ATOM   1869    N VAL A 244     -16.257  -6.750  13.075  0.00  0.00           N 0
+TER
+END

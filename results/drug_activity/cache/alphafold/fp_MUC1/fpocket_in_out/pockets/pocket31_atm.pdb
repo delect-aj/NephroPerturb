@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    31:
+HEADER 0  - Pocket Score                      : -0.1641
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9521
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4719
+HEADER 5  - Mean B-factor of pocket residues  : 0.3214
+HEADER 6  - Hydrophobicity Score              : 2.1111
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 2.5556
+HEADER 9  - Pocket volume (Monte Carlo)       : 181.9321
+HEADER 10 - Pocket volume (convex hull)       : 3.6381
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3750
+ATOM   1823   OG SER A 270      56.026  10.633 -37.595  0.92  2.14           O 0
+ATOM   1826    C THR A 271      54.395  13.732 -33.081  0.00  0.00           C 0
+ATOM   1822    O SER A 270      55.034  10.115 -34.552  0.77  2.14           O 0
+ATOM   1820    C SER A 270      55.983  10.903 -34.528  0.00  0.00           C 0
+ATOM   1828    O THR A 271      55.127  14.688 -33.342  0.69  4.29           O 0
+ATOM   1821   CB SER A 270      57.004  11.302 -36.822  0.00  0.00           C 0
+ATOM   1831    N ALA A 272      53.064  13.833 -33.054  0.67  2.19           N 0
+ATOM   1800   CG PRO A 266      51.538   9.911 -38.876  0.00  0.00           C 0
+ATOM   1834   CB ALA A 272      50.998  14.853 -33.861  0.00  0.00           C 0
+ATOM   1832   CA ALA A 272      52.361  15.108 -33.205  0.00  0.00           C 0
+ATOM   1668   CG PRO A 246      55.604  13.936 -40.617  0.00  0.00           C 0
+ATOM   1783  OG1 THR A 264      49.864  13.989 -40.217  0.66  9.64           O 0
+ATOM   1780   CB THR A 264      50.646  14.333 -41.335  0.00  0.00           C 0
+ATOM   1782  CG2 THR A 264      50.818  15.848 -41.330  0.00  0.00           C 0
+ATOM   1690    O SER A 250      58.776  14.369 -36.092  0.57  1.07           O 0
+ATOM   1702   CB ALA A 252      54.660  19.115 -35.986  0.00  0.00           C 0
+ATOM   1651  OG1 THR A 244      53.660  17.696 -42.334  0.43  9.64           O 0
+ATOM   1699    N ALA A 252      56.648  18.160 -34.943  0.52  1.09           N 0
+TER
+END

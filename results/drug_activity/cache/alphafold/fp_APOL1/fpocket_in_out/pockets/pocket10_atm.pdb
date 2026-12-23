@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    10:
+HEADER 0  - Pocket Score                      : -0.0147
+HEADER 1  - Drug Score                        : 0.0083
+HEADER 2  - Number of alpha spheres           :    34
+HEADER 3  - Mean alpha-sphere radius          : 3.7529
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4317
+HEADER 5  - Mean B-factor of pocket residues  : 0.6969
+HEADER 6  - Hydrophobicity Score              : 56.1429
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 144.1760
+HEADER 10 - Pocket volume (convex hull)       : 4.4653
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 27.0000
+HEADER 13 - Number of apolar alpha sphere     :    28
+HEADER 14 - Proportion of apolar alpha sphere : 0.8235
+ATOM    400  CE3 TRP A  55       5.763  13.330 -18.514  0.00  0.00           C 0
+ATOM    865    O ALA A 114       4.951   7.665 -15.553  0.58  2.14           O 0
+ATOM    885   CB ASN A 117       3.190  10.721 -16.304  0.00  0.00           C 0
+ATOM    398  CD2 TRP A  55       6.420  13.030 -19.728  0.00  0.00           C 0
+ATOM    396   CG TRP A  55       7.778  12.619 -20.092  0.00  0.00           C 0
+ATOM    376   CG LEU A  52       7.506   7.432 -22.421  0.00  0.00           C 0
+ATOM    526  CD1 ILE A  72       9.252   6.083 -17.959  0.00  0.00           C 0
+ATOM    864   CB ALA A 114       8.261   8.056 -15.190  0.00  0.00           C 0
+ATOM    525  CG2 ILE A  72       6.762   4.295 -18.822  0.00  0.00           C 0
+ATOM    862   CA ALA A 114       6.961   8.678 -14.694  0.00  0.00           C 0
+ATOM    394   CB TRP A  55       8.960  12.345 -19.194  0.00  0.00           C 0
+ATOM    922  OE1 GLN A 121       1.093   7.789 -22.064  0.74  5.36           O 0
+ATOM    377  CD1 LEU A  52       6.043   7.715 -22.790  0.00  0.00           C 0
+ATOM    891   CA LEU A 118       1.727   6.373 -17.093  0.00  0.00           C 0
+ATOM    896  CD1 LEU A 118       2.355   3.956 -19.048  0.00  0.00           C 0
+ATOM    893   CB LEU A 118       2.748   5.238 -16.876  0.00  0.00           C 0
+ATOM    890    N LEU A 118       2.193   7.594 -16.427  0.00  0.00           N 0
+ATOM    375    O LEU A  52       9.868  10.077 -21.752  0.46  1.07           O 0
+ATOM    921  NE2 GLN A 121       1.779   9.782 -21.472  0.76  9.84           N 0
+ATOM    399  CE2 TRP A  55       5.641  13.135 -20.923  0.00  0.00           C 0
+TER
+END

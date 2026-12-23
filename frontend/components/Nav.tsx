@@ -79,6 +79,19 @@ function Icon({ name }: { name: string }) {
           <path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" />
         </svg>
       );
+    case "metabolic":
+      return (
+        <svg {...p}>
+          <path d="M12 3v18M5 8l7-4 7 4M5 16l7 4 7-4" />
+        </svg>
+      );
+    case "cadd":
+      return (
+        <svg {...p}>
+          <path d="M9 3h6v4l3 5v6a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3v-6l3-5V3Z" />
+          <path d="M8 15h8" />
+        </svg>
+      );
     default:
       return (
         <svg {...p}>
@@ -92,12 +105,15 @@ function Icon({ name }: { name: string }) {
 const LINKS = [
   ["/", "Agent Console", "agent"],
   ["/skills", "Agent Skills", "skills"],
+  ["/metabolic-risk", "Metabolic Rescue", "metabolic"],
+  ["/target-screening", "Target & ADMET Lab", "cadd"],
   ["/workbench", "Signature Workbench", "workbench"],
   ["/pathway-tf", "Pathway & TF Search", "pathway"],
   ["/target", "Target & Genetics", "target"],
   ["/compound", "Compound Explorer", "compound"],
   ["/structure", "Structure Search", "structure"],
   ["/cases", "Disease Cohorts", "cases"],
+  ["/docs", "API & MCP Docs", "docs"],
 ] as const;
 
 export default function Nav() {
@@ -119,16 +135,16 @@ export default function Nav() {
       <div className="brand-wrap">
         <img
           src="/logo.svg"
-          alt="NephroPerturb logo"
+          alt="RenalKB–NephroAgent logo"
           width={34}
           height={34}
           className="brand-logo"
         />
         <div className="brand">
-          Nephro<span>Perturb</span>
+          Renal<span>KB</span>
         </div>
       </div>
-      <div className="tagline">Kidney perturbation knowledge base</div>
+      <div className="tagline">RenalKB–NephroAgent v2</div>
       <nav className="nav">
         {LINKS.map(([href, label, icon]) => (
           <Link
@@ -146,7 +162,7 @@ export default function Nav() {
         <span className={`status-dot ${health ? "online" : ""}`} />
         <span>
           {health
-            ? `v${health.version || "1.1.2"} · ${health.mode === "lite" ? "Lite (1-core)" : "Full"}`
+            ? `v${health.version || "2.0.0"} · ${health.mode === "lite" ? "Lite (1-core)" : "Full"}`
             : offline
             ? "API offline"
             : "Connecting..."}

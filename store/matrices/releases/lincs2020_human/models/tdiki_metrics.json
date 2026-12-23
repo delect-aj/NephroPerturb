@@ -1,0 +1,211 @@
+{
+  "arch": "v3",
+  "mode": "structure_only_protective",
+  "structure_expert": {
+    "winner": "lightgbm",
+    "candidates": {
+      "elasticnet": {
+        "auroc": 0.7478938922876341,
+        "auprc": 0.8044501472646667,
+        "brier": 0.20709037961116722,
+        "kappa": 0.3553263163090288
+      },
+      "l2": {
+        "auroc": 0.7034650486410591,
+        "auprc": 0.7735125718439716,
+        "brier": 0.2539675449319803,
+        "kappa": 0.28536173048210167
+      },
+      "extratrees": {
+        "auroc": 0.7613077925985359,
+        "auprc": 0.8126460799852224,
+        "brier": 0.21274419602500735,
+        "kappa": 0.36931635818979347
+      },
+      "lightgbm": {
+        "auroc": 0.7689800421221543,
+        "auprc": 0.8235318730804049,
+        "brier": 0.20131440604685005,
+        "kappa": 0.3932997412501703
+      },
+      "blend_et_enet": {
+        "auroc": 0.7644168087453614,
+        "auprc": 0.8198594572848437,
+        "brier": 0.20181855858029643,
+        "kappa": 0.36581250531069065
+      }
+    }
+  },
+  "tx_expert": {
+    "n": 405,
+    "auroc": 0.5768854678567846,
+    "auprc": 0.6444107251718316,
+    "brier": 0.2568972373700186
+  },
+  "fused_oof_auroc": 0.7665981345903119,
+  "struct_oof_auroc": 0.7689800421221543,
+  "n_train": 405,
+  "n_positive": 236,
+  "n_with_renal": 405,
+  "cv": "5-fold GroupKFold by InChIKey-14; scaffold weights; sample_weight everywhere",
+  "tx_features": [
+    "gex_HSPA1A",
+    "gex_HSPH1",
+    "gex_DDIT3",
+    "gex_ATF4",
+    "gex_ATF6",
+    "gex_HSPA5",
+    "gex_XBP1",
+    "gex_ERN1",
+    "gex_CDKN1A",
+    "gex_GADD45A",
+    "gex_MDM2",
+    "gex_BBC3",
+    "gex_BAX",
+    "gex_TP53",
+    "gex_HMOX1",
+    "gex_NQO1",
+    "gex_TXNRD1",
+    "gex_GCLM",
+    "gex_SLC7A11",
+    "gex_GPX4",
+    "gex_SQSTM1",
+    "gex_MAP1LC3B",
+    "gex_BECN1",
+    "gex_ATG5",
+    "gex_HAVCR1",
+    "gex_LCN2",
+    "gex_SPP1",
+    "gex_SOX9",
+    "gex_VCAM1",
+    "gex_IL6",
+    "gex_CXCL8",
+    "gex_CCL2",
+    "gex_NFKB1",
+    "gex_RELA",
+    "gex_COL1A1",
+    "gex_COL3A1",
+    "gex_FN1",
+    "gex_SERPINE1",
+    "gex_TGFB1",
+    "gex_HIF1A",
+    "gex_VEGFA",
+    "gex_CA9",
+    "gex_LDHA",
+    "gex_SLC2A1",
+    "gex_PPARA",
+    "gex_PPARGC1A",
+    "gex_CPT1A",
+    "gex_ACADM",
+    "gex_CASP1",
+    "gex_NLRP3",
+    "gex_GSDMD",
+    "gex_IL1B",
+    "gex_IL18",
+    "pw_Androgen",
+    "pw_EGFR",
+    "pw_Estrogen",
+    "pw_Hypoxia",
+    "pw_JAK-STAT",
+    "pw_MAPK",
+    "pw_NFkB",
+    "pw_PI3K",
+    "pw_TGFb",
+    "pw_TNFa",
+    "pw_Trail",
+    "pw_VEGF",
+    "pw_WNT",
+    "pw_p53",
+    "mod_Apoptosis_p53",
+    "mod_Autophagy",
+    "mod_Complement",
+    "mod_ECM_fibrosis",
+    "mod_ER_stress_UPR",
+    "mod_Ferroptosis_pyroptosis",
+    "mod_Hypoxia",
+    "mod_Inflammation_NFkB",
+    "mod_PT_FAO_mito",
+    "mod_Podocyte_slit",
+    "mod_RAAS",
+    "mod_TGFb_SMAD",
+    "mod_Tubular_injury_KIM1",
+    "tas_renal"
+  ],
+  "struct_features": 2292,
+  "selected_struct_arch": "v3_joint",
+  "v2_2d_baseline": {
+    "winner": "elasticnet",
+    "candidates": {
+      "elasticnet": {
+        "auroc": 0.7395697522816168,
+        "auprc": 0.7952424820344541,
+        "brier": 0.21159499775408716,
+        "kappa": 0.36741320149060996
+      },
+      "l2": {
+        "auroc": 0.687819677063484,
+        "auprc": 0.7759132864792672,
+        "brier": 0.2660212642058644,
+        "kappa": 0.22719500408891524
+      },
+      "extratrees": {
+        "auroc": 0.7394945341490321,
+        "auprc": 0.8003081124760998,
+        "brier": 0.21908470404115196,
+        "kappa": 0.3360344746826549
+      },
+      "lightgbm": {
+        "auroc": 0.7357837729415304,
+        "auprc": 0.813412608111339,
+        "brier": 0.2193353238323059,
+        "kappa": 0.34206773397487567
+      }
+    }
+  },
+  "v3_joint_candidates": {
+    "winner": "lightgbm",
+    "candidates": {
+      "elasticnet": {
+        "auroc": 0.7478938922876341,
+        "auprc": 0.8044501472646667,
+        "brier": 0.20709037961116722,
+        "kappa": 0.3553263163090288
+      },
+      "l2": {
+        "auroc": 0.7034650486410591,
+        "auprc": 0.7735125718439716,
+        "brier": 0.2539675449319803,
+        "kappa": 0.28536173048210167
+      },
+      "extratrees": {
+        "auroc": 0.7613077925985359,
+        "auprc": 0.8126460799852224,
+        "brier": 0.21274419602500735,
+        "kappa": 0.36931635818979347
+      },
+      "lightgbm": {
+        "auroc": 0.7689800421221543,
+        "auprc": 0.8235318730804049,
+        "brier": 0.20131440604685005,
+        "kappa": 0.3932997412501703
+      },
+      "blend_et_enet": {
+        "auroc": 0.7644168087453614,
+        "auprc": 0.8198594572848437,
+        "brier": 0.20181855858029643,
+        "kappa": 0.36581250531069065
+      }
+    }
+  },
+  "sub_experts": {
+    "3d_compact_auroc": 0.7195993380804333,
+    "transporter_auroc": 0.6325594223247417
+  },
+  "uq_ad": {
+    "ad_cutoff": 0.4882,
+    "in_domain_fraction_library": 0.4072,
+    "oof_all_auroc": 0.769,
+    "oof_in_domain_auroc": 0.7772,
+    "oof_in_domain_coverage": 0.8
+  }
+}

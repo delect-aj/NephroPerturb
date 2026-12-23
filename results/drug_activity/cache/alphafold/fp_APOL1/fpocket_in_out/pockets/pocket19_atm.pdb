@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0626
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.7284
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3673
+HEADER 5  - Mean B-factor of pocket residues  : 0.3759
+HEADER 6  - Hydrophobicity Score              : 47.6250
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 119.0784
+HEADER 10 - Pocket volume (convex hull)       : 1.2547
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.8333
+ATOM   2750   CB SER A 356      -9.012  -3.116  10.942  0.00  0.00           C 0
+ATOM   2923   CG LEU A 378     -13.921   2.045  11.609  0.00  0.00           C 0
+ATOM   2716   CG LEU A 352     -10.303   1.904   8.340  0.00  0.00           C 0
+ATOM   2925  CD2 LEU A 378     -14.405   1.432  10.293  0.00  0.00           C 0
+ATOM   2893  CG1 VAL A 374     -11.424  -0.166  14.599  0.00  0.00           C 0
+ATOM   2924  CD1 LEU A 378     -14.444   1.129  12.714  0.00  0.00           C 0
+ATOM   2725  CG2 VAL A 353     -12.842  -2.092   6.765  0.00  0.00           C 0
+ATOM   2715    O LEU A 352      -8.519  -0.970   8.167  0.00  0.00           O 0
+ATOM   2917  OE2 GLU A 377      -7.692   2.664  12.399  0.47  8.57           O 0
+ATOM   2720   CA VAL A 353     -10.399  -2.624   6.960  0.00  0.00           C 0
+ATOM   1875  CG2 VAL A 244     -13.602  -5.378  13.573  0.00  0.00           C 0
+ATOM   1898   OG SER A 247     -16.253  -4.289   9.437  0.63  4.29           O 0
+ATOM   2752   OG SER A 356      -9.699  -4.103  10.187  0.88  1.07           O 0
+ATOM   1874  CG1 VAL A 244     -12.740  -6.448  11.524  0.00  0.00           C 0
+TER
+END

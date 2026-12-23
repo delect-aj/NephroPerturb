@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.0534
+HEADER 1  - Drug Score                        : 0.0156
+HEADER 2  - Number of alpha spheres           :    27
+HEADER 3  - Mean alpha-sphere radius          : 3.9355
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4666
+HEADER 5  - Mean B-factor of pocket residues  : 0.9693
+HEADER 6  - Hydrophobicity Score              : 9.8571
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 266.2795
+HEADER 10 - Pocket volume (convex hull)       : 9.6960
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.6296
+ATOM   5550  OD2 ASP A 695      -8.236  -9.637  25.515  0.00  0.00           O 0
+ATOM   5140   CZ PHE A 647      -9.945  -5.303  27.617  0.00  0.00           C 0
+ATOM   5293  CD1 ILE A 665      -8.656  -9.891  31.748  0.00  0.00           C 0
+ATOM   5290    O ILE A 665      -5.812  -5.837  31.680  0.74  1.07           O 0
+ATOM   5515   CA ARG A 692      -4.687  -5.717  26.678  0.00  0.00           C 0
+ATOM   5289   CB ILE A 665      -6.592  -8.685  32.725  0.00  0.00           C 0
+ATOM   5519   CG ARG A 692      -3.762  -5.712  29.034  0.00  0.00           C 0
+ATOM   5484    O GLN A 688      -1.753  -7.838  27.456  0.56  1.07           O 0
+ATOM   5485   CG GLN A 688      -0.807  -8.919  30.485  0.00  0.00           C 0
+ATOM   5508   CB LYS A 691      -4.314 -10.096  25.647  0.00  0.00           C 0
+ATOM   5511   CD LYS A 691      -4.274 -12.571  25.988  0.00  0.00           C 0
+ATOM   5292  CG2 ILE A 665      -5.919  -9.912  33.362  0.00  0.00           C 0
+ATOM   5514    N ARG A 692      -4.175  -6.973  26.109  0.00  0.00           N 0
+ATOM   5475   CB ASN A 687       0.995 -13.240  25.500  0.00  0.00           C 0
+ATOM   5480    N GLN A 688       0.432 -10.553  27.254  0.00  0.00           N 0
+ATOM   5513   NZ LYS A 691      -4.385 -15.035  26.223  0.00  0.00           N 0
+ATOM   5474    C ASN A 687       0.094 -10.953  26.024  0.00  0.00           C 0
+ATOM   5481   CA GLN A 688      -0.445  -9.727  28.085  0.00  0.00           C 0
+ATOM   5483   CB GLN A 688       0.106  -9.693  29.514  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    46:
+HEADER 0  - Pocket Score                      : -0.2888
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.8516
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5081
+HEADER 5  - Mean B-factor of pocket residues  : 0.1065
+HEADER 6  - Hydrophobicity Score              : 17.5714
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 2.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 296.8343
+HEADER 10 - Pocket volume (convex hull)       : 20.5265
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   6290   CD PRO A 946     -74.978  -4.110  93.534  0.00  0.00           C 0
+ATOM   6289   CG PRO A 946     -75.226  -5.615  93.509  0.00  0.00           C 0
+ATOM   6404    O SER A 964     -76.026  -4.976  99.421  0.33  7.50           O 0
+ATOM   6410    O ALA A 965     -79.239  -6.019  98.380  0.52  7.50           O 0
+ATOM   6417    N GLY A 967     -82.868  -8.667  96.267  0.30  3.28           N 0
+ATOM   6303  CD2 LEU A 948     -83.300  -7.680  90.592  0.00  0.00           C 0
+ATOM   6415    O SER A 966     -81.940  -6.645  96.637  0.00  0.00           O 0
+ATOM   6413    C SER A 966     -81.937  -7.853  96.837  0.00  0.00           C 0
+ATOM   6287   CB PRO A 946     -76.160  -5.778  92.313  0.00  0.00           C 0
+ATOM   6411    N SER A 966     -79.517  -8.233  98.003  0.00  0.00           N 0
+ATOM   6288    O PRO A 946     -77.619  -3.307  90.945  0.00  0.00           O 0
+ATOM   6408    C ALA A 965     -78.829  -7.166  98.484  0.00  0.00           C 0
+ATOM   6406    N ALA A 965     -76.231  -7.218  99.325  0.59  8.75           N 0
+ATOM   6293    C ALA A 947     -78.945  -5.996  88.376  0.00  0.00           C 0
+ATOM   6296    N LEU A 948     -80.279  -6.002  88.311  0.59  3.28           N 0
+ATOM   6295    O ALA A 947     -78.286  -7.036  88.341  0.40  5.36           O 0
+ATOM   6301   CG LEU A 948     -83.028  -6.446  89.734  0.00  0.00           C 0
+ATOM   6420    O GLY A 967     -84.966  -7.878  93.630  0.73  5.36           O 0
+ATOM   6302  CD1 LEU A 948     -84.302  -5.606  89.678  0.00  0.00           C 0
+ATOM   6297   CA LEU A 948     -81.082  -7.226  88.234  0.00  0.00           C 0
+TER
+END

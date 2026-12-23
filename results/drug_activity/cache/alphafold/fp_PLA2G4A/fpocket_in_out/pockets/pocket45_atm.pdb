@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.1022
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6954
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5115
+HEADER 5  - Mean B-factor of pocket residues  : 0.1378
+HEADER 6  - Hydrophobicity Score              : 30.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 224.3908
+HEADER 10 - Pocket volume (convex hull)       : 8.3393
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0667
+ATOM   4022    O PHE A 510     -22.403  32.079  -3.623  0.49  5.36           O 0
+ATOM   5002   CE MET A 630     -24.777  28.070   1.695  0.00  0.00           C 0
+ATOM   4033    O ALA A 511     -21.069  29.883   0.286  0.34  6.43           O 0
+ATOM   4057  OD2 ASP A 514     -24.477  35.458   2.399  0.00  0.00           O 0
+ATOM   4030   CA ALA A 511     -21.200  30.111  -2.083  0.00  0.00           C 0
+ATOM   4032   CB ALA A 511     -21.262  28.614  -2.404  0.00  0.00           C 0
+ATOM   4044   CB GLN A 513     -18.987  36.261  -0.300  0.00  0.00           C 0
+ATOM   4041    N GLN A 513     -19.014  33.875   0.427  0.68  3.28           N 0
+ATOM   4055   CG ASP A 514     -23.406  35.855   2.915  0.00  0.00           C 0
+ATOM   4056  OD1 ASP A 514     -22.973  37.022   2.801  0.73  5.36           O 0
+ATOM   4031    C ALA A 511     -20.569  30.405  -0.705  0.00  0.00           C 0
+ATOM   4050    N ASP A 514     -20.368  34.854   2.721  0.72  2.19           N 0
+ATOM   4053   CB ASP A 514     -22.618  34.832   3.748  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    27:
+HEADER 0  - Pocket Score                      : 0.0886
+HEADER 1  - Drug Score                        : 0.0305
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 4.0466
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6396
+HEADER 5  - Mean B-factor of pocket residues  : 0.0416
+HEADER 6  - Hydrophobicity Score              : 6.6667
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 294.6389
+HEADER 10 - Pocket volume (convex hull)       : 10.7376
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 16.0000
+HEADER 13 - Number of apolar alpha sphere     :    17
+HEADER 14 - Proportion of apolar alpha sphere : 0.7083
+ATOM   9221  OE2 GLU A1207      62.733  -2.686   4.245  0.00  0.00           O 0
+ATOM   9213    N GLU A1207      62.534   0.530   1.299  0.00  0.00           N 0
+ATOM   9209   CB PRO A1206      65.088   2.257   0.885  0.00  0.00           C 0
+ATOM   9207   CA PRO A1206      64.425   1.226  -0.043  0.00  0.00           C 0
+ATOM   9217    O GLU A1207      62.139   2.461   3.252  0.65  1.07           O 0
+ATOM   9205  CZ3 TRP A1205      59.204  -1.689  -2.166  0.00  0.00           C 0
+ATOM   9203  CH2 TRP A1205      58.721  -2.810  -2.865  0.00  0.00           C 0
+ATOM   9218   CG GLU A1207      61.248  -1.859   2.564  0.00  0.00           C 0
+ATOM   9220  OE1 GLU A1207      60.764  -3.684   4.041  0.00  0.00           O 0
+ATOM   9204  CZ2 TRP A1205      59.624  -3.698  -3.475  0.00  0.00           C 0
+ATOM   9202  NE1 TRP A1205      62.117  -4.118  -3.821  0.79  4.37           N 0
+ATOM   9219   CD GLU A1207      61.603  -2.812   3.719  0.00  0.00           C 0
+ATOM   9198  CD1 TRP A1205      63.283  -3.491  -3.424  0.00  0.00           C 0
+ATOM   9195   CB TRP A1205      63.954  -1.425  -2.085  0.00  0.00           C 0
+ATOM   9200  CE2 TRP A1205      61.000  -3.447  -3.368  0.00  0.00           C 0
+ATOM   9201  CE3 TRP A1205      60.587  -1.445  -2.071  0.00  0.00           C 0
+ATOM   9197   CG TRP A1205      62.982  -2.369  -2.729  0.00  0.00           C 0
+ATOM   9199  CD2 TRP A1205      61.522  -2.319  -2.668  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,63 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.2727
+HEADER 1  - Drug Score                        : 0.1039
+HEADER 2  - Number of alpha spheres           :    64
+HEADER 3  - Mean alpha-sphere radius          : 3.9226
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4543
+HEADER 5  - Mean B-factor of pocket residues  : 0.3314
+HEADER 6  - Hydrophobicity Score              : 2.6842
+HEADER 7  - Polarity Score                    :    11
+HEADER 8  - Amino Acid based volume Score     : 2.5789
+HEADER 9  - Pocket volume (Monte Carlo)       : 488.9135
+HEADER 10 - Pocket volume (convex hull)       : 50.8858
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 20.5517
+HEADER 13 - Number of apolar alpha sphere     :    29
+HEADER 14 - Proportion of apolar alpha sphere : 0.4531
+ATOM   2218    O SER A 330      42.569  -2.006 -29.750  0.68  3.21           O 0
+ATOM   2196   CG PRO A 326      38.553  -0.971 -33.575  0.00  0.00           C 0
+ATOM   2356    O THR A 351      39.620  -1.662 -26.258  0.74  3.21           O 0
+ATOM   2227    N ALA A 332      41.566   1.636 -27.552  0.57  1.09           N 0
+ATOM   2230   CB ALA A 332      39.708   3.136 -28.063  0.00  0.00           C 0
+ATOM   2362   CB ALA A 352      35.681  -0.436 -26.001  0.00  0.00           C 0
+ATOM   2311  OG1 THR A 344      33.390   0.354 -32.092  0.32  9.64           O 0
+ATOM   2224    O THR A 331      43.724   2.115 -27.973  0.73  3.21           O 0
+ATOM   2064   CG PRO A 306      43.183   2.690 -35.312  0.00  0.00           C 0
+ATOM   2095    N ALA A 312      45.599   5.527 -29.359  0.62  1.09           N 0
+ATOM   2086    O SER A 310      46.862   1.634 -31.078  0.75  2.14           O 0
+ATOM   2217   CB SER A 330      44.473  -0.918 -32.025  0.00  0.00           C 0
+ATOM   2085   CB SER A 310      48.181   2.757 -33.645  0.00  0.00           C 0
+ATOM   2360   CA ALA A 352      37.124  -0.636 -25.516  0.00  0.00           C 0
+ATOM   2228   CA ALA A 332      41.129   3.032 -27.490  0.00  0.00           C 0
+ATOM   2310  CG2 THR A 344      34.566   2.182 -33.034  0.00  0.00           C 0
+ATOM   2179  OG1 THR A 324      37.624   3.573 -34.028  0.00  0.00           O 0
+ATOM   2349   CB SER A 350      40.054  -4.536 -30.395  0.00  0.00           C 0
+ATOM   2090    C THR A 311      46.896   5.238 -29.471  0.00  0.00           C 0
+ATOM   2092    O THR A 311      47.746   6.091 -29.735  0.76  3.21           O 0
+ATOM   2178  CG2 THR A 324      38.904   5.321 -34.977  0.00  0.00           C 0
+ATOM   1954    O SER A 290      51.039   6.069 -33.050  0.87  5.36           O 0
+ATOM   1966   CB ALA A 292      47.609  10.889 -31.849  0.00  0.00           C 0
+ATOM   1963    N ALA A 292      49.549   9.626 -31.075  0.67  3.28           N 0
+ATOM   2062   CB PRO A 306      44.499   1.933 -35.446  0.00  0.00           C 0
+ATOM   2219   OG SER A 330      43.240  -1.232 -32.647  0.73  2.14           O 0
+ATOM   2194   CB PRO A 326      39.884  -1.698 -33.728  0.00  0.00           C 0
+ATOM   2222    C THR A 331      42.843   1.288 -27.732  0.00  0.00           C 0
+ATOM   2359    N ALA A 352      37.485  -2.049 -25.664  0.00  0.00           N 0
+ATOM   2351   OG SER A 350      38.783  -4.776 -30.972  0.00  0.00           O 0
+ATOM   2354    C THR A 351      38.724  -2.451 -25.953  0.00  0.00           C 0
+ATOM   2350    O SER A 350      38.152  -5.461 -28.135  0.66  5.36           O 0
+ATOM   2328   CG PRO A 346      34.136  -4.095 -31.557  0.00  0.00           C 0
+ATOM   2096   CA ALA A 312      45.089   6.900 -29.372  0.00  0.00           C 0
+ATOM   2098   CB ALA A 312      43.693   6.908 -30.011  0.00  0.00           C 0
+ATOM   2047  OG1 THR A 304      41.859   6.966 -36.188  0.64  9.64           O 0
+ATOM   1932   CG PRO A 286      47.340   6.097 -37.106  0.00  0.00           C 0
+ATOM   2046  CG2 THR A 304      42.895   8.845 -37.190  0.00  0.00           C 0
+ATOM   1915  OG1 THR A 284      45.884  10.375 -38.068  0.68  9.64           O 0
+ATOM   2044   CB THR A 304      42.575   7.360 -37.334  0.00  0.00           C 0
+ATOM   2176   CB THR A 324      38.392   3.897 -35.160  0.00  0.00           C 0
+TER
+END

@@ -22,10 +22,9 @@ import pandas as pd
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ROOT, paths  # noqa: E402
+from common import ROOT, load_settings, paths, resolve_store  # noqa: E402
 
 CONTEXTS = {
-    "kprl": "kprl_cp_zscore.npy",
     "pan": "pan_cp_zscore.npy",
     "renal_epi": "renal_epi_cp_zscore.npy",
     "renal_endo": "renal_endo_cp_zscore.npy",
@@ -109,8 +108,8 @@ def run_ulm(dc, mat, net, chunk):
     return pd.concat(acts), pd.concat(pvals)
 
 
-def module_activities(matrix, net, pert_ids):
-    genes = pd.read_parquet(paths()["store"] / "genes" / "gene_universe.parquet")
+def module_activities(matrix, net, pert_ids, genes_path=None):
+    genes = pd.read_parquet(genes_path or (paths()["store"] / "genes" / "gene_universe.parquet"))
     symbol_to_col = {s.upper(): i for i, s in enumerate(genes["symbol"])}
     out = {}
     for source, sub in net.groupby("source"):
@@ -130,12 +129,17 @@ def write_wide(mat, path):
     print(f"[write] {path} {mat.shape}")
 
 
-def precompute_expr(store):
-    """21,299 x 10 mean target-gene compartment support (0..1)."""
-    expr = pd.read_parquet(store / "annotations" / "kidney_expression.parquet")
+def precompute_expr(store, ann=None):
+    """N x 10 mean target-gene compartment support (0..1)."""
+    ann = ann or (store / "annotations")
+    expr = pd.read_parquet(ann / "kidney_expression.parquet")
     expr = expr.set_index(expr["entrez_id"].astype(str))
     cp_index = pd.read_parquet(store / "cp_index.parquet")
-    targets = pd.read_parquet(store / "annotations" / "drug_targets_hub.parquet")
+    merged_t = ann / "drug_targets_merged.parquet"
+    if merged_t.exists():
+        targets = pd.read_parquet(merged_t)
+    else:
+        targets = pd.read_parquet(ann / "drug_targets_hub.parquet")
     compounds = pd.read_parquet(store / "chem" / "compounds.parquet")
     compounds["name_lower"] = compounds["pert_iname"].fillna("").str.lower().str.strip()
     name2pids = compounds.groupby("name_lower")["pert_id"].apply(list).to_dict()
@@ -150,12 +154,23 @@ def precompute_expr(store):
                                 index=expr.index.astype(str)))
     support = pd.concat(frames, axis=1)
     edges = []
-    for lower, entrez in zip(targets["pert_iname_lower"], targets["entrez_id"]):
-        e = str(entrez)
+    ik142pids = compounds.dropna(subset=["inchikey14"]).groupby("inchikey14")["pert_id"].apply(list).to_dict() if "inchikey14" in compounds.columns else {}
+    has_pid_col = "pert_id" in targets.columns
+    valid_pids = set(cp_index["pert_id"])
+    for row in targets.itertuples(index=False):
+        e = str(row.entrez_id)
         if e not in support.index:
             continue
-        for pid in name2pids.get(lower, []):
-            edges.append((pid, e))
+        pid = getattr(row, "pert_id", None) if has_pid_col else None
+        if pid is not None and pd.notna(pid) and str(pid) in valid_pids:
+            edges.append((str(pid), e))
+        ik14 = getattr(row, "inchikey14", None)
+        if ik14 is not None and pd.notna(ik14) and str(ik14):
+            for p in ik142pids.get(str(ik14), []):
+                edges.append((p, e))
+        lower = getattr(row, "pert_iname_lower", "")
+        for p in name2pids.get(str(lower or "").strip().lower(), []):
+            edges.append((p, e))
     edges = pd.DataFrame(edges, columns=["pert_id", "entrez_id"]).drop_duplicates()
     merged = edges.merge(support.reset_index(names="entrez_id"), on="entrez_id", how="inner")
     table = merged.groupby("pert_id")[list(support.columns)].mean()
@@ -164,9 +179,11 @@ def precompute_expr(store):
     write_wide(table, store / "matrices" / "expr_kidney_cp.parquet")
 
 
-def precompute_mimicry(store):
-    """21,299 x (max, mean) cosine to target-gene KD consensus profiles."""
-    targets = pd.read_parquet(store / "annotations" / "drug_targets_hub.parquet")
+def precompute_mimicry(store, ann=None):
+    """N x (max, mean) cosine to target-gene KD consensus profiles."""
+    ann = ann or (store / "annotations")
+    merged_t = ann / "drug_targets_merged.parquet"
+    targets = pd.read_parquet(merged_t if merged_t.exists() else (ann / "drug_targets_hub.parquet"))
     compounds = pd.read_parquet(store / "chem" / "compounds.parquet")
     compounds["name_lower"] = compounds["pert_iname"].fillna("").str.lower().str.strip()
     name2pids = compounds.groupby("name_lower")["pert_id"].apply(list).to_dict()
@@ -177,19 +194,30 @@ def precompute_mimicry(store):
         if sym:
             by_symbol.setdefault(sym, []).append(int(row))
     gen_mat = np.load(store / "matrices" / "genetic_consensus.npy", mmap_mode="r")
-    kprl = np.load(store / "matrices" / "kprl_cp_zscore.npy", mmap_mode="r")
+    kprl = np.load(store / "matrices" / "pan_cp_zscore.npy", mmap_mode="r")
     cp_index = pd.read_parquet(store / "cp_index.parquet")
     row_of = dict(zip(cp_index["pert_id"], cp_index["matrix_row_idx"]))
 
     sym_of_entrez = {}
     genes = pd.read_parquet(store / "genes" / "gene_universe.parquet")
     gmap = dict(zip(genes["entrez_id"].astype(str), genes["symbol"].str.upper()))
-    for lower, entrez in zip(targets["pert_iname_lower"], targets["entrez_id"]):
-        sym = gmap.get(str(entrez))
+    ik142pids = compounds.dropna(subset=["inchikey14"]).groupby("inchikey14")["pert_id"].apply(list).to_dict() if "inchikey14" in compounds.columns else {}
+    has_pid_col = "pert_id" in targets.columns
+    valid_pids = set(cp_index["pert_id"])
+    for row in targets.itertuples(index=False):
+        sym = gmap.get(str(row.entrez_id))
         if not sym:
             continue
-        for pid in name2pids.get(lower, []):
-            sym_of_entrez.setdefault(pid, set()).add(sym)
+        pid = getattr(row, "pert_id", None) if has_pid_col else None
+        if pid is not None and pd.notna(pid) and str(pid) in valid_pids:
+            sym_of_entrez.setdefault(str(pid), set()).add(sym)
+        ik14 = getattr(row, "inchikey14", None)
+        if ik14 is not None and pd.notna(ik14) and str(ik14):
+            for p in ik142pids.get(str(ik14), []):
+                sym_of_entrez.setdefault(p, set()).add(sym)
+        lower = getattr(row, "pert_iname_lower", "")
+        for p in name2pids.get(str(lower or "").strip().lower(), []):
+            sym_of_entrez.setdefault(p, set()).add(sym)
 
     maxv = np.zeros(len(cp_index), dtype=np.float32)
     meanv = np.zeros(len(cp_index), dtype=np.float32)
@@ -221,20 +249,190 @@ def precompute_mimicry(store):
     write_wide(table, store / "matrices" / "genetic_mimicry_cp.parquet")
 
 
+def _moa_polarity(moa_text: str) -> int:
+    """Deterministic MoA polarity: -1 inhibitor/blocker/degrader, +1 agonist/activator, 0 unknown."""
+    if not moa_text or (isinstance(moa_text, float) and pd.isna(moa_text)):
+        return 0
+    low = str(moa_text).strip().lower()
+    if not low or low in {"nan", "none", "modulator"}:
+        return 0
+    neg_terms = (
+        "inhibitor", "antagonist", "blocker", "degrader", "inverse agonist",
+        "antisense", "silencer", "negative modulator", "suppressor", "downregulator",
+        "chelator",
+    )
+    pos_terms = (
+        "agonist", "activator", "opener", "stimulant", "positive modulator",
+        "inducer", "replacement", "stabilizer",
+    )
+    has_neg = any(t in low for t in neg_terms)
+    has_pos = any(t in low for t in pos_terms)
+    if has_neg and not has_pos:
+        return -1
+    if has_pos and not has_neg:
+        return 1
+    return 0
+
+
+def precompute_genetic_causal(store, ann=None):
+    """Build genetic_causal_cp.parquet integrating target_genetics_human & MoA polarity."""
+    cp_index = pd.read_parquet(store / "cp_index.parquet")
+    ann = ann or (store / "annotations")
+    tgen_path = ann / "target_genetics_human.parquet"
+    if not tgen_path.exists():
+        empty = pd.DataFrame({
+            "pert_id": cp_index["pert_id"],
+            "genetic_causal_score": np.zeros(len(cp_index), dtype=np.float32),
+            "dir_concordance": np.zeros(len(cp_index), dtype=np.int8),
+            "genetic_conflict_flag": np.zeros(len(cp_index), dtype=np.int8),
+            "gnomad_loeuf_min": np.full(len(cp_index), np.nan, dtype=np.float32),
+            "tissue_specificity_class": [None] * len(cp_index),
+        })
+        empty.to_parquet(store / "matrices" / "genetic_causal_cp.parquet", index=False)
+        print(f"[write] genetic_causal_cp.parquet empty fallback ({len(empty)} rows)")
+        return
+
+    tgen = pd.read_parquet(tgen_path)
+    tgen["entrez_id"] = tgen["entrez_id"].astype(str)
+    tgen_map = tgen.set_index("entrez_id").to_dict("index")
+
+    ts_map = {}
+    expr_path = ann / "kidney_expression.parquet"
+    if expr_path.exists():
+        expr = pd.read_parquet(expr_path, columns=["entrez_id", "tissue_specificity_class"])
+        ts_map = dict(zip(expr["entrez_id"].astype(str), expr["tissue_specificity_class"]))
+
+    compounds = pd.read_parquet(store / "chem" / "compounds.parquet")
+    compounds["name_lower"] = compounds["pert_iname"].fillna("").str.lower().str.strip()
+    name2pids = compounds.groupby("name_lower")["pert_id"].apply(list).to_dict()
+    ik142pids = compounds.dropna(subset=["inchikey14"]).groupby("inchikey14")["pert_id"].apply(list).to_dict()
+
+    # Collect (pert_id, entrez_id, moa) edges from Repurposing Hub & optional ChEMBL/OT merged targets
+    edge_records = []
+    hub_path = ann / "drug_targets_hub.parquet"
+    if hub_path.exists():
+        hub = pd.read_parquet(hub_path)
+        for lower, eid, moa in zip(hub["pert_iname_lower"], hub["entrez_id"], hub.get("moa", pd.Series(dtype=str))):
+            e_s = str(eid)
+            for pid in name2pids.get(str(lower).strip().lower(), []):
+                edge_records.append((pid, e_s, moa))
+
+    valid_pids = set(cp_index["pert_id"])
+    merged_t_path = ann / "drug_targets_merged.parquet"
+    if merged_t_path.exists():
+        mt = pd.read_parquet(merged_t_path)
+        for pid, ik14, lower, eid, act in zip(
+            mt.get("pert_id", pd.Series(dtype=object)),
+            mt.get("inchikey14", pd.Series(dtype=object)),
+            mt.get("pert_iname_lower", pd.Series(dtype=object)),
+            mt["entrez_id"],
+            mt.get("action_type", pd.Series(dtype=object)),
+        ):
+            e_s = str(eid)
+            if pd.notna(pid) and str(pid) in valid_pids:
+                edge_records.append((str(pid), e_s, act))
+            for p in ik142pids.get(str(ik14), []):
+                edge_records.append((p, e_s, act))
+            for p in name2pids.get(str(lower).strip().lower(), []):
+                edge_records.append((p, e_s, act))
+
+    comp_moa_map = {}
+    hub_meta_path = ann / "repurposing_hub.parquet"
+    if hub_meta_path.exists():
+        hm = pd.read_parquet(hub_meta_path, columns=["pert_iname_lower", "moa"])
+        comp_moa_map = hm.dropna(subset=["moa"]).set_index("pert_iname_lower")["moa"].to_dict()
+    pid2comp_moa = {
+        pid: comp_moa_map.get(nl)
+        for pid, nl in zip(compounds["pert_id"], compounds["name_lower"])
+    }
+
+    ts_rank = {"renal_enriched": 4, "ckm_shared": 3, "broadly_expressed": 2, "low_renal_presence": 1}
+    by_pid = {}
+    seen_edges = set()
+    for pid, eid, moa in edge_records:
+        key = (pid, eid)
+        if key in seen_edges:
+            continue
+        seen_edges.add(key)
+        tg = tgen_map.get(eid)
+        ts = ts_map.get(eid)
+        d_moa = _moa_polarity(moa if pd.notna(moa) and str(moa).strip() else pid2comp_moa.get(pid))
+        loeuf = tg.get("gnomad_loeuf") if tg else None
+        base = float(tg.get("scorecard_score") or 0.0) if tg else 0.0
+        rdir = int(tg.get("consensus_risk_dir") or 0) if tg else 0
+        if d_moa != 0 and rdir != 0:
+            if d_moa == -rdir:
+                conc, conflict, sc = 1, 0, base
+            else:
+                conc, conflict, sc = -1, 1, 0.0
+        else:
+            conc, conflict, sc = 0, 0, (0.6 * base if base > 0 else 0.0)
+        by_pid.setdefault(pid, []).append((sc, conc, conflict, loeuf, ts))
+
+    scores = np.zeros(len(cp_index), dtype=np.float32)
+    concs = np.zeros(len(cp_index), dtype=np.int8)
+    conflicts = np.zeros(len(cp_index), dtype=np.int8)
+    loeufs = np.full(len(cp_index), np.nan, dtype=np.float32)
+    ts_classes = [None] * len(cp_index)
+
+    for i, pid in enumerate(cp_index["pert_id"]):
+        items = by_pid.get(pid)
+        if not items:
+            continue
+        has_conflict = any(x[2] == 1 for x in items)
+        has_pos = any(x[1] == 1 for x in items)
+        conflicts[i] = 1 if has_conflict else 0
+        concs[i] = -1 if has_conflict else (1 if has_pos else 0)
+        scores[i] = float(max(x[0] for x in items))
+        lvals = [float(x[3]) for x in items if x[3] is not None and pd.notna(x[3])]
+        if lvals:
+            loeufs[i] = min(lvals)
+        tvals = [x[4] for x in items if isinstance(x[4], str) and x[4]]
+        if tvals:
+            ts_classes[i] = max(tvals, key=lambda s: ts_rank.get(s, 0))
+
+    out = pd.DataFrame({
+        "pert_id": cp_index["pert_id"].tolist(),
+        "genetic_causal_score": scores,
+        "dir_concordance": concs,
+        "genetic_conflict_flag": conflicts,
+        "gnomad_loeuf_min": loeufs,
+        "tissue_specificity_class": ts_classes,
+    })
+    out_path = store / "matrices" / "genetic_causal_cp.parquet"
+    out.to_parquet(out_path, index=False)
+    print(
+        f"[write] {out_path} {out.shape} | pos={(scores > 0).sum()} "
+        f"| concordant={(concs == 1).sum()} | conflict={(conflicts == 1).sum()}"
+    )
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--chunk", type=int, default=2000)
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--contexts", nargs="+", default=list(CONTEXTS))
     ap.add_argument("--skip-precompute", action="store_true")
+    ap.add_argument("--precompute-only", action="store_true")
+    ap.add_argument("--genetic-causal-only", action="store_true")
+    ap.add_argument("--release", default="phase1_2", help="phase1_2 | lincs2020")
     args = ap.parse_args()
 
-    import decoupler as dc
     t0 = time.time()
-    store = paths()["store"]
-    net_dir = store / "annotations" / "networks"
+    cfg = load_settings()
+    base_store = paths()["store"]
+    ann = base_store / "annotations"
+    store = resolve_store(args.release, cfg)
+    if args.genetic_causal_only:
+        precompute_genetic_causal(store, ann=ann)
+        print(f"[done] genetic_causal_only {time.time() - t0:.1f}s")
+        return
 
-    genes = pd.read_parquet(store / "genes" / "gene_universe.parquet")
+    import decoupler as dc
+    net_dir = ann / "networks"
+
+    genes_path = store / "genes" / "gene_universe.parquet"
+    genes = pd.read_parquet(genes_path)
     cp = pd.read_parquet(store / "cp_index.parquet")
     symbols = genes["symbol"].tolist()
     symbol_to_col = {s.upper(): i for i, s in enumerate(symbols)}
@@ -242,38 +440,41 @@ def main():
     modules = module_net(symbol_to_col, ROOT / "config" / "renal_modules.yaml")
     pert_ids = cp["pert_id"].tolist()
 
-    for ctx in args.contexts:
+    for ctx in ([] if args.precompute_only else args.contexts):
         targets = [store / "matrices" / f"{n}_{ctx}.parquet"
                    for n in ("progeny", "collectri", "renal_modules")]
         if all(t.exists() for t in targets) and not args.force:
             print(f"[skip] {ctx} functional matrices exist")
             continue
-        print(f"[ctx] {ctx}: loading matrix")
+        print(f"[ctx:{args.release}] {ctx}: loading matrix")
         matrix = np.load(store / "matrices" / CONTEXTS[ctx], mmap_mode="r")
         mat = pd.DataFrame(np.asarray(matrix), index=pert_ids, columns=symbols)
         for name, net in (("progeny", progeny), ("collectri", collectri)):
             print(f"[run] {ctx}/{name}: {net['source'].nunique()} sources")
             acts, pvals = run_ulm(dc, mat, net, args.chunk)
             write_wide(acts, store / "matrices" / f"{name}_{ctx}.parquet")
-            if ctx == "kprl":
+            if ctx == "pan":
                 write_wide(pvals, store / "matrices" / f"{name}_cp_pvals.parquet")
-        mods = module_activities(matrix, modules, pert_ids)
+        mods = module_activities(matrix, modules, pert_ids, genes_path=genes_path)
         write_wide(mods, store / "matrices" / f"renal_modules_{ctx}.parquet")
         del mat, matrix
         print(f"[ctx] {ctx} done ({time.time() - t0:.0f}s)")
 
     # legacy aliases for kprl (old readers)
-    for name in ("progeny", "collectri", "renal_modules"):
-        src = store / "matrices" / f"{name}_kprl.parquet"
-        if src.exists():
-            pd.read_parquet(src).to_parquet(store / "matrices" / f"{name}_cp.parquet",
-                                            index=False)
+    if not args.precompute_only:
+        for name in ("progeny", "collectri", "renal_modules"):
+            src = store / "matrices" / f"{name}_pan.parquet"
+            if src.exists():
+                pd.read_parquet(src).to_parquet(store / "matrices" / f"{name}_cp.parquet",
+                                                index=False)
 
     if not args.skip_precompute:
         print("[precompute] expr_kidney_cp")
-        precompute_expr(store)
+        precompute_expr(store, ann=ann)
         print("[precompute] genetic_mimicry_cp")
-        precompute_mimicry(store)
+        precompute_mimicry(store, ann=ann)
+        print("[precompute] genetic_causal_cp")
+        precompute_genetic_causal(store, ann=ann)
     print(f"[done] {time.time() - t0:.0f}s")
 
 

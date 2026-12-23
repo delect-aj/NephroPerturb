@@ -1,0 +1,21 @@
+cohort,disease,disease_group,context_method,matched_n,matched_median_pct,full_3gene_pct,full_4method_pct
+AKI,AKI,Immune / Acute,All-tissue 3-gene,2264,0.080389,0.093526,0.315813
+AKI,AKI,Immune / Acute,Kidney-cell routed,2264,0.285777,0.093526,0.315813
+CKD,CKD,Chronic Metabolic,All-tissue 3-gene,2264,0.461352,0.485234,0.652331
+CKD,CKD,Chronic Metabolic,Kidney-cell routed,2264,0.50265,0.485234,0.652331
+DKD_glom,DKD,Chronic Metabolic,All-tissue 3-gene,2264,0.677341,0.482793,0.622564
+DKD_glom,DKD,Chronic Metabolic,Kidney-cell routed,2264,0.628754,0.482793,0.622564
+DKD_tub,DKD,Chronic Metabolic,All-tissue 3-gene,2264,0.636484,0.541246,0.656463
+DKD_tub,DKD,Chronic Metabolic,Kidney-cell routed,2264,0.480345,0.541246,0.656463
+ERCB_DKD_glom,DKD,Chronic Metabolic,All-tissue 3-gene,2264,0.542403,0.398939,0.386262
+ERCB_DKD_glom,DKD,Chronic Metabolic,Kidney-cell routed,2264,0.428887,0.398939,0.386262
+ERCB_IgAN_glom,IgAN,Immune / Acute,All-tissue 3-gene,2264,0.142226,0.248603,0.22264
+ERCB_IgAN_glom,IgAN,Immune / Acute,Kidney-cell routed,2264,0.497792,0.248603,0.22264
+ERCB_LN_glom,LN,Immune / Acute,All-tissue 3-gene,2264,0.253313,0.227053,0.258111
+ERCB_LN_glom,LN,Immune / Acute,Kidney-cell routed,2264,0.45318,0.227053,0.258111
+LN2,LN,Immune / Acute,All-tissue 3-gene,2264,0.239178,0.220785,0.236795
+LN2,LN,Immune / Acute,Kidney-cell routed,2264,0.464002,0.220785,0.236795
+LN_glom,LN,Immune / Acute,All-tissue 3-gene,2264,0.212014,0.188765,0.223485
+LN_glom,LN,Immune / Acute,Kidney-cell routed,2264,0.501767,0.188765,0.223485
+LN_tub,LN,Immune / Acute,All-tissue 3-gene,2264,0.232111,0.350885,0.391309
+LN_tub,LN,Immune / Acute,Kidney-cell routed,2264,0.354461,0.350885,0.391309

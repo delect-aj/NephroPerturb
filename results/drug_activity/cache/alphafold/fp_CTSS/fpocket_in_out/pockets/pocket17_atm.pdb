@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : -0.0168
+HEADER 1  - Drug Score                        : 0.0021
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9856
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5412
+HEADER 5  - Mean B-factor of pocket residues  : 0.9948
+HEADER 6  - Hydrophobicity Score              : 21.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 333.6984
+HEADER 10 - Pocket volume (convex hull)       : 11.0352
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.4286
+ATOM   2143  OE1 GLU A 269      -2.597  -6.557 -18.196  0.00  0.00           O 0
+ATOM   2151   CD PRO A 270      -5.641  -6.628 -19.642  0.00  0.00           C 0
+ATOM    599  CE1 HIS A  71      -4.623  -2.458 -23.771  0.00  0.00           C 0
+ATOM   2150   CG PRO A 270      -6.167  -7.632 -20.660  0.00  0.00           C 0
+ATOM    496   CZ PHE A  58       2.324  -1.470 -19.918  0.00  0.00           C 0
+ATOM    495  CE2 PHE A  58       3.288  -2.002 -20.791  0.00  0.00           C 0
+ATOM    554  OE2 GLU A  65      -1.954  -2.047 -26.357  0.00  0.00           O 0
+ATOM   2144  OE2 GLU A 269      -2.054  -4.419 -17.837  0.71  6.43           O 0
+ATOM    617   OH TYR A  73      -3.971  -1.196 -18.842  0.43  1.07           O 0
+ATOM    493  CD2 PHE A  58       4.360  -1.203 -21.227  0.00  0.00           C 0
+ATOM    515   CB LEU A  61       3.411   1.106 -27.067  0.00  0.00           C 0
+ATOM    518  CD1 LEU A  61       5.606   0.003 -27.575  0.00  0.00           C 0
+ATOM    553  OE1 GLU A  65      -0.186  -2.145 -27.681  0.00  0.00           O 0
+ATOM    523   CB HIS A  62      -0.209   1.706 -23.149  0.00  0.00           C 0
+ATOM    521   CA HIS A  62      -0.383   1.784 -24.667  0.00  0.00           C 0
+ATOM    520    N HIS A  62       0.928   1.996 -25.287  0.67  2.19           N 0
+ATOM    526  CD2 HIS A  62      -1.938   0.258 -21.949  0.00  0.00           C 0
+ATOM    600  NE2 HIS A  71      -4.033  -1.584 -24.602  0.00  0.00           N 0
+ATOM    490    O PHE A  58       3.108   2.129 -23.288  0.53  2.14           O 0
+TER
+END

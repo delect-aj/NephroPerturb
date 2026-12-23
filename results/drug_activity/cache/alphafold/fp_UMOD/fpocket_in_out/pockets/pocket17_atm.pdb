@@ -1,0 +1,45 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    17:
+HEADER 0  - Pocket Score                      : 0.0292
+HEADER 1  - Drug Score                        : 0.5009
+HEADER 2  - Number of alpha spheres           :    28
+HEADER 3  - Mean alpha-sphere radius          : 3.9807
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5562
+HEADER 5  - Mean B-factor of pocket residues  : 0.7685
+HEADER 6  - Hydrophobicity Score              : 48.3333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.2222
+HEADER 9  - Pocket volume (Monte Carlo)       : 314.3776
+HEADER 10 - Pocket volume (convex hull)       : 23.2376
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 21.0000
+HEADER 13 - Number of apolar alpha sphere     :    22
+HEADER 14 - Proportion of apolar alpha sphere : 0.7857
+ATOM   2660  CD1 PHE A 358     -32.196 -15.095  -5.914  0.00  0.00           C 0
+ATOM   2676   CB TYR A 360     -31.880 -10.551   0.096  0.00  0.00           C 0
+ATOM   2679  CD1 TYR A 360     -32.652 -12.964   0.276  0.00  0.00           C 0
+ATOM   2669    O MET A 359     -29.162 -11.236  -1.804  0.45  3.21           O 0
+ATOM   3083   CA ILE A 412     -36.948 -17.565  -4.473  0.00  0.00           C 0
+ATOM   3087  CG1 ILE A 412     -36.762 -16.404  -6.744  0.00  0.00           C 0
+ATOM   3088  CG2 ILE A 412     -38.728 -15.879  -5.237  0.00  0.00           C 0
+ATOM   2681  CE1 TYR A 360     -33.422 -13.975   0.881  0.00  0.00           C 0
+ATOM   3063   CB ALA A 409     -32.898 -18.387  -0.376  0.00  0.00           C 0
+ATOM   3086    O ILE A 412     -38.421 -17.347  -2.566  0.00  0.00           O 0
+ATOM   3077    O GLU A 411     -35.001 -18.964  -3.003  0.82  1.07           O 0
+ATOM   2683   OH TYR A 360     -35.007 -14.631   2.563  0.66  7.50           O 0
+ATOM   2684   CZ TYR A 360     -34.280 -13.656   1.956  0.00  0.00           C 0
+ATOM   2710   CB SER A 364     -36.301  -8.090  -0.125  0.00  0.00           C 0
+ATOM   2682  CE2 TYR A 360     -34.366 -12.326   2.417  0.00  0.00           C 0
+ATOM   2657   CB PHE A 358     -31.349 -15.912  -3.668  0.00  0.00           C 0
+ATOM   2680  CD2 TYR A 360     -33.587 -11.319   1.813  0.00  0.00           C 0
+ATOM   2678   CG TYR A 360     -32.724 -11.636   0.745  0.00  0.00           C 0
+ATOM   3103  CG1 ILE A 414     -35.984 -19.406   1.728  0.00  0.00           C 0
+ATOM   3105  CD1 ILE A 414     -35.646 -18.425   2.858  0.00  0.00           C 0
+ATOM   2659   CG PHE A 358     -31.821 -16.169  -5.084  0.00  0.00           C 0
+ATOM   2733   CB SER A 367     -29.997  -8.432  -4.125  0.00  0.00           C 0
+ATOM   2711    O SER A 364     -34.039  -7.189  -1.974  0.71  5.36           O 0
+TER
+END

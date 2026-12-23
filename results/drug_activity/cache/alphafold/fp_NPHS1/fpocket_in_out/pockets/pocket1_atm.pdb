@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     1:
+HEADER 0  - Pocket Score                      : 0.2752
+HEADER 1  - Drug Score                        : 0.3146
+HEADER 2  - Number of alpha spheres           :    53
+HEADER 3  - Mean alpha-sphere radius          : 3.9958
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5753
+HEADER 5  - Mean B-factor of pocket residues  : 0.1428
+HEADER 6  - Hydrophobicity Score              : 11.8571
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 720.0789
+HEADER 10 - Pocket volume (convex hull)       : 151.7076
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 22.3846
+HEADER 13 - Number of apolar alpha sphere     :    26
+HEADER 14 - Proportion of apolar alpha sphere : 0.4906
+ATOM   8888  OE1 GLU A1167      33.385  31.563 -48.931  0.00  0.00           O 0
+ATOM   8923   CA PRO A1172      33.740  37.640 -44.496  0.00  0.00           C 0
+ATOM   8927   CG PRO A1172      35.992  38.469 -44.858  0.00  0.00           C 0
+ATOM   8922    N PRO A1172      33.812  38.417 -45.744  0.67  1.09           N 0
+ATOM   8925   CB PRO A1172      35.133  37.709 -43.851  0.00  0.00           C 0
+ATOM   8911    N PHE A1171      31.572  39.709 -48.204  0.73  3.28           N 0
+ATOM   8919  CE1 PHE A1171      34.552  39.476 -52.372  0.00  0.00           C 0
+ATOM   8921   CZ PHE A1171      34.098  40.723 -52.835  0.00  0.00           C 0
+ATOM   8920  CE2 PHE A1171      33.614  41.677 -51.922  0.00  0.00           C 0
+ATOM   8917  CD1 PHE A1171      34.524  39.186 -50.996  0.00  0.00           C 0
+ATOM   8918  CD2 PHE A1171      33.585  41.386 -50.545  0.00  0.00           C 0
+ATOM   8913    C PHE A1171      32.899  38.242 -46.734  0.00  0.00           C 0
+ATOM   8904   SD MET A1169      26.926  38.026 -52.588  0.00  0.00           S 0
+ATOM   8901   CB MET A1169      27.351  37.941 -49.804  0.00  0.00           C 0
+ATOM   8905   CE MET A1169      26.749  36.524 -53.585  0.00  0.00           C 0
+ATOM   8906    N ALA A1170      29.273  38.775 -46.946  0.60  1.09           N 0
+ATOM   8915    O PHE A1171      31.984  37.427 -46.592  0.59  8.57           O 0
+ATOM   8929    N GLY A1173      32.359  37.377 -42.484  0.00  0.00           N 0
+ATOM   8930   CA GLY A1173      31.297  37.672 -41.512  0.00  0.00           C 0
+ATOM   8882   CA GLU A1167      28.816  30.633 -47.679  0.00  0.00           C 0
+ATOM   8890    N ASP A1168      27.376  32.664 -47.650  0.00  0.00           N 0
+ATOM   8886   CG GLU A1167      31.342  30.437 -48.374  0.00  0.00           C 0
+ATOM   8914   CB PHE A1171      34.051  39.822 -48.593  0.00  0.00           C 0
+ATOM   8928   CD PRO A1172      34.963  39.301 -45.613  0.00  0.00           C 0
+ATOM   8903   CG MET A1169      27.662  37.245 -51.129  0.00  0.00           C 0
+ATOM   8894    O ASP A1168      26.575  35.630 -46.822  0.00  0.00           O 0
+ATOM   8909   CB ALA A1170      29.295  40.670 -45.357  0.00  0.00           C 0
+ATOM   8902    O MET A1169      27.073  38.997 -47.216  0.00  0.00           O 0
+ATOM   8898    N MET A1169      27.983  35.923 -48.550  0.66  3.28           N 0
+ATOM   8889  OE2 GLU A1167      32.038  31.087 -50.609  0.00  0.00           O 0
+ATOM   8887   CD GLU A1167      32.335  31.052 -49.390  0.00  0.00           C 0
+ATOM   8884   CB GLU A1167      29.874  30.593 -48.809  0.00  0.00           C 0
+ATOM   8912   CA PHE A1171      32.853  38.997 -48.094  0.00  0.00           C 0
+ATOM   8899   CA MET A1169      28.206  37.386 -48.650  0.00  0.00           C 0
+ATOM   8900    C MET A1169      28.100  38.359 -47.443  0.00  0.00           C 0
+ATOM   8892    C ASP A1168      27.099  35.203 -47.849  0.00  0.00           C 0
+ATOM   8916   CG PHE A1171      34.041  40.140 -50.078  0.00  0.00           C 0
+TER
+END

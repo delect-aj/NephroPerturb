@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    57:
+HEADER 0  - Pocket Score                      : 0.0267
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8363
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5935
+HEADER 5  - Mean B-factor of pocket residues  : 0.8612
+HEADER 6  - Hydrophobicity Score              : 14.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 185.7310
+HEADER 10 - Pocket volume (convex hull)       : 3.9912
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   4074  OE1 GLN A 538      38.962  16.277 -84.917  0.37  9.64           O 0
+ATOM   4069   CB GLN A 538      38.249  13.226 -83.759  0.00  0.00           C 0
+ATOM   4073  NE2 GLN A 538      39.718  14.659 -86.173  0.59  9.84           N 0
+ATOM   4072   CD GLN A 538      39.351  15.124 -85.000  0.00  0.00           C 0
+ATOM   3407   CB GLU A 451      35.865   9.022 -87.989  0.00  0.00           C 0
+ATOM   3409   CG GLU A 451      37.226   8.983 -87.275  0.00  0.00           C 0
+ATOM   3411  OE1 GLU A 451      38.845  10.734 -87.528  0.44  4.29           O 0
+ATOM   3413    N GLY A 452      32.848  10.168 -87.289  0.60  4.37           N 0
+ATOM   4075    N LEU A 539      35.725  12.997 -81.898  0.00  0.00           N 0
+ATOM   4068    C GLN A 538      36.612  12.036 -82.302  0.00  0.00           C 0
+ATOM   4079    O LEU A 539      33.724  15.118 -82.186  0.84  2.14           O 0
+ATOM   4070    O GLN A 538      36.219  10.910 -82.582  0.55  3.21           O 0
+ATOM   4076   CA LEU A 539      34.250  12.813 -81.613  0.00  0.00           C 0
+ATOM   4077    C LEU A 539      33.274  13.991 -81.988  0.00  0.00           C 0
+ATOM   4086   CB ALA A 540      30.562  14.795 -83.767  0.00  0.00           C 0
+ATOM   3963   CB GLN A 523      34.103  19.284 -83.227  0.00  0.00           C 0
+ATOM   3961   CA GLN A 523      34.405  18.227 -82.139  0.00  0.00           C 0
+ATOM   3965   CG GLN A 523      32.782  19.039 -83.989  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.1072
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9714
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6746
+HEADER 5  - Mean B-factor of pocket residues  : 0.0870
+HEADER 6  - Hydrophobicity Score              : -35.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 290.3349
+HEADER 10 - Pocket volume (convex hull)       : 3.0683
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.7333
+ATOM   2495   CA PRO A 324     -10.408  -2.273 -40.206  0.00  0.00           C 0
+ATOM   2487    C GLU A 323      -9.066  -4.317 -40.053  0.00  0.00           C 0
+ATOM   2480   CB ASN A 322     -10.779  -8.097 -42.657  0.00  0.00           C 0
+ATOM   2489    O GLU A 323      -8.158  -3.857 -40.752  0.30  8.57           O 0
+ATOM   2499   CG PRO A 324     -12.058  -2.734 -38.565  0.00  0.00           C 0
+ATOM   2497   CB PRO A 324     -11.922  -2.214 -39.992  0.00  0.00           C 0
+ATOM   2483  ND2 ASN A 322     -12.686  -9.170 -43.713  0.00  0.00           N 0
+ATOM   2482   CG ASN A 322     -11.597  -8.460 -43.886  0.00  0.00           C 0
+ATOM   2500   CD PRO A 324     -11.004  -3.839 -38.519  0.00  0.00           C 0
+ATOM   2478   CA ASN A 322      -9.250  -7.981 -42.879  0.00  0.00           C 0
+ATOM   2484  OD1 ASN A 322     -11.255  -8.158 -45.016  0.21  7.50           O 0
+ATOM   2485    N GLU A 323      -8.442  -6.541 -41.045  0.66  1.09           N 0
+ATOM   2490   CG GLU A 323     -10.364  -7.417 -38.364  0.00  0.00           C 0
+ATOM   2492  OE1 GLU A 323     -11.459  -8.743 -36.737  0.71  7.50           O 0
+ATOM   2486   CA GLU A 323      -9.279  -5.863 -40.020  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    32:
+HEADER 0  - Pocket Score                      : -0.1645
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.8814
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4112
+HEADER 5  - Mean B-factor of pocket residues  : 0.1855
+HEADER 6  - Hydrophobicity Score              : -16.3000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 183.7270
+HEADER 10 - Pocket volume (convex hull)       : 10.0625
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1200
+ATOM   6486    O THR A 977     -81.305   2.354  81.016  0.08  5.36           O 0
+ATOM   6169   CD PRO A 928     -78.941  -2.870  82.210  0.00  0.00           C 0
+ATOM   6481    O GLY A 976     -82.859  -0.521  80.133  0.93  2.14           O 0
+ATOM   6036   CG PRO A 908     -78.062  -1.837  77.082  0.00  0.00           C 0
+ATOM   6155    O PRO A 926     -75.248  -1.602  84.343  0.58  5.36           O 0
+ATOM   6017  NH2 ARG A 905     -74.879   4.543  80.878  0.03  4.37           N 0
+ATOM   6148  NH1 ARG A 925     -76.288   2.798  84.920  0.39  5.47           N 0
+ATOM   6144    O ARG A 925     -72.375  -0.286  83.586  0.31  3.21           O 0
+ATOM   6493    O SER A 978     -79.391   4.499  82.327  0.72  5.36           O 0
+ATOM   6161   CB ALA A 927     -75.673  -2.549  80.391  0.00  0.00           C 0
+ATOM   6037   CD PRO A 908     -76.712  -1.478  76.461  0.00  0.00           C 0
+ATOM   6016  NH1 ARG A 905     -73.767   3.567  79.226  0.00  0.00           N 0
+ATOM   6023    O PRO A 906     -72.788  -0.126  78.455  0.28  1.07           O 0
+ATOM   6489    N SER A 978     -80.512   3.719  79.400  0.56  7.66           N 0
+ATOM   6490   CA SER A 978     -79.940   5.008  79.979  0.00  0.00           C 0
+ATOM   6484    C THR A 977     -81.315   2.713  79.850  0.00  0.00           C 0
+ATOM   6159   CA ALA A 927     -75.939  -2.799  81.881  0.00  0.00           C 0
+TER
+END

@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    21:
+HEADER 0  - Pocket Score                      : -0.0394
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8115
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4945
+HEADER 5  - Mean B-factor of pocket residues  : 0.8065
+HEADER 6  - Hydrophobicity Score              : 22.8571
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 5.4286
+HEADER 9  - Pocket volume (Monte Carlo)       : 232.3281
+HEADER 10 - Pocket volume (convex hull)       : 7.6323
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3125
+ATOM   3649   CB SER A 443     -13.708  -0.635 -14.029  0.00  0.00           C 0
+ATOM   2767  OD2 ASP A 337     -17.620  -1.686  -9.383  0.64  9.64           O 0
+ATOM   2768    N TRP A 338     -15.269   2.172 -10.199  0.65  1.09           N 0
+ATOM   2787   CG LYS A 339     -20.175   1.352 -11.536  0.00  0.00           C 0
+ATOM   2789   CE LYS A 339     -20.982  -0.010 -13.481  0.00  0.00           C 0
+ATOM   2790   NZ LYS A 339     -21.690  -1.246 -13.888  0.70  9.84           N 0
+ATOM   2788   CD LYS A 339     -20.908   0.077 -11.959  0.00  0.00           C 0
+ATOM   2763   CB ASP A 337     -15.425  -0.760  -9.157  0.00  0.00           C 0
+ATOM   3646    N SER A 443     -12.939  -2.685 -12.890  0.54  1.09           N 0
+ATOM   3624  NH2 ARG A 440     -18.696  -7.046 -10.600  0.06  9.84           N 0
+ATOM   3630    O LEU A 441     -13.694  -6.176 -14.548  0.19  7.50           O 0
+ATOM   2771   CB TRP A 338     -15.467   3.724 -12.100  0.00  0.00           C 0
+ATOM   3651   OG SER A 443     -13.234   0.509 -14.715  0.00  0.00           O 0
+ATOM   3635   CA TYR A 442     -12.558  -5.011 -12.250  0.00  0.00           C 0
+ATOM   3622   NE ARG A 440     -17.278  -8.454 -11.701  0.00  0.00           N 0
+ATOM   3640  CD1 TYR A 442     -14.136  -6.171  -9.339  0.00  0.00           C 0
+TER
+END

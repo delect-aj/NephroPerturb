@@ -1,0 +1,57 @@
+{
+  "stage": "Stage_0_Preflight",
+  "pbs_scheduler": {
+    "verified": true,
+    "queue": "debug",
+    "probe_job_id": "95785.tc6000",
+    "probe_exec_host": "tc6000/36..39",
+    "bounded_ppn_default": 4
+  },
+  "environments": {
+    "nephro_cadd_python": "/public/home/dongb/miniforge3/envs/nephro_cadd/bin/python",
+    "nephro_admet_python": "/public/home/dongb/miniforge3/envs/nephro_admet/bin/python",
+    "tools": {
+      "vina": {
+        "version": "AutoDock Vina 1.2.7 (conda-forge)",
+        "license": "Apache-2.0"
+      },
+      "fpocket": {
+        "version": "fpocket 4.2.3 (conda-forge)",
+        "license": "MIT"
+      },
+      "openbabel": {
+        "version": "Open Babel 3.2.1",
+        "license": "GPL-2.0"
+      },
+      "meeko": {
+        "version": "0.8.0",
+        "license": "LGPL-2.1"
+      },
+      "rdkit": {
+        "version": "2026.03.1",
+        "license": "BSD-3-Clause"
+      },
+      "admet_ai": {
+        "version": "2.0.1",
+        "license": "MIT",
+        "n_endpoints": 41
+      }
+    }
+  },
+  "reference_target_example": {
+    "symbol": "TGFBR1",
+    "entrez_id": "7046",
+    "uniprot_id": "P36897",
+    "pdb_id": "3TZM",
+    "resolution_angstrom": 1.7,
+    "cocrystal_resname": "085",
+    "redock_rmsd_angstrom": 1.106,
+    "redock_affinity_kcal_mol": -11.429,
+    "redock_threshold_angstrom": 2.5,
+    "reference_drugs": [
+      "GALUNISERTIB",
+      "VACTOSERTIB",
+      "SB-431542"
+    ]
+  }
+}

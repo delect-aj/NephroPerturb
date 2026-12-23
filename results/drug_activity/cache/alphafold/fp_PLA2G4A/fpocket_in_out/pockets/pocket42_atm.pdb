@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    42:
+HEADER 0  - Pocket Score                      : -0.0929
+HEADER 1  - Drug Score                        : 0.0040
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 4.0981
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5272
+HEADER 5  - Mean B-factor of pocket residues  : 0.5279
+HEADER 6  - Hydrophobicity Score              : 10.4286
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 300.6309
+HEADER 10 - Pocket volume (convex hull)       : 18.1612
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.6000
+ATOM   3954    O SER A 501      -5.203  25.763 -11.836  0.62  3.21           O 0
+ATOM   3964  CE1 TYR A 502      -3.309  31.242 -10.989  0.00  0.00           C 0
+ATOM   4222   CG TYR A 535      -1.580  25.555  -4.872  0.00  0.00           C 0
+ATOM   3948  CG2 THR A 500      -0.357  25.977 -11.082  0.00  0.00           C 0
+ATOM   3962  CD1 TYR A 502      -4.541  30.722 -11.430  0.00  0.00           C 0
+ATOM   3967   CZ TYR A 502      -2.206  31.275 -11.870  0.00  0.00           C 0
+ATOM   3966   OH TYR A 502      -1.010  31.769 -11.460  0.00  0.00           O 0
+ATOM   4223  CD1 TYR A 535      -2.604  24.641  -5.188  0.00  0.00           C 0
+ATOM     77  ND1 HIS A   9      -6.282  24.225  -7.591  0.39  2.19           N 0
+ATOM   4227   OH TYR A 535      -5.141  25.553  -2.694  0.66  6.43           O 0
+ATOM   4757   NZ LYS A 601      -9.360  27.585  -4.641  0.00  0.00           N 0
+ATOM   4226  CE2 TYR A 535      -2.944  26.466  -3.065  0.00  0.00           C 0
+ATOM   4228   CZ TYR A 535      -3.975  25.558  -3.390  0.00  0.00           C 0
+ATOM   4225  CE1 TYR A 535      -3.805  24.650  -4.454  0.00  0.00           C 0
+ATOM   4224  CD2 TYR A 535      -1.751  26.470  -3.814  0.00  0.00           C 0
+ATOM   3974   CD PRO A 503      -8.055  27.237 -10.608  0.00  0.00           C 0
+ATOM   3973   CG PRO A 503      -9.363  26.998  -9.854  0.00  0.00           C 0
+ATOM   4220   CB TYR A 535      -0.280  25.527  -5.647  0.00  0.00           C 0
+ATOM     78  CE1 HIS A   9      -7.258  24.148  -6.674  0.00  0.00           C 0
+ATOM     73   CB HIS A   9      -4.337  22.761  -8.358  0.00  0.00           C 0
+ATOM     74    O HIS A   9      -3.077  23.279 -11.207  0.62  1.07           O 0
+TER
+END

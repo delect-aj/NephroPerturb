@@ -12,42 +12,42 @@ export const RESEARCH_PLAYBOOKS: ResearchPlaybook[] = [
   {
     id: "pb-disease-evidence",
     skillId: "disease-repurposing",
-    badge: "Disease -> Evidence",
-    title: "DKD Reversal + Safety + Literature",
-    subtitle: "Cohort screen -> auto filter Low T-DIKI -> top-2 PubMed & clinical trials",
+    badge: "Cross-Engine Repurposing",
+    title: "DKD Reversal + FAO Modules + 41-ADMET",
+    subtitle: "Cohort screen -> Gate-1 T-DIKI rescue -> Gate-2 41-ADMET trap quarantine -> PubMed",
     color: "#2563eb",
     prompt:
-      "Find reversal drugs for the DKD glomeruli case, auto-filter High T-DIKI hits if needed, and verify literature & clinical trials for top candidates",
+      "Find reversal drugs for DKD_tub, check mitochondrial FAO modules and 41-ADMET systemic safety traps, and summarize kidney literature",
   },
   {
-    id: "pb-tox-rescue",
+    id: "pb-metabolic-rescue",
+    skillId: "metabolic-rescue",
+    badge: "CG-MetaFormer",
+    title: "HG00403 DNA + Demographics -> Dual Rescue",
+    subtitle: "Track-G pure genetic baseline invariance + clinical calibration + Stage-II rescue",
+    color: "#059669",
+    prompt:
+      "Predict metabolic glycolipid risk for sample HG00403 with EAS ancestry, age 68, BMI 34, check M1-M5 modules, and find Stage-II Dual-Benefit rescue drugs",
+  },
+  {
+    id: "pb-target-admet",
+    skillId: "target-admet-evaluation",
+    badge: "Target Gate & Me-Better",
+    title: "PPARA vs. ACE Pocket Gate & Me-Better",
+    subtitle: "16-crystal Gate-4 pocket QC -> screening hits -> Me-Better vs Fenofibrate",
+    color: "#7c3aed",
+    prompt:
+      "Evaluate PPARA target structure pocket quality gate, retrieve target screening hits, and compare the top Me-Better lead against its clinical reference",
+  },
+  {
+    id: "pb-tox-smiles",
     skillId: "toxicity-rescue",
-    badge: "Safety & Rescue",
-    title: "Tacrolimus Toxicity Rescue",
-    subtitle: "T-DIKI attribution -> safer Low-DIKI analogs -> nephrotoxicity papers",
+    badge: "T-DIKI v3 & 3D/Transporter",
+    title: "De Novo SMILES T-DIKI v3 + OAT1/OCT2",
+    subtitle: "3D pH 7.4->6.0 ionization + transporter risk clues + safer structural analogs",
     color: "#dc2626",
     prompt:
-      "Is tacrolimus nephrotoxic? Explain T-DIKI drivers, audit safety literature, and find safer Low-DIKI structural analogs",
-  },
-  {
-    id: "pb-target-lead",
-    skillId: "target-to-lead",
-    badge: "Target -> Lead",
-    title: "TGFBR1 Target-to-Lead Dossier",
-    subtitle: "Nephron expression -> knockdown mimics -> lead safety & PubMed",
-    color: "#d97706",
-    prompt:
-      "Analyze TGFBR1 in kidney disease: check nephron expression, top knockdown-mimicking drugs, lead safety, and literature evidence",
-  },
-  {
-    id: "pb-compare",
-    skillId: "compound-compare",
-    badge: "Compare Drugs",
-    title: "Dexamethasone vs. Losartan",
-    subtitle: "Head-to-head renal fibrosis modules, podocyte scores & literature",
-    color: "#0d9488",
-    prompt:
-      "Compare dexamethasone and losartan head-to-head on renal fibrosis modules, podocyte protection, T-DIKI safety, and kidney literature",
+      "Evaluate T-DIKI v3 nephrotoxicity, transporter clues, and 3D ionization for SMILES COc1ccc(CC2OC(=O)NC2=O)cc1C(=O)NCc1ccc(C(F)(F)F)cc1",
   },
 ];
 
@@ -64,73 +64,74 @@ export const QUICK_EXAMPLES: QuickExample[] = [
   {
     id: "qe-dkd",
     skillId: "disease-repurposing",
-    category: "Disease Cohort",
-    title: "DKD Reversal & Clinical Evidence",
+    category: "Cross-Engine",
+    title: "DKD_tub + FAO + 41-ADMET Gate",
     color: "#2563eb",
     prompt:
-      "Find reversal drugs for the DKD glomeruli case, prioritize low-nephrotoxicity candidates, and summarize supporting literature and clinical trials",
+      "Find reversal drugs for DKD_tub, check mitochondrial FAO modules and 41-ADMET systemic safety traps, and summarize literature",
   },
   {
-    id: "qe-tox",
-    skillId: "toxicity-rescue",
-    category: "Drug Safety",
-    title: "Tacrolimus Safety & Safer Analogs",
+    id: "qe-metabolic",
+    skillId: "metabolic-rescue",
+    category: "CG-MetaFormer",
+    title: "HG00403 Track-G + Dual Rescue",
+    color: "#059669",
+    prompt:
+      "Predict metabolic glycolipid risk for sample HG00403 with EAS ancestry, age 68, BMI 34, and screen Dual-Benefit rescue leads",
+  },
+  {
+    id: "qe-target-gate-block",
+    skillId: "target-admet-evaluation",
+    category: "Gate-4 Block",
+    title: "ACE (1O86) Pocket QC Gate",
     color: "#dc2626",
     prompt:
-      "Is tacrolimus nephrotoxic? Explain its T-DIKI risk drivers, review renal safety literature, and identify safer Low-DIKI structural analogs",
+      "Inspect the target structure and pocket quality gate for ACE prior to virtual screening",
   },
   {
-    id: "qe-target",
+    id: "qe-target-mebetter",
+    skillId: "target-admet-evaluation",
+    category: "Me-Better Lead",
+    title: "PPARA Screening & MK-0767",
+    color: "#7c3aed",
+    prompt:
+      "Evaluate PPARA pocket QC gate, screening hits, and Me-Better comparison vs Fenofibrate",
+  },
+  {
+    id: "qe-smiles-tdiki",
+    skillId: "toxicity-rescue",
+    category: "T-DIKI v3",
+    title: "Score Novel SMILES (T-DIKI v3)",
+    color: "#b91c1c",
+    prompt:
+      "Evaluate T-DIKI v3 nephrotoxicity and transporter risk for SMILES COc1ccc(CC2OC(=O)NC2=O)cc1C(=O)NCc1ccc(C(F)(F)F)cc1",
+  },
+  {
+    id: "qe-target-tgfbr1",
     skillId: "target-to-lead",
-    category: "Target Biology",
-    title: "TGFBR1 Knockdown Mimics",
+    category: "Target & Genetics",
+    title: "TGFBR1 Knockdown + Pocket QC",
     color: "#d97706",
     prompt:
-      "Analyze TGFBR1 in kidney disease: examine nephron expression, top knockdown-mimicking drugs, lead safety, and published literature",
+      "Analyze TGFBR1 in kidney disease: check nephron expression, pocket gate, top knockdown-mimicking drugs, and literature evidence",
   },
   {
     id: "qe-compare",
     skillId: "compound-compare",
-    category: "Drug Comparison",
-    title: "Dexamethasone vs. Losartan",
+    category: "Compare Drugs",
+    title: "Metformin vs. Bardoxolone-Methyl",
     color: "#0d9488",
     prompt:
-      "Compare dexamethasone and losartan head-to-head across renal fibrosis modules, podocyte protection, nephrotoxicity risk, and kidney literature",
+      "Compare metformin and bardoxolone-methyl head-to-head across T-DIKI v3, 41-ADMET systemic traps, renal modules, and kidney literature",
   },
   {
-    id: "qe-signature",
-    skillId: "disease-repurposing",
-    category: "Gene Signature",
-    title: "Anti-Fibrotic Gene Signature",
-    color: "#14b8a6",
-    prompt:
-      "Up: COL1A1 COL3A1 FN1 TGFB1 SERPINE1 LCN2 HAVCR1; Down: NPHS1 NPHS2 PODXL PPARA PPARGC1A CPT1A. Approved drugs only, low nephrotoxicity risk",
-  },
-  {
-    id: "qe-pathway",
-    skillId: null,
-    category: "Pathway & TF",
-    title: "Inhibit SMAD3/TGFb · Activate PPARA",
-    color: "#7c3aed",
-    prompt: "Inhibit SMAD3 and TGFb, activate PPARA",
-  },
-  {
-    id: "qe-smiles",
-    skillId: "structure-moa-evidence",
-    category: "Chemical Structure",
-    title: "Structure Similarity & MoA",
-    color: "#4f46e5",
-    prompt:
-      "Find compounds structurally similar to CC(=O)OC1=CC=CC=C1C(=O)O, infer mechanism of action, and evaluate kidney safety",
-  },
-  {
-    id: "qe-profile",
+    id: "qe-lit",
     skillId: "literature-evidence",
     category: "Literature Audit",
-    title: "Dexamethasone Literature & Trials",
-    color: "#059669",
+    title: "Empagliflozin Kidney Trials",
+    color: "#0284c7",
     prompt:
-      "Check Europe PMC literature, nephrotoxicity reports, and clinical trials for dexamethasone in diabetic kidney disease",
+      "Check Europe PMC literature, nephrotoxicity reports, and clinical trials for empagliflozin in diabetic kidney disease",
   },
 ];
 
@@ -164,7 +165,7 @@ export const AGENT_EXAMPLES: AgentExample[] = [
   {
     id: "tacrolimus-tox",
     title: "Tacrolimus Toxicity",
-    subtitle: "T-DIKI v2 risk & DIRIL audit",
+    subtitle: "T-DIKI v3 risk & DIRIL audit",
     sop: "SOP-2",
     color: "#dc2626",
     prompt: "Is tacrolimus nephrotoxic? Show its kidney safety profile",

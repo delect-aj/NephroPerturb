@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0630
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9165
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5235
+HEADER 5  - Mean B-factor of pocket residues  : 0.9194
+HEADER 6  - Hydrophobicity Score              : 10.3750
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 262.6770
+HEADER 10 - Pocket volume (convex hull)       : 9.2298
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   2370    O GLY A 291      -1.506  10.611 -10.779  0.58  5.36           O 0
+ATOM   3418   CG LYS A 416      -0.691   5.348 -16.406  0.00  0.00           C 0
+ATOM   3422    N TYR A 417      -2.313   4.994 -13.447  0.50  2.19           N 0
+ATOM   3426    O TYR A 417      -4.094   6.821 -15.010  0.05  5.36           O 0
+ATOM   3425   CB TYR A 417      -3.659   6.454 -12.022  0.00  0.00           C 0
+ATOM   3414   CA LYS A 416      -0.632   3.621 -14.551  0.00  0.00           C 0
+ATOM   2393  OD1 ASN A 294       4.782   7.056 -13.139  0.00  0.00           O 0
+ATOM   2375    O SER A 292       1.040  12.419  -8.491  0.00  0.00           O 0
+ATOM   2386    N ASN A 294       3.245   9.069  -9.709  0.31  1.09           N 0
+ATOM   2389   CB ASN A 294       4.907   8.804 -11.494  0.00  0.00           C 0
+ATOM   2394    N PHE A 295       3.702   5.717 -10.455  0.43  2.19           N 0
+ATOM   2349  NH2 ARG A 288      -1.158   4.572 -10.064  0.24  1.09           N 0
+ATOM   3420   CE LYS A 416      -0.788   7.086 -18.169  0.00  0.00           C 0
+ATOM   2387   CA ASN A 294       3.768   8.145 -10.706  0.00  0.00           C 0
+ATOM   2381    O GLN A 293       1.286   8.003  -9.543  0.46  2.14           O 0
+TER
+END

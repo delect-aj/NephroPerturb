@@ -1,0 +1,46 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.1218
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8708
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5967
+HEADER 5  - Mean B-factor of pocket residues  : 0.9005
+HEADER 6  - Hydrophobicity Score              : 5.1111
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.5556
+HEADER 9  - Pocket volume (Monte Carlo)       : 303.9959
+HEADER 10 - Pocket volume (convex hull)       : 36.6950
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 5.2500
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3478
+ATOM   1624  NH1 ARG A 222     -24.573 -17.022 -35.602  0.00  0.00           N 0
+ATOM   1358   CG GLU A 188     -20.718 -18.688 -31.144  0.00  0.00           C 0
+ATOM   1625  NH2 ARG A 222     -25.422 -18.761 -36.731  0.00  0.00           N 0
+ATOM   1626   CZ ARG A 222     -24.580 -17.766 -36.675  0.00  0.00           C 0
+ATOM   1354   CA GLU A 188     -21.257 -16.823 -32.809  0.00  0.00           C 0
+ATOM   1352  OG1 THR A 187     -17.106 -18.325 -34.242  0.00  0.00           O 0
+ATOM   1349   CB THR A 187     -17.382 -17.578 -35.403  0.00  0.00           C 0
+ATOM   1580  OG1 THR A 216     -13.511 -23.254 -37.820  0.50  8.57           O 0
+ATOM   1600   CD PRO A 219     -19.648 -20.522 -40.249  0.00  0.00           C 0
+ATOM   1592  CG1 VAL A 218     -17.594 -17.344 -39.425  0.00  0.00           C 0
+ATOM   1588   CA VAL A 218     -16.927 -19.361 -40.814  0.00  0.00           C 0
+ATOM   1585    O CYS A 217     -16.503 -22.129 -41.278  0.63  4.29           O 0
+ATOM   1593  CG2 VAL A 218     -15.257 -18.157 -39.336  0.00  0.00           C 0
+ATOM   1351  CG2 THR A 187     -16.044 -17.277 -36.070  0.00  0.00           C 0
+ATOM   1563   CB ALA A 214     -12.423 -18.468 -37.045  0.00  0.00           C 0
+ATOM   2127   CG ASP A 289     -12.600 -20.371 -31.965  0.00  0.00           C 0
+ATOM   2125   CB ASP A 289     -12.210 -19.055 -32.641  0.00  0.00           C 0
+ATOM   1357    O GLU A 188     -23.376 -15.726 -33.062  0.30  5.36           O 0
+ATOM   1356   CB GLU A 188     -21.220 -17.245 -31.330  0.00  0.00           C 0
+ATOM   1350    O THR A 187     -20.375 -17.157 -35.443  0.00  0.00           O 0
+ATOM   1623   NE ARG A 222     -23.766 -17.532 -37.683  0.43  3.28           N 0
+ATOM   1599   CG PRO A 219     -20.978 -21.192 -40.584  0.00  0.00           C 0
+ATOM   2128  OD1 ASP A 289     -13.666 -20.448 -31.311  0.00  0.00           O 0
+ATOM   2129  OD2 ASP A 289     -11.766 -21.299 -32.056  0.00  0.00           O 0
+TER
+END

@@ -1,0 +1,2 @@
+n_targets_bidirectional,n_inhibitor_pairs,n_activator_pairs,median_delta_inh,median_delta_act,mean_delta_inh,mean_delta_act,mw_p_value,auroc_direction
+346,1172,195,0.05117,-0.00527,0.07783,-0.01204,7.500810048524236e-05,0.5847

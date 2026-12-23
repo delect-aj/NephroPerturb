@@ -16,7 +16,7 @@ import yaml
 from ..core.store import CONFIG, get_store
 
 METHODS = ("xsum", "zhang", "wtcs", "func")
-DEFAULT_WEIGHTS = {"xsum": 0.25, "zhang": 0.25, "wtcs": 0.25, "func": 0.25}
+DEFAULT_WEIGHTS = {"xsum": 1.0 / 3.0, "zhang": 1.0 / 3.0, "wtcs": 1.0 / 3.0, "func": 0.0}
 EXTREME_TOP_N = 500
 FUNC_MIN_N = 5
 FUNC_BLOCK_WEIGHTS = {"pw": 0.40, "tf": 0.30, "mod": 0.30}
@@ -58,7 +58,7 @@ _RANK_CACHE = {}
 def _ranks_for(store, context):
     key = (str(store.store), "z", context)
     if key not in _RANK_CACHE:
-        name = "kprl_ranks.npy" if context == "kprl" else f"{context}_cp_ranks.npy"
+        name = f"{context}_cp_ranks.npy"
         path = store.store / "matrices" / name
         if not path.exists():
             raise RuntimeError(f"{name} missing; run scripts/06_precompute_tau_bg.py")
@@ -212,7 +212,7 @@ def _block_activities(store, context):
     return _ACT_CACHE[key]
 
 
-def func_scores(store, up_symbols, down_symbols, context="kprl"):
+def func_scores(store, up_symbols, down_symbols, context="pan"):
     if store.is_lite:
         n_genes = len(store.genes)
         return _score_single_context_lite(
@@ -254,13 +254,6 @@ def _quantile_tau_arr(table, method, scores):
 
 def _quantile_tau(store, method, scores, context):
     if store.is_lite:
-        if context == "kprl":
-            tau_pan = _quantile_tau_arr(store.tau_tables_for("pan"), method, scores)
-            idx_d = store.lite_active_idx("kprl_delta")
-            tau_d = _quantile_tau_arr(store.tau_tables_for("kprl_delta"), method, scores[idx_d])
-            out = tau_pan.copy()
-            out[idx_d] = tau_d
-            return out
         idx_a = store.lite_active_idx(context)
         out = np.full(len(store.cp_index), -100.0, dtype=np.float32)
         out[idx_a] = _quantile_tau_arr(store.tau_tables_for(context), method, scores[idx_a])
@@ -330,20 +323,6 @@ def _score_single_context_lite(store, up_cols, dn_cols, up_symbols, dn_symbols,
                                context, kernels=METHODS, compute_tau=True,
                                n_genes_override=None):
     n_cp = len(store.cp_index)
-    if context == "kprl":
-        raw, tau, _ = _score_lite_dir(
-            store, "pan", up_cols, dn_cols, up_symbols, dn_symbols, kernels, compute_tau
-        )
-        raw_d, tau_d, _ = _score_lite_dir(
-            store, "kprl_delta", up_cols, dn_cols, up_symbols, dn_symbols, kernels, compute_tau
-        )
-        idx_d = store.lite_active_idx("kprl_delta")
-        for m in kernels:
-            raw[m][idx_d] = raw_d[m]
-            if compute_tau:
-                tau[m][idx_d] = tau_d[m]
-        return raw, tau
-
     raw_a, tau_a, _ = _score_lite_dir(
         store, context, up_cols, dn_cols, up_symbols, dn_symbols, kernels, compute_tau
     )
@@ -411,7 +390,7 @@ def _signature_scores(store, up_cols, dn_cols, context, disease=None, compartmen
     return raw, tau, conn_acc
 
 
-def rank_all(up, down, context="kprl", gene_tier="all", disease=None,
+def rank_all(up, down, context="pan", gene_tier="all", disease=None,
              compartment=None):
     """Unfiltered library ranking (no safety rerank)."""
     store = get_store()
@@ -433,7 +412,7 @@ def _compartment_support(store, compartment):
     return table[key].reindex(store.cp_index["pert_id"]).fillna(0.0)
 
 
-def score_signature(up, down, context="kprl", gene_tier="all", compartment=None,
+def score_signature(up, down, context="pan", gene_tier="all", compartment=None,
                     weights=None, filters=None, top_k=50, disease=None):
     store = get_store()
     weights = weights or {}
@@ -443,7 +422,7 @@ def score_signature(up, down, context="kprl", gene_tier="all", compartment=None,
                                             disease, compartment)
 
     result = store.cp_index[["pert_id", "pert_iname", "matrix_row_idx",
-                             "n_sigs", "kprl_lambda"]].copy()
+                             "n_sigs"]].copy()
     result["renalconn"] = renalconn
     for m in METHODS:
         result[f"score_{m}"] = raw[m]
@@ -456,16 +435,35 @@ def score_signature(up, down, context="kprl", gene_tier="all", compartment=None,
 
     w1 = float(weights.get("w1", 1.0))
     w2 = float(weights.get("w2", 0.5))
-    w3 = float(weights.get("w3", 0.2))
-    w4 = float(weights.get("w4", 0.2))
-    risk = result["tdiki_prob"].fillna(0.5).to_numpy(dtype=np.float32) * 100
+    unbiased_discovery = True
+
+    risk = result["tdiki_prob"].fillna(0.5).to_numpy(dtype=np.float32) * 100.0
     expr = _compartment_support(store, compartment).to_numpy(dtype=np.float32)
     mimic = store.genetic_mimicry_cp["mimicry_max"].reindex(
         store.cp_index["pert_id"]).fillna(0.0).to_numpy(dtype=np.float32)
+
+    gc_df = store.genetic_causal_cp.reindex(store.cp_index["pert_id"])
+    g_causal = gc_df["genetic_causal_score"].fillna(0.0).to_numpy(dtype=np.float32)
     result["expr_kidney"] = expr
     result["mimicry"] = mimic
-    result["rtps"] = (w1 * result["renalconn"] - w2 * risk
-                      + w3 * expr * 100 + w4 * mimic * 100)
+    result["genetic_causal"] = g_causal
+    result["dir_concordance"] = gc_df["dir_concordance"].fillna(0).to_numpy(dtype=np.int8)
+    result["genetic_conflict_flag"] = gc_df["genetic_conflict_flag"].fillna(0).to_numpy(dtype=np.int8)
+    result["gnomad_loeuf_min"] = gc_df["gnomad_loeuf_min"].to_numpy(dtype=np.float32)
+    result["tissue_specificity_class"] = gc_df["tissue_specificity_class"].tolist()
+
+    # Fair 2-term RTPS: only RenalConn and T-DIKI risk; the other 3 dimensions are knowledge-base evidence only.
+    result["rtps"] = w1 * result["renalconn"] - w2 * risk
+    result["evidence_count_raw"] = (
+        (result["expr_kidney"] > 0).astype(np.int8)
+        + (result["mimicry"] > 0).astype(np.int8)
+        + (result["genetic_causal"] > 0).astype(np.int8)
+    )
+
+    unfiltered_top25 = result.sort_values("rtps", ascending=False).head(25)
+    unfiltered_high_risk = int(
+        ((unfiltered_top25["tdiki_tier"] == "High") | (unfiltered_top25["diril_label"] == 1)).sum()
+    )
 
     if filters.get("approved_only"):
         phase = result["clinical_phase"].fillna("").str.lower()
@@ -475,11 +473,41 @@ def score_signature(up, down, context="kprl", gene_tier="all", compartment=None,
         result = result[result["tdiki_tier"].isin(allowed) | result["tdiki_tier"].isna()]
     if filters.get("clinical_override"):
         result = result[~(result["diril_label"] == 1)]
+    if filters.get("human_genetic_support_only"):
+        result = result[result["genetic_causal"] > 0]
+    if filters.get("require_min_evidence"):
+        min_ev = max(0, min(3, int(filters["require_min_evidence"])))
+        result = result[result["evidence_count_raw"] >= min_ev]
 
     result = result.sort_values("rtps", ascending=False).head(top_k)
     if filters.get("collapse_scaffold"):
         result = result.drop_duplicates("inchikey14")
     records = json.loads(result.to_json(orient="records"))
+    for rec in records:
+        ke = {}
+        matched = []
+        ev_expr = rec.get("expr_kidney")
+        if ev_expr is not None and float(ev_expr) > 0:
+            ke["expr_kidney"] = round(float(ev_expr), 4)
+            matched.append("expr_kidney")
+        ev_mimic = rec.get("mimicry")
+        if ev_mimic is not None and float(ev_mimic) > 0:
+            ke["mimicry"] = round(float(ev_mimic), 4)
+            matched.append("mimicry")
+        ev_gc = rec.get("genetic_causal")
+        if ev_gc is not None and float(ev_gc) > 0:
+            ke["genetic_causal"] = round(float(ev_gc), 4)
+            ke["dir_concordance"] = rec.get("dir_concordance")
+            ke["genetic_conflict_flag"] = rec.get("genetic_conflict_flag")
+            if rec.get("gnomad_loeuf_min") is not None:
+                ke["gnomad_loeuf_min"] = round(float(rec["gnomad_loeuf_min"]), 4)
+            if rec.get("tissue_specificity_class"):
+                ke["tissue_specificity_class"] = rec.get("tissue_specificity_class")
+            matched.append("genetic_causal")
+        ke["matched_dimensions"] = matched
+        ke["matched_count"] = len(matched)
+        ke["has_knowledge_evidence"] = len(matched) > 0
+        rec["knowledge_evidence"] = ke
 
     provenance = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
@@ -488,15 +516,21 @@ def score_signature(up, down, context="kprl", gene_tier="all", compartment=None,
         "context": context,
         "gene_tier": gene_tier,
         "compartment": compartment,
-        "weights": {"w1": w1, "w2": w2, "w3": w3, "w4": w4,
-                    "methods": _method_weights()},
+        "weights": {"w1": w1, "w2": w2, "methods": _method_weights()},
+        "rtps_formula": "w1 * RenalConn - w2 * (100 * P_TDIKI)",
+        "knowledge_base_only_dimensions": ["expr_kidney", "mimicry", "genetic_causal"],
+        "unbiased_discovery": unbiased_discovery,
         "filters": filters,
         "input_hash": hashlib.sha256(json.dumps(
             {"up": sorted(up), "down": sorted(down)}, sort_keys=True).encode()).hexdigest(),
-        "matrix_version": "kprl-2026.11-modz",
+        "matrix_version": "lincs2020-direct-cell-v2",
         "tau": "empirical signed percentile, 600-signature background",
         "n_up": len(up_cols), "n_down": len(dn_cols),
         "missing_up": up_missing[:50], "missing_down": dn_missing[:50],
+        "safety_filtering_summary": {
+            "unfiltered_top25_toxic_flagged": unfiltered_high_risk,
+            "returned_ge2_evidence_count": sum(1 for r in records if (r.get("knowledge_evidence") or {}).get("matched_count", 0) >= 2),
+        },
     }
     return {"results": records, "provenance": provenance}
 
@@ -504,14 +538,8 @@ def score_signature(up, down, context="kprl", gene_tier="all", compartment=None,
 def _lite_pathway_tf_matrix(store, targets: dict, context: str):
     """Extract only requested target columns in Lite mode without duplicating full tables."""
     n_cp = len(store.cp_index)
-    if context == "kprl":
-        base = store.lite_func_block("pan")
-        delta = store.lite_func_block("kprl_delta")
-        idx_d = store.lite_active_idx("kprl_delta")
-    else:
-        base = store.lite_func_block(context)
-        idx_a = store.lite_active_idx(context) if context != "pan" else None
-        delta = None
+    base = store.lite_func_block(context)
+    idx_a = store.lite_active_idx(context) if context != "pan" else None
 
     col_lookup = {}
     for fname, prefix in (("progeny", "pw"), ("collectri", "tf"), ("renal_modules", "mod")):
@@ -537,10 +565,7 @@ def _lite_pathway_tf_matrix(store, targets: dict, context: str):
             continue
         full_name, fname, j = hit
         available[full_name] = float(direction)
-        if context == "kprl":
-            v = base[f"{fname}_raw"][:, j].astype(np.float32)
-            v[idx_d] = delta[f"{fname}_raw"][:, j].astype(np.float32)
-        elif context == "pan":
+        if context == "pan":
             v = base[f"{fname}_raw"][:, j].astype(np.float32)
         else:
             v = np.zeros(n_cp, dtype=np.float32)
@@ -553,7 +578,7 @@ def _lite_pathway_tf_matrix(store, targets: dict, context: str):
     return sub, available, missing
 
 
-def score_pathway_tf(targets: dict, top_k=20, context="kprl"):
+def score_pathway_tf(targets: dict, top_k=20, context="pan"):
     store = get_store()
     if store.is_lite:
         sub, available, missing = _lite_pathway_tf_matrix(store, targets, context)

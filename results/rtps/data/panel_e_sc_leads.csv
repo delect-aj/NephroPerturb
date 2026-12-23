@@ -1,0 +1,65 @@
+cohort,case_tier,compound,moa,compound_label,rtps,renalconn,tdiki_tier,kb_count,expr_kidney,genetic_causal,mimicry
+DKD_tub,Bulk Biopsy,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),89.04,97.37,Low,3,True,True,True
+DKD_tub,Bulk Biopsy,verapamil,calcium channel blocker,verapamil (calcium channel blocker),85.88,97.16,Low,3,True,True,True
+DKD_tub,Bulk Biopsy,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),92.53,98.77,Low,2,True,False,True
+DKD_tub,Bulk Biopsy,buspirone,serotonin R ag.,buspirone (serotonin R ag.),78.95,89.24,Low,2,True,True,False
+DKD_tub,Bulk Biopsy,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),89.91,99.97,Low,3,True,True,True
+DKD_tub,Bulk Biopsy,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),88.5,99.19,Low,3,True,True,True
+DKD_tub,Bulk Biopsy,itopride,dopamine R antag.,itopride (dopamine R antag.),87.18,99.86,Low,3,True,True,True
+DKD_tub,Bulk Biopsy,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),67.32,75.85,Low,2,True,True,False
+ERCB_LN_glom,Bulk Biopsy,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),73.53,81.86,Low,3,True,True,True
+ERCB_LN_glom,Bulk Biopsy,verapamil,calcium channel blocker,verapamil (calcium channel blocker),86.1,97.38,Low,3,True,True,True
+ERCB_LN_glom,Bulk Biopsy,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),84.92,91.17,Low,2,True,False,True
+ERCB_LN_glom,Bulk Biopsy,buspirone,serotonin R ag.,buspirone (serotonin R ag.),79.53,89.82,Low,2,True,True,False
+ERCB_LN_glom,Bulk Biopsy,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),88.77,98.83,Low,3,True,True,True
+ERCB_LN_glom,Bulk Biopsy,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),85.58,96.27,Low,3,True,True,True
+ERCB_LN_glom,Bulk Biopsy,itopride,dopamine R antag.,itopride (dopamine R antag.),86.08,98.76,Low,3,True,True,True
+ERCB_LN_glom,Bulk Biopsy,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),70.88,79.4,Low,2,True,True,False
+ERCB_IgAN_glom,Bulk Biopsy,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),85.04,93.37,Low,3,True,True,True
+ERCB_IgAN_glom,Bulk Biopsy,verapamil,calcium channel blocker,verapamil (calcium channel blocker),85.27,96.56,Low,3,True,True,True
+ERCB_IgAN_glom,Bulk Biopsy,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),93.3,99.55,Low,2,True,False,True
+ERCB_IgAN_glom,Bulk Biopsy,buspirone,serotonin R ag.,buspirone (serotonin R ag.),78.96,89.25,Low,2,True,True,False
+ERCB_IgAN_glom,Bulk Biopsy,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),88.57,98.63,Low,3,True,True,True
+ERCB_IgAN_glom,Bulk Biopsy,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),86.16,96.85,Low,3,True,True,True
+ERCB_IgAN_glom,Bulk Biopsy,itopride,dopamine R antag.,itopride (dopamine R antag.),84.98,97.66,Low,3,True,True,True
+ERCB_IgAN_glom,Bulk Biopsy,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),83.26,91.79,Low,2,True,True,False
+AKI,Bulk Biopsy,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),61.78,70.11,Low,3,True,True,True
+AKI,Bulk Biopsy,verapamil,calcium channel blocker,verapamil (calcium channel blocker),83.9,95.18,Low,3,True,True,True
+AKI,Bulk Biopsy,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),91.08,97.33,Low,2,True,False,True
+AKI,Bulk Biopsy,buspirone,serotonin R ag.,buspirone (serotonin R ag.),87.43,97.72,Low,2,True,True,False
+AKI,Bulk Biopsy,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),54.8,64.86,Low,3,True,True,True
+AKI,Bulk Biopsy,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),64.32,75.01,Low,3,True,True,True
+AKI,Bulk Biopsy,itopride,dopamine R antag.,itopride (dopamine R antag.),67.56,80.25,Low,3,True,True,True
+AKI,Bulk Biopsy,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),70.79,79.32,Low,2,True,True,False
+Human_aPT_VCAM1,Single-Cell,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),88.19,96.53,Low,3,True,True,True
+Human_aPT_VCAM1,Single-Cell,verapamil,calcium channel blocker,verapamil (calcium channel blocker),85.44,96.73,Low,3,True,True,True
+Human_aPT_VCAM1,Single-Cell,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),93.75,100.0,Low,2,True,False,True
+Human_aPT_VCAM1,Single-Cell,buspirone,serotonin R ag.,buspirone (serotonin R ag.),82.07,92.36,Low,2,True,True,False
+Human_aPT_VCAM1,Single-Cell,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),85.19,95.25,Low,3,True,True,True
+Human_aPT_VCAM1,Single-Cell,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),84.23,94.92,Low,3,True,True,True
+Human_aPT_VCAM1,Single-Cell,itopride,dopamine R antag.,itopride (dopamine R antag.),83.03,95.71,Low,3,True,True,True
+Human_aPT_VCAM1,Single-Cell,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),88.87,97.4,Low,2,True,True,False
+Human_KPMP_MYOF_FIB,Single-Cell,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),74.79,83.12,Low,3,True,True,True
+Human_KPMP_MYOF_FIB,Single-Cell,verapamil,calcium channel blocker,verapamil (calcium channel blocker),78.06,89.35,Low,3,True,True,True
+Human_KPMP_MYOF_FIB,Single-Cell,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),93.75,100.0,Low,2,True,False,True
+Human_KPMP_MYOF_FIB,Single-Cell,buspirone,serotonin R ag.,buspirone (serotonin R ag.),82.99,93.28,Low,2,True,True,False
+Human_KPMP_MYOF_FIB,Single-Cell,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),82.52,92.58,Low,3,True,True,True
+Human_KPMP_MYOF_FIB,Single-Cell,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),71.85,82.54,Low,3,True,True,True
+Human_KPMP_MYOF_FIB,Single-Cell,itopride,dopamine R antag.,itopride (dopamine R antag.),76.6,89.28,Low,3,True,True,True
+Human_KPMP_MYOF_FIB,Single-Cell,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),75.18,83.71,Low,2,True,True,False
+Human_KPMP_DKD_PT,Single-Cell,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),86.13,94.47,Low,3,True,True,True
+Human_KPMP_DKD_PT,Single-Cell,verapamil,calcium channel blocker,verapamil (calcium channel blocker),68.87,80.15,Low,3,True,True,True
+Human_KPMP_DKD_PT,Single-Cell,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),93.75,100.0,Low,2,True,False,True
+Human_KPMP_DKD_PT,Single-Cell,buspirone,serotonin R ag.,buspirone (serotonin R ag.),77.77,88.06,Low,2,True,True,False
+Human_KPMP_DKD_PT,Single-Cell,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),87.73,97.79,Low,3,True,True,True
+Human_KPMP_DKD_PT,Single-Cell,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),84.43,95.12,Low,3,True,True,True
+Human_KPMP_DKD_PT,Single-Cell,itopride,dopamine R antag.,itopride (dopamine R antag.),75.86,88.54,Low,3,True,True,True
+Human_KPMP_DKD_PT,Single-Cell,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),88.52,97.05,Low,2,True,True,False
+Human_DKD_PODO,Single-Cell,spironolactone,mineralocorticoid R antag.,spironolactone (mineralocorticoid R antag.),65.87,74.21,Low,3,True,True,True
+Human_DKD_PODO,Single-Cell,verapamil,calcium channel blocker,verapamil (calcium channel blocker),68.14,79.43,Low,3,True,True,True
+Human_DKD_PODO,Single-Cell,budesonide,glucocorticoid R ag.,budesonide (glucocorticoid R ag.),80.63,86.88,Low,2,True,False,True
+Human_DKD_PODO,Single-Cell,buspirone,serotonin R ag.,buspirone (serotonin R ag.),82.39,92.68,Low,2,True,True,False
+Human_DKD_PODO,Single-Cell,ipratropium,acetylcholine R antag.,ipratropium (acetylcholine R antag.),63.9,73.96,Low,3,True,True,True
+Human_DKD_PODO,Single-Cell,formoterol,adrenergic R ag.,formoterol (adrenergic R ag.),70.36,81.05,Low,3,True,True,True
+Human_DKD_PODO,Single-Cell,itopride,dopamine R antag.,itopride (dopamine R antag.),75.21,87.89,Low,3,True,True,True
+Human_DKD_PODO,Single-Cell,mestinon,cholinesterase inh.,mestinon (cholinesterase inh.),83.09,91.62,Low,2,True,True,False

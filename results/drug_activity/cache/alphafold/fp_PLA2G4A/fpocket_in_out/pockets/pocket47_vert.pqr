@@ -1,0 +1,84 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    47:
+HEADER 0  - Pocket Score                      : -0.1082
+HEADER 1  - Drug Score                        : 0.0017
+HEADER 2  - Number of V. Vertices             :    62
+HEADER 3  - Mean alpha-sphere radius          : 4.0456
+HEADER 4  - Mean alpha-sphere SA              : 0.4775
+HEADER 5  - Mean B-factor                     : 0.4525
+HEADER 6  - Hydrophobicity Score              : 27.1429
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Volume Score                      : 4.0000
+HEADER 9  - Real volume (approximation)       : 554.4019
+HEADER 10 - Charge Score                      :     2
+HEADER 11 - Local hydrophobic density Score   : 13.0000
+HEADER 12 - Number of apolar alpha sphere     :    14
+HEADER 13 - Proportion of apolar alpha sphere : 0.2258
+ATOM      1    C STP    47     -12.295   9.159 -22.302    0.00     3.95
+ATOM      2    O STP    47     -12.456   9.205 -22.438    0.00     3.87
+ATOM      3    C STP    47      -8.765   9.363 -23.365    0.00     4.63
+ATOM      4    C STP    47      -8.973   9.834 -23.838    0.00     4.10
+ATOM      5    C STP    47      -8.999   9.472 -23.702    0.00     4.35
+ATOM      6    C STP    47     -12.402   9.548 -22.092    0.00     3.72
+ATOM      7    O STP    47     -12.449   9.627 -22.078    0.00     3.66
+ATOM      8    C STP    47     -11.071   8.919 -22.005    0.00     4.21
+ATOM      9    C STP    47     -10.829   9.045 -22.083    0.00     4.26
+ATOM     10    C STP    47     -11.449   9.078 -22.123    0.00     4.10
+ATOM     11    C STP    47      -9.434   9.527 -23.838    0.00     4.03
+ATOM     12    C STP    47      -8.556   6.266 -18.120    0.00     4.29
+ATOM     13    O STP    47     -12.862   7.649 -21.931    0.00     3.86
+ATOM     14    O STP    47     -13.254   7.464 -22.112    0.00     3.76
+ATOM     15    O STP    47     -13.469   6.686 -21.399    0.00     3.93
+ATOM     16    O STP    47     -12.371   6.165 -20.694    0.00     3.99
+ATOM     17    C STP    47     -10.995   8.137 -21.747    0.00     4.20
+ATOM     18    O STP    47     -11.007   6.724 -20.709    0.00     4.17
+ATOM     19    O STP    47     -14.527   6.025 -21.935    0.00     3.95
+ATOM     20    O STP    47     -14.419   5.986 -21.760    0.00     3.98
+ATOM     21    C STP    47     -10.730   9.523 -23.685    0.00     3.40
+ATOM     22    O STP    47     -12.573   9.283 -22.686    0.00     3.72
+ATOM     23    O STP    47      -8.946   6.444 -17.428    0.00     3.95
+ATOM     24    C STP    47      -8.742   6.249 -17.781    0.00     4.20
+ATOM     25    C STP    47      -8.319   6.425 -17.722    0.00     3.93
+ATOM     26    O STP    47     -14.414   5.972 -21.738    0.00     3.98
+ATOM     27    O STP    47     -13.388   5.302 -20.092    0.00     4.35
+ATOM     28    O STP    47     -13.545   6.264 -21.110    0.00     4.04
+ATOM     29    O STP    47     -13.528   6.184 -21.046    0.00     4.06
+ATOM     30    O STP    47     -14.410   5.989 -21.750    0.00     3.98
+ATOM     31    O STP    47     -13.884   6.442 -21.531    0.00     3.95
+ATOM     32    O STP    47     -14.309   6.374 -21.886    0.00     3.94
+ATOM     33    O STP    47     -14.380   6.374 -21.931    0.00     3.93
+ATOM     34    O STP    47     -14.380   6.274 -21.892    0.00     3.95
+ATOM     35    O STP    47      -9.201   4.424 -16.101    0.00     3.64
+ATOM     36    O STP    47      -9.019   3.985 -16.169    0.00     3.57
+ATOM     37    O STP    47      -8.869   3.707 -16.390    0.00     3.58
+ATOM     38    O STP    47      -8.890   3.678 -16.386    0.00     3.55
+ATOM     39    O STP    47     -11.166   5.618 -19.326    0.00     4.42
+ATOM     40    O STP    47     -10.731   5.561 -19.251    0.00     4.45
+ATOM     41    O STP    47      -9.254   5.549 -18.049    0.00     4.59
+ATOM     42    O STP    47     -13.368   5.103 -19.818    0.00     4.45
+ATOM     43    O STP    47     -13.698   3.457 -20.105    0.00     4.06
+ATOM     44    O STP    47     -13.872   4.620 -19.980    0.00     4.46
+ATOM     45    O STP    47     -13.855   4.662 -19.971    0.00     4.47
+ATOM     46    O STP    47     -13.884   4.638 -19.977    0.00     4.47
+ATOM     47    O STP    47     -15.752   3.263 -17.347    0.00     3.75
+ATOM     48    O STP    47     -11.272   5.701 -18.981    0.00     4.24
+ATOM     49    O STP    47     -13.466   5.182 -19.490    0.00     4.28
+ATOM     50    O STP    47     -10.374   6.793 -16.229    0.00     3.48
+ATOM     51    O STP    47     -10.238   6.693 -16.054    0.00     3.49
+ATOM     52    O STP    47      -9.647   6.177 -16.819    0.00     4.00
+ATOM     53    O STP    47      -9.755   6.283 -16.442    0.00     3.81
+ATOM     54    O STP    47      -9.387   5.776 -17.370    0.00     4.36
+ATOM     55    O STP    47      -9.385   5.657 -17.591    0.00     4.45
+ATOM     56    O STP    47      -9.386   5.487 -16.666    0.00     4.00
+ATOM     57    O STP    47      -9.382   5.157 -16.621    0.00     3.95
+ATOM     58    O STP    47     -14.770   4.962 -20.964    0.00     4.06
+ATOM     59    O STP    47     -14.401   4.253 -19.964    0.00     4.51
+ATOM     60    O STP    47     -14.862   4.411 -18.903    0.00     4.10
+ATOM     61    O STP    47     -14.845   4.400 -18.927    0.00     4.12
+ATOM     62    O STP    47     -14.881   4.372 -18.896    0.00     4.11
+TER
+END

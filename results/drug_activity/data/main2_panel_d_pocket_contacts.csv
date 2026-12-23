@@ -1,0 +1,310 @@
+target,pdb_id,compound_name,role,residue,resseq,min_dist,interaction_type
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:HIS283,283,2.99,hbond_or_polar
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:ASP351,351,3.0,hbond_or_polar
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:LYS232,232,3.09,hbond_or_polar
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:SER280,280,3.2,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:ALA230,230,3.28,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:LYS337,337,3.38,vdw_contact
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:ASP281,281,3.4,vdw_contact
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:LEU278,278,3.54,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:TYR282,282,3.56,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:LEU340,340,3.57,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:ILE211,211,3.64,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:GLY214,214,3.65,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:LYS335,335,3.7,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:ARG215,215,3.81,vdw_contact
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:LEU260,260,3.82,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:ASN338,338,3.9,hydrophobic
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:GLU245,245,3.97,vdw_contact
+TGFBR1,3TZM,CoCrystal (085),Co-Crystal,A:VAL219,219,4.02,vdw_contact
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:LYS232,232,3.05,hbond_or_polar
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:ILE211,211,3.07,hbond_or_polar
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:LEU340,340,3.08,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:ASP281,281,3.22,vdw_contact
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:LEU278,278,3.25,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:LEU260,260,3.36,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:ASP351,351,3.4,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:LYS337,337,3.49,vdw_contact
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:ALA230,230,3.58,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:SER280,280,3.59,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:VAL219,219,3.62,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:TYR249,249,3.69,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:GLY212,212,3.73,vdw_contact
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:ASN338,338,3.76,hydrophobic
+TGFBR1,3TZM,Galunisertib (Ref),Reference,A:VAL231,231,3.76,hydrophobic
+TGFBR1,3TZM,labetalol,Lead,A:ALA230,230,2.97,hbond_or_polar
+TGFBR1,3TZM,labetalol,Lead,A:LEU278,278,3.06,hbond_or_polar
+TGFBR1,3TZM,labetalol,Lead,A:SER280,280,3.22,hbond_or_polar
+TGFBR1,3TZM,labetalol,Lead,A:LYS232,232,3.24,hbond_or_polar
+TGFBR1,3TZM,labetalol,Lead,A:VAL219,219,3.26,hydrophobic
+TGFBR1,3TZM,labetalol,Lead,A:VAL231,231,3.27,hbond_or_polar
+TGFBR1,3TZM,labetalol,Lead,A:ASP351,351,3.36,hbond_or_polar
+TGFBR1,3TZM,labetalol,Lead,A:LEU260,260,3.38,hydrophobic
+TGFBR1,3TZM,labetalol,Lead,A:HIS283,283,3.39,vdw_contact
+TGFBR1,3TZM,labetalol,Lead,A:TYR249,249,3.41,hydrophobic
+TGFBR1,3TZM,labetalol,Lead,A:GLU245,245,3.44,vdw_contact
+TGFBR1,3TZM,labetalol,Lead,A:ASP281,281,3.52,vdw_contact
+TGFBR1,3TZM,labetalol,Lead,A:LEU340,340,3.58,hydrophobic
+TGFBR1,3TZM,labetalol,Lead,A:ALA350,350,3.67,hydrophobic
+TGFBR1,3TZM,labetalol,Lead,A:ILE211,211,3.78,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:LEU278,278,3.17,hbond_or_polar
+TGFBR1,3TZM,progesterone,Lead,A:SER280,280,3.28,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:LYS213,213,3.3,vdw_contact
+TGFBR1,3TZM,progesterone,Lead,A:LYS232,232,3.34,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:LYS337,337,3.38,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:ALA350,350,3.4,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:VAL219,219,3.4,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:ASP351,351,3.44,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:LEU260,260,3.48,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:ALA230,230,3.66,hydrophobic
+TGFBR1,3TZM,progesterone,Lead,A:VAL279,279,3.85,vdw_contact
+TGFBR1,3TZM,progesterone,Lead,A:TYR249,249,3.97,vdw_contact
+TGFBR1,3TZM,progesterone,Lead,A:GLU245,245,4.02,vdw_contact
+TGFBR1,3TZM,progesterone,Lead,A:LEU340,340,4.04,vdw_contact
+TGFBR1,3TZM,progesterone,Lead,A:GLY214,214,4.13,vdw_contact
+TGFBR1,3TZM,prazosin,Lead,A:TYR282,282,3.04,hbond_or_polar
+TGFBR1,3TZM,prazosin,Lead,A:ASP281,281,3.06,hbond_or_polar
+TGFBR1,3TZM,prazosin,Lead,A:GLU284,284,3.36,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:LEU260,260,3.43,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:HIS283,283,3.46,vdw_contact
+TGFBR1,3TZM,prazosin,Lead,A:ILE211,211,3.53,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:ALA230,230,3.59,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:VAL219,219,3.6,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:GLY286,286,3.64,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:LEU340,340,3.67,hydrophobic
+TGFBR1,3TZM,prazosin,Lead,A:LYS232,232,3.7,vdw_contact
+TGFBR1,3TZM,prazosin,Lead,A:SER280,280,3.93,vdw_contact
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:TYR314,314,2.53,hbond_or_polar
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:TYR464,464,2.56,hbond_or_polar
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:HIS440,440,2.8,hbond_or_polar
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:SER280,280,2.88,hbond_or_polar
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:VAL255,255,3.39,vdw_contact
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:ILE241,241,3.41,vdw_contact
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:THR279,279,3.42,hbond_or_polar
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:VAL332,332,3.46,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:CYS276,276,3.51,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:MET355,355,3.54,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:LEU460,460,3.57,vdw_contact
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:ILE354,354,3.62,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:GLU251,251,3.63,vdw_contact
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:GLN277,277,3.69,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:PHE273,273,3.7,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:CYS275,275,3.73,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:MET330,330,3.82,hydrophobic
+PPARA,2P54,CoCrystal (735),Co-Crystal,A:LEU321,321,3.88,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:THR279,279,2.85,hbond_or_polar
+PPARA,2P54,Fenofibrate (Ref),Reference,A:SER280,280,3.0,hbond_or_polar
+PPARA,2P54,Fenofibrate (Ref),Reference,A:MET355,355,3.41,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:VAL332,332,3.43,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:CYS276,276,3.44,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:ILE339,339,3.5,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:MET330,330,3.51,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:CYS275,275,3.51,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:ILE272,272,3.59,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:HIS440,440,3.63,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:PHE318,318,3.64,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:ILE354,354,3.66,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:TYR314,314,3.67,vdw_contact
+PPARA,2P54,Fenofibrate (Ref),Reference,A:GLN277,277,3.71,hydrophobic
+PPARA,2P54,Fenofibrate (Ref),Reference,A:PHE273,273,3.72,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:THR279,279,2.81,hbond_or_polar
+PPARA,2P54,MK-0767,Lead,A:ALA250,250,3.03,hbond_or_polar
+PPARA,2P54,MK-0767,Lead,A:SER280,280,3.05,hbond_or_polar
+PPARA,2P54,MK-0767,Lead,A:VAL255,255,3.17,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:LEU254,254,3.22,vdw_contact
+PPARA,2P54,MK-0767,Lead,A:VAL332,332,3.28,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:ILE241,241,3.31,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:PHE318,318,3.45,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:GLU251,251,3.46,vdw_contact
+PPARA,2P54,MK-0767,Lead,A:TYR314,314,3.47,vdw_contact
+PPARA,2P54,MK-0767,Lead,A:MET355,355,3.48,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:ILE272,272,3.5,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:ILE339,339,3.55,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:CYS276,276,3.59,hydrophobic
+PPARA,2P54,MK-0767,Lead,A:ILE317,317,3.59,vdw_contact
+PPARA,2P54,NAVEGLITAZAR,Lead,A:GLN277,277,3.1,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:HIS440,440,3.44,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:ILE272,272,3.48,vdw_contact
+PPARA,2P54,NAVEGLITAZAR,Lead,A:MET330,330,3.49,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:ILE241,241,3.52,vdw_contact
+PPARA,2P54,NAVEGLITAZAR,Lead,A:LEU456,456,3.52,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:ILE339,339,3.53,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:THR279,279,3.54,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:VAL444,444,3.55,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:CYS276,276,3.57,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:LEU247,247,3.58,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:MET355,355,3.6,vdw_contact
+PPARA,2P54,NAVEGLITAZAR,Lead,A:ALA333,333,3.61,hydrophobic
+PPARA,2P54,NAVEGLITAZAR,Lead,A:SER280,280,3.61,vdw_contact
+PPARA,2P54,NAVEGLITAZAR,Lead,A:VAL332,332,3.62,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:SER280,280,2.84,hbond_or_polar
+PPARA,2P54,TESAGLITAZAR,Lead,A:TYR314,314,3.01,hbond_or_polar
+PPARA,2P54,TESAGLITAZAR,Lead,A:HIS440,440,3.14,hbond_or_polar
+PPARA,2P54,TESAGLITAZAR,Lead,A:ILE272,272,3.33,vdw_contact
+PPARA,2P54,TESAGLITAZAR,Lead,A:TYR464,464,3.34,hbond_or_polar
+PPARA,2P54,TESAGLITAZAR,Lead,A:VAL332,332,3.49,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:ILE339,339,3.5,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:CYS276,276,3.53,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:LEU247,247,3.55,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:ALA333,333,3.67,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:CYS275,275,3.7,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:MET330,330,3.73,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:THR279,279,3.77,vdw_contact
+PPARA,2P54,TESAGLITAZAR,Lead,A:VAL255,255,3.77,hydrophobic
+PPARA,2P54,TESAGLITAZAR,Lead,A:MET355,355,3.83,vdw_contact
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:ASN770,770,2.79,hbond_or_polar
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:THR945,945,2.83,hbond_or_polar
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:GLN776,776,2.95,hbond_or_polar
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:ARG817,817,3.07,hbond_or_polar
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:CYS942,942,3.08,vdw_contact
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:PHE941,941,3.29,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:VAL954,954,3.37,vdw_contact
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:PHE956,956,3.44,vdw_contact
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:ALA773,773,3.64,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:LEU769,769,3.65,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:PHE829,829,3.65,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:SER810,810,3.67,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:MET845,845,3.7,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:MET807,807,3.84,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:LEU938,938,3.85,vdw_contact
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:MET852,852,3.86,vdw_contact
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:LEU766,766,3.87,hydrophobic
+NR3C2,2AA2,CoCrystal (AS4),Co-Crystal,A:TRP806,806,3.94,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:ASN770,770,2.43,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:THR945,945,2.49,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:MET845,845,2.86,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:ARG817,817,2.87,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:MET852,852,2.89,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:LEU938,938,2.89,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:GLN776,776,2.98,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:LEU769,769,3.03,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:PHE956,956,3.07,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:VAL954,954,3.16,vdw_contact
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:SER810,810,3.18,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:MET807,807,3.27,hbond_or_polar
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:PHE941,941,3.35,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:LEU766,766,3.37,hydrophobic
+NR3C2,2AA2,Eplerenone (Ref),Reference,A:LEU814,814,3.43,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:ASN770,770,2.9,hbond_or_polar
+NR3C2,2AA2,VAMOROLONE,Lead,A:MET845,845,2.95,hbond_or_polar
+NR3C2,2AA2,VAMOROLONE,Lead,A:PHE829,829,3.06,hbond_or_polar
+NR3C2,2AA2,VAMOROLONE,Lead,A:ARG817,817,3.07,hbond_or_polar
+NR3C2,2AA2,VAMOROLONE,Lead,A:PHE941,941,3.1,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:GLN776,776,3.19,hbond_or_polar
+NR3C2,2AA2,VAMOROLONE,Lead,A:SER810,810,3.2,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:LEU766,766,3.2,hbond_or_polar
+NR3C2,2AA2,VAMOROLONE,Lead,A:ALA773,773,3.39,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:CYS942,942,3.46,vdw_contact
+NR3C2,2AA2,VAMOROLONE,Lead,A:MET807,807,3.47,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:LEU769,769,3.47,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:LEU772,772,3.52,hydrophobic
+NR3C2,2AA2,VAMOROLONE,Lead,A:THR945,945,3.71,vdw_contact
+NR3C2,2AA2,VAMOROLONE,Lead,A:LEU938,938,3.76,vdw_contact
+NR3C2,2AA2,CANRENONE,Lead,A:THR945,945,2.37,hbond_or_polar
+NR3C2,2AA2,CANRENONE,Lead,A:ARG817,817,2.67,hbond_or_polar
+NR3C2,2AA2,CANRENONE,Lead,A:ASN770,770,2.9,hbond_or_polar
+NR3C2,2AA2,CANRENONE,Lead,A:LEU814,814,2.97,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:LEU766,766,3.11,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:SER810,810,3.14,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:GLN776,776,3.15,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:LEU769,769,3.32,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:PHE941,941,3.43,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:PHE829,829,3.45,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:PHE956,956,3.54,vdw_contact
+NR3C2,2AA2,CANRENONE,Lead,A:MET807,807,3.57,hydrophobic
+NR3C2,2AA2,CANRENONE,Lead,A:MET845,845,3.64,vdw_contact
+NR3C2,2AA2,CANRENONE,Lead,A:MET852,852,3.76,vdw_contact
+NR3C2,2AA2,CANRENONE,Lead,A:VAL954,954,3.76,vdw_contact
+NR3C2,2AA2,CANRENOATE,Lead,A:THR945,945,2.81,hbond_or_polar
+NR3C2,2AA2,CANRENOATE,Lead,A:ARG817,817,2.86,hbond_or_polar
+NR3C2,2AA2,CANRENOATE,Lead,A:ASN770,770,2.93,hbond_or_polar
+NR3C2,2AA2,CANRENOATE,Lead,A:LEU766,766,2.95,hbond_or_polar
+NR3C2,2AA2,CANRENOATE,Lead,A:GLN776,776,3.05,hbond_or_polar
+NR3C2,2AA2,CANRENOATE,Lead,A:PHE941,941,3.13,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:MET807,807,3.19,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:CYS942,942,3.27,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:PHE829,829,3.28,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:MET845,845,3.32,vdw_contact
+NR3C2,2AA2,CANRENOATE,Lead,A:LEU769,769,3.46,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:SER810,810,3.55,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:ALA773,773,3.56,hydrophobic
+NR3C2,2AA2,CANRENOATE,Lead,A:VAL954,954,3.57,vdw_contact
+NR3C2,2AA2,CANRENOATE,Lead,A:PHE956,956,3.58,vdw_contact
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:PRO933,933,2.99,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:LEU932,932,3.07,hbond_or_polar
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:GLY856,856,3.15,hbond_or_polar
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:GLU930,930,3.24,vdw_contact
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:ALA880,880,3.33,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:LEU855,855,3.38,hbond_or_polar
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:ASP994,994,3.38,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:TYR931,931,3.4,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:GLY858,858,3.4,hbond_or_polar
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:GLY935,935,3.48,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:ASN981,981,3.49,hbond_or_polar
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:GLY993,993,3.51,vdw_contact
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:LEU983,983,3.52,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:ARG980,980,3.67,vdw_contact
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:MET929,929,3.67,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:VAL863,863,3.71,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:LYS857,857,3.73,hydrophobic
+JAK2,3KRR,CoCrystal (DQX),Co-Crystal,A:TYR934,934,3.83,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:LEU932,932,3.04,hbond_or_polar
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:TYR931,931,3.41,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:VAL863,863,3.49,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:LEU983,983,3.49,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:GLY858,858,3.51,vdw_contact
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:GLY993,993,3.55,vdw_contact
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:ALA880,880,3.55,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:GLU930,930,3.57,vdw_contact
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:ASP994,994,3.62,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:ARG980,980,3.67,vdw_contact
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:GLY856,856,3.73,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:GLY935,935,3.76,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:LEU855,855,3.83,hydrophobic
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:ASN981,981,4.02,vdw_contact
+JAK2,3KRR,Ruxolitinib (Ref),Reference,A:LYS857,857,4.1,vdw_contact
+JAK2,3KRR,PEFICITINIB,Lead,A:ASN981,981,3.05,hbond_or_polar
+JAK2,3KRR,PEFICITINIB,Lead,A:ARG980,980,3.12,vdw_contact
+JAK2,3KRR,PEFICITINIB,Lead,A:GLU930,930,3.14,hbond_or_polar
+JAK2,3KRR,PEFICITINIB,Lead,A:LEU932,932,3.27,hbond_or_polar
+JAK2,3KRR,PEFICITINIB,Lead,A:LEU855,855,3.46,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:ALA880,880,3.49,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:LEU983,983,3.52,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:VAL863,863,3.53,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:ASP994,994,3.62,vdw_contact
+JAK2,3KRR,PEFICITINIB,Lead,A:GLY856,856,3.7,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:MET929,929,3.71,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:GLY935,935,3.75,vdw_contact
+JAK2,3KRR,PEFICITINIB,Lead,A:VAL911,911,3.93,hydrophobic
+JAK2,3KRR,PEFICITINIB,Lead,A:TYR931,931,4.06,vdw_contact
+JAK2,3KRR,PEFICITINIB,Lead,A:SER936,936,4.14,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:GLY858,858,3.04,hbond_or_polar
+JAK2,3KRR,LESTAURTINIB,Lead,A:LYS857,857,3.06,hbond_or_polar
+JAK2,3KRR,LESTAURTINIB,Lead,A:GLY935,935,3.27,hydrophobic
+JAK2,3KRR,LESTAURTINIB,Lead,A:ARG980,980,3.31,hydrophobic
+JAK2,3KRR,LESTAURTINIB,Lead,A:GLY856,856,3.36,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:ASP939,939,3.41,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:GLY993,993,3.43,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:ASN981,981,3.44,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:LEU855,855,3.44,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:VAL863,863,3.47,hydrophobic
+JAK2,3KRR,LESTAURTINIB,Lead,A:MET929,929,3.52,hydrophobic
+JAK2,3KRR,LESTAURTINIB,Lead,A:SER936,936,3.61,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:LEU983,983,3.7,hydrophobic
+JAK2,3KRR,LESTAURTINIB,Lead,A:ALA880,880,4.09,vdw_contact
+JAK2,3KRR,LESTAURTINIB,Lead,A:LEU932,932,4.19,vdw_contact
+JAK2,3KRR,GUSACITINIB,Lead,A:GLU930,930,2.82,hbond_or_polar
+JAK2,3KRR,GUSACITINIB,Lead,A:LEU932,932,2.9,hbond_or_polar
+JAK2,3KRR,GUSACITINIB,Lead,A:ALA880,880,3.32,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:VAL911,911,3.46,vdw_contact
+JAK2,3KRR,GUSACITINIB,Lead,A:ASP994,994,3.51,vdw_contact
+JAK2,3KRR,GUSACITINIB,Lead,A:LEU855,855,3.52,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:ASP939,939,3.56,vdw_contact
+JAK2,3KRR,GUSACITINIB,Lead,A:MET929,929,3.58,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:LEU983,983,3.59,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:GLY935,935,3.6,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:VAL863,863,3.61,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:GLY856,856,3.62,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:TYR931,931,3.65,hydrophobic
+JAK2,3KRR,GUSACITINIB,Lead,A:GLY858,858,3.65,vdw_contact
+JAK2,3KRR,GUSACITINIB,Lead,A:GLY993,993,3.7,vdw_contact

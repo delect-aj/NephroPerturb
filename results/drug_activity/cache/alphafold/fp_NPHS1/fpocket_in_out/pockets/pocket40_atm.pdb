@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    40:
+HEADER 0  - Pocket Score                      : 0.0641
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    26
+HEADER 3  - Mean alpha-sphere radius          : 4.0356
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6209
+HEADER 5  - Mean B-factor of pocket residues  : 0.1196
+HEADER 6  - Hydrophobicity Score              : -0.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 485.3730
+HEADER 10 - Pocket volume (convex hull)       : 18.1309
+HEADER 11 - Charge Score                      :    -2
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.1923
+ATOM   9329    O VAL A1220      32.891  22.784   8.749  0.00  0.00           O 0
+ATOM   9337    N GLY A1222      33.741  24.988  12.802  0.55  4.37           N 0
+ATOM   9330  CG1 VAL A1220      34.274  24.190   6.310  0.00  0.00           C 0
+ATOM   9341    N ASP A1223      34.343  28.172  12.808  0.56  1.09           N 0
+ATOM   9345    O ASP A1223      32.844  30.339  11.930  0.00  0.00           O 0
+ATOM   9323  NE2 GLN A1219      42.258  19.434  11.225  0.00  0.00           N 0
+ATOM   9336    O ALA A1221      35.336  23.401  13.028  0.00  0.00           O 0
+ATOM   9322   CD GLN A1219      41.669  19.664  10.072  0.00  0.00           C 0
+ATOM   9321   CG GLN A1219      40.187  19.318   9.942  0.00  0.00           C 0
+ATOM   9339    C GLY A1222      35.051  27.105  13.191  0.00  0.00           C 0
+ATOM   9340    O GLY A1222      36.272  27.051  13.118  0.00  0.00           O 0
+ATOM   9327    C VAL A1220      34.076  22.692   9.056  0.00  0.00           C 0
+ATOM   9312    O ASP A1218      37.378  18.059  10.795  0.66  3.21           O 0
+ATOM   9319   CB GLN A1219      39.484  20.057   8.793  0.00  0.00           C 0
+ATOM   9317   CA GLN A1219      37.945  20.032   8.929  0.00  0.00           C 0
+ATOM   9320    O GLN A1219      37.921  22.043   7.588  0.62  2.14           O 0
+ATOM   9324  OE1 GLN A1219      42.337  20.144   9.171  0.72  7.50           O 0
+ATOM   9326   CA VAL A1220      35.181  22.530   8.000  0.00  0.00           C 0
+ATOM   9318    C GLN A1219      37.259  21.187   8.168  0.00  0.00           C 0
+ATOM   9332    N ALA A1221      34.468  22.685  10.331  0.00  0.00           N 0
+TER
+END

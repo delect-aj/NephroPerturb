@@ -72,13 +72,13 @@ class MatrixStore:
                          if self.is_lite else None)
 
         self.genes = pd.read_parquet(self.store / "genes" / "gene_universe.parquet")
-        cp_cols = (["matrix_row_idx", "pert_id", "pert_iname", "n_sigs", "kprl_lambda"]
+        cp_cols = (["matrix_row_idx", "pert_id", "pert_iname", "n_sigs"]
                    if self.is_lite else None)
         self.cp_index = pd.read_parquet(self.store / "cp_index.parquet", columns=cp_cols)
 
         if self.is_lite:
             comp_cols = ["pert_id", "pert_iname", "inchikey", "inchikey14",
-                         "matrix_row_idx", "n_sigs", "kprl_lambda"]
+                         "matrix_row_idx", "n_sigs"]
             self.compounds = pd.read_parquet(
                 self.store / "chem" / "compounds.parquet", columns=comp_cols)
         else:
@@ -87,7 +87,10 @@ class MatrixStore:
         self.compounds["name_lower"] = (
             self.compounds["pert_iname"].fillna("").str.lower().str.strip()
         )
-        hub_path = self.store / "annotations" / "repurposing_hub.parquet"
+        self.ann_dir = (self.store / "annotations"
+                        if (self.store / "annotations").exists()
+                        else STORE / "annotations")
+        hub_path = self.ann_dir / "repurposing_hub.parquet"
         if hub_path.exists():
             hub = pd.read_parquet(hub_path)
             cols = [c for c in ("pert_iname_lower", "clinical_phase", "moa",
@@ -95,7 +98,7 @@ class MatrixStore:
             self.compounds = self.compounds.merge(
                 hub[cols].drop_duplicates("pert_iname_lower"), how="left",
                 left_on="name_lower", right_on="pert_iname_lower")
-        diril_path = self.store / "annotations" / "nephrotoxicity_diril.parquet"
+        diril_path = self.ann_dir / "nephrotoxicity_diril.parquet"
         if diril_path.exists():
             self.compounds = self.compounds.merge(
                 pd.read_parquet(diril_path)[["pert_id", "diril_label", "match_method"]],
@@ -112,6 +115,8 @@ class MatrixStore:
         self._tau = OrderedDict()
         self._expr_cp = None
         self._mimic_cp = None
+        self._genetic_causal_cp = None
+        self._human_genes = None
         self._alias = None
         self._expr = None
         self._targets = None
@@ -126,10 +131,10 @@ class MatrixStore:
         self._ecfp4_packed = None
         self._ecfp4_popcnt = None
 
-    def matrix(self, context="kprl"):
+    def matrix(self, context="pan"):
         if self.is_lite:
             raise RuntimeError("full row-major matrix not shipped in lite mode")
-        key = {"kprl": "kprl_cp_zscore", "pan": "pan_cp_zscore",
+        key = {"pan": "pan_cp_zscore",
                "renal_epi": "renal_epi_cp_zscore", "renal_endo": "renal_endo_cp_zscore",
                "renal_immune": "renal_immune_cp_zscore"}[context]
         if key not in self._matrices:
@@ -142,17 +147,17 @@ class MatrixStore:
         if self.is_lite:
             raise RuntimeError("full row-major ranks not shipped in lite mode")
         if self._ranks is None:
-            self._ranks = np.load(self.store / "matrices" / "kprl_ranks.npy",
+            self._ranks = np.load(self.store / "matrices" / "pan_cp_ranks.npy",
                                   mmap_mode="r")
         return self._ranks
 
     @property
     def tau_tables(self):
-        return self.tau_tables_for("kprl")
+        return self.tau_tables_for("pan")
 
-    def tau_tables_for(self, context="kprl"):
+    def tau_tables_for(self, context="pan"):
         if self.is_lite:
-            ctx = "kprl_delta" if context == "kprl" else context
+            ctx = context
             if ctx in self._tau:
                 self._tau.move_to_end(ctx)
                 return self._tau[ctx]
@@ -223,7 +228,7 @@ class MatrixStore:
         return acc
 
     def lite_func_block(self, ctx: str):
-        """Bounded LRU (max 2 contexts: e.g. pan 31MB + kprl_delta 9MB) of float16 blocks."""
+        """Bounded LRU (max 2 contexts: e.g. pan 31MB + renal_epi) of float16 blocks."""
         if ctx in self._lite_func:
             self._lite_func.move_to_end(ctx)
             return self._lite_func[ctx]
@@ -249,7 +254,7 @@ class MatrixStore:
             self._ecfp4_popcnt = np.load(self.store / "chem" / "ecfp4_popcnt.npy")
         return self._ecfp4_packed, self._ecfp4_popcnt
 
-    def func_matrix(self, name, context="kprl"):
+    def func_matrix(self, name, context="pan"):
         key = (name, context)
         if key not in self._func:
             path = self.store / "matrices" / f"{name}_{context}.parquet"
@@ -293,8 +298,101 @@ class MatrixStore:
     def kidney_expression(self):
         if self._expr is None:
             frame = pd.read_parquet(self.store / "annotations" / "kidney_expression.parquet")
+            frame["entrez_id"] = frame["entrez_id"].astype(str)
             self._expr = frame.set_index("entrez_id")
         return self._expr
+
+    @property
+    def human_genes(self):
+        if self._human_genes is None:
+            path = self.store / "annotations" / "human_genes.parquet"
+            if path.exists():
+                frame = pd.read_parquet(path)
+                frame["entrez_id"] = frame["entrez_id"].astype(str)
+                self._human_genes = frame
+            else:
+                g = self.genes.copy()
+                self._human_genes = pd.DataFrame({
+                    "entrez_id": g["entrez_id"].astype(str),
+                    "hgnc_id": None,
+                    "hgnc_symbol": g["symbol"].astype(str),
+                    "ensembl_id": None,
+                    "aliases": None,
+                    "prev_symbols": None,
+                    "in_l1000": 1,
+                    "l1000_col_idx": g["matrix_col_idx"],
+                })
+        return self._human_genes
+
+    @property
+    def genetic_causal_cp(self):
+        if self._genetic_causal_cp is None:
+            path = self.store / "matrices" / "genetic_causal_cp.parquet"
+            if path.exists():
+                frame = pd.read_parquet(path)
+                self._genetic_causal_cp = frame.set_index("pert_id")
+            else:
+                self._genetic_causal_cp = pd.DataFrame({
+                    "genetic_causal_score": np.zeros(len(self.cp_index), dtype=np.float32),
+                    "dir_concordance": np.zeros(len(cp_idx := self.cp_index), dtype=np.int8),
+                    "genetic_conflict_flag": np.zeros(len(cp_idx), dtype=np.int8),
+                    "gnomad_loeuf_min": np.full(len(cp_idx), np.nan, dtype=np.float32),
+                    "tissue_specificity_class": [None] * len(cp_idx),
+                }, index=self.cp_index["pert_id"])
+        return self._genetic_causal_cp
+
+    def resolve_human_gene(self, token):
+        """Resolve symbol, prev_symbol, alias, ENSG, or Entrez ID across full human_genes."""
+        tok = str(token or "").strip()
+        if not tok:
+            return None
+        hg = self.human_genes
+        if not hasattr(self, "_hg_lookup"):
+            sym_m, ens_m, ent_m, prev_m = {}, {}, {}, {}
+            for row in hg.to_dict("records"):
+                eid = str(row["entrez_id"])
+                ent_m[eid] = row
+                sym = str(row.get("hgnc_symbol") or "").strip().upper()
+                if sym:
+                    prev = sym_m.get(sym)
+                    if prev is None or (not prev.get("hgnc_id") and row.get("hgnc_id")):
+                        sym_m[sym] = row
+                ensg = str(row.get("ensembl_id") or "").strip().split(".")[0]
+                if ensg.startswith("ENSG"):
+                    ens_m.setdefault(ensg, row)
+                for p in str(row.get("prev_symbols") or "").split("|"):
+                    pl = p.strip().lower()
+                    if pl and pl != "none":
+                        prev_m.setdefault(pl, row)
+            self._hg_lookup = (sym_m, ens_m, ent_m, prev_m)
+        sym_m, ens_m, ent_m, prev_m = self._hg_lookup
+        clean_num = tok.split(".")[0] if tok.replace(".", "", 1).isdigit() else tok
+        if clean_num in ent_m:
+            return ent_m[clean_num]
+        clean_ens = tok.split(".")[0]
+        if clean_ens in ens_m:
+            return ens_m[clean_ens]
+        if tok.upper() in sym_m:
+            return sym_m[tok.upper()]
+        if tok.lower() in prev_m:
+            return prev_m[tok.lower()]
+        eid = self.aliases.get(tok.lower())
+        if eid and str(eid) in ent_m:
+            return ent_m[str(eid)]
+        cols, _ = self.resolve_genes([tok])
+        if cols:
+            g = self.genes.iloc[cols[0]]
+            return {
+                "entrez_id": str(g["entrez_id"]),
+                "hgnc_id": None,
+                "hgnc_symbol": str(g["symbol"]),
+                "ensembl_id": None,
+                "aliases": None,
+                "prev_symbols": None,
+                "in_l1000": 1,
+                "l1000_col_idx": int(g["matrix_col_idx"]),
+            }
+        return None
 
     @property
     def fp_position(self):

@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    49:
+HEADER 0  - Pocket Score                      : -0.1217
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    31
+HEADER 3  - Mean alpha-sphere radius          : 4.1017
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4935
+HEADER 5  - Mean B-factor of pocket residues  : 0.3119
+HEADER 6  - Hydrophobicity Score              : -4.6364
+HEADER 7  - Polarity Score                    :     8
+HEADER 8  - Amino Acid based volume Score     : 2.8182
+HEADER 9  - Pocket volume (Monte Carlo)       : 486.0155
+HEADER 10 - Pocket volume (convex hull)       : 32.7562
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.0645
+ATOM   3249   CB SER A 410      22.922  10.850  29.097  0.00  0.00           C 0
+ATOM   3246    N SER A 410      22.617  10.443  26.680  0.56  2.19           N 0
+ATOM   3619   OG SER A 458      27.126   2.980  29.074  0.58  4.29           O 0
+ATOM   3275  NH1 ARG A 413      20.889   4.391  30.071  0.00  0.00           N 0
+ATOM   3247   CA SER A 410      21.917  10.543  27.978  0.00  0.00           C 0
+ATOM   3273   CD ARG A 413      18.964   6.002  28.659  0.00  0.00           C 0
+ATOM   3274   NE ARG A 413      19.543   4.713  28.242  0.00  0.00           N 0
+ATOM   3277   CZ ARG A 413      20.430   4.001  28.914  0.00  0.00           C 0
+ATOM   3276  NH2 ARG A 413      20.874   2.875  28.430  0.18  3.28           N 0
+ATOM   3655   OG SER A 463      26.247   1.267  20.235  0.64  3.21           O 0
+ATOM   3618    O SER A 458      27.251   1.738  26.698  0.62  2.14           O 0
+ATOM   3609    O GLN A 457      29.727   3.726  26.658  0.42  3.21           O 0
+ATOM   3233    O VAL A 407      22.838   5.858  21.452  0.00  0.00           O 0
+ATOM   3626  OD1 ASP A 459      29.396   0.043  22.837  0.71  2.14           O 0
+ATOM   3608   CB GLN A 457      31.418   5.588  28.451  0.00  0.00           C 0
+ATOM   3613  OE1 GLN A 457      31.248   8.172  29.702  0.67  7.50           O 0
+ATOM   3653   CB SER A 463      25.286   0.490  20.920  0.00  0.00           C 0
+ATOM   3628    N ASN A 460      25.568  -0.558  25.359  0.00  0.00           N 0
+ATOM   3631   CB ASN A 460      23.201  -0.071  25.134  0.00  0.00           C 0
+ATOM   3230   CA VAL A 407      21.435   3.897  21.249  0.00  0.00           C 0
+ATOM   3228    O GLY A 406      19.990   2.941  23.525  0.45  1.07           O 0
+ATOM   3234  CG1 VAL A 407      23.519   3.623  19.705  0.00  0.00           C 0
+ATOM   3231    C VAL A 407      21.720   5.373  21.581  0.00  0.00           C 0
+ATOM   3243   CA GLY A 409      22.960   9.918  24.315  0.00  0.00           C 0
+ATOM   3240    O SER A 408      21.481   7.501  24.434  0.54  7.50           O 0
+TER
+END

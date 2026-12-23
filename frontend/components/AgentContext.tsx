@@ -37,13 +37,23 @@ export interface AgentStatusInfo {
 
 export interface AgentStep {
   step?: number;
-  type: "thinking" | "reflection" | "tool";
+  type: "thinking" | "reflection" | "tool" | "gate";
   name: string;
   tool?: string;
   args?: string;
-  status: "running" | "done" | "error" | "skipped";
+  status: "running" | "done" | "error" | "skipped" | "blocked" | "warn" | "pass";
   detail?: string;
   ms?: number;
+}
+
+export interface PolicyGateEvent {
+  gate: string;
+  status: string;
+  severity?: string;
+  message?: string;
+  target?: string;
+  compound_name?: string;
+  [k: string]: any;
 }
 
 export interface AgentTurn {
@@ -55,15 +65,23 @@ export interface AgentTurn {
   skill_name?: string;
   short_label?: string;
   color?: string;
+  is_multi_engine?: boolean;
   mode_requested?: string;
   mode_effective?: string;
   quota_notice?: string | null;
   quota?: AgentStatusInfo["quota"];
   steps: AgentStep[];
+  policy_gates?: PolicyGateEvent[];
   facts: Array<{ label: string; value: string }>;
   table: { columns: Array<{ key: string; label: string }>; rows: any[] };
-  kprl_table?: { columns: Array<{ key: string; label: string }>; rows: any[] } | null;
   comparison?: any;
+  tdiki_detail?: any;
+  metabolic_profile?: any;
+  admet_audit?: any;
+  admet_table?: any;
+  target_gate?: any;
+  me_better?: any;
+  target_screening?: any;
   literature: any[];
   clinical_trials: any[];
   references?: any[];
@@ -78,11 +96,13 @@ export interface AgentTurn {
 
 const DEFAULT_SKILLS: SkillMeta[] = [
   { id: "disease-repurposing", name: "Disease-to-Evidence Repurposing", short_label: "Disease -> Evidence", description: "", color: "#2563eb", max_steps: 6, allowed_tools: [], requires_literature: true, example_prompt: "" },
-  { id: "toxicity-rescue", name: "Compound Safety & Toxicity Rescue", short_label: "Safety & Rescue", description: "", color: "#dc2626", max_steps: 5, allowed_tools: [], requires_literature: true, example_prompt: "" },
-  { id: "target-to-lead", name: "Target-to-Lead & Genetic Mimicry", short_label: "Target -> Lead", description: "", color: "#d97706", max_steps: 5, allowed_tools: [], requires_literature: true, example_prompt: "" },
-  { id: "structure-moa-evidence", name: "Structure Similarity & MoA Validation", short_label: "Structure -> MoA", description: "", color: "#4f46e5", max_steps: 4, allowed_tools: [], requires_literature: true, example_prompt: "" },
+  { id: "toxicity-rescue", name: "T-DIKI v3 Safety & Rescue", short_label: "T-DIKI v3 Safety", description: "", color: "#dc2626", max_steps: 6, allowed_tools: [], requires_literature: true, example_prompt: "" },
+  { id: "target-to-lead", name: "Target-to-Lead & Genetic Mimicry", short_label: "Target -> Lead", description: "", color: "#d97706", max_steps: 6, allowed_tools: [], requires_literature: true, example_prompt: "" },
+  { id: "structure-moa-evidence", name: "Structure Similarity & MoA Validation", short_label: "Structure -> MoA", description: "", color: "#4f46e5", max_steps: 5, allowed_tools: [], requires_literature: true, example_prompt: "" },
   { id: "literature-evidence", name: "Bidirectional Literature & Clinical Audit", short_label: "Literature & Trials", description: "", color: "#0284c7", max_steps: 5, allowed_tools: [], requires_literature: true, example_prompt: "" },
   { id: "compound-compare", name: "Head-to-Head Compound Comparison", short_label: "Compare Drugs", description: "", color: "#0d9488", max_steps: 5, allowed_tools: [], requires_literature: true, example_prompt: "" },
+  { id: "metabolic-rescue", name: "Glycolipid Shield & Dual-Benefit Rescue", short_label: "Metabolic Rescue", description: "", color: "#059669", max_steps: 6, allowed_tools: [], requires_literature: true, example_prompt: "" },
+  { id: "target-admet-evaluation", name: "Target Pocket Gate, 41-ADMET & Me-Better", short_label: "Target & 41-ADMET", description: "", color: "#7c3aed", max_steps: 7, allowed_tools: [], requires_literature: true, example_prompt: "" },
 ];
 
 function makeId(prefix = "np"): string {
@@ -98,6 +118,8 @@ interface AgentCtxValue {
   setSelectedSkill: (s: string | null) => void;
   includeLiterature: boolean;
   setIncludeLiterature: (v: boolean) => void;
+  attachments: Record<string, any>;
+  setAttachments: React.Dispatch<React.SetStateAction<Record<string, any>>>;
   skills: SkillMeta[];
   statusInfo: AgentStatusInfo | null;
   open: boolean;
@@ -109,7 +131,7 @@ interface AgentCtxValue {
   focusTick: number;
   sessionId: string;
   fill: (text: string, skillId?: string | null) => void;
-  run: (overrideText?: string, opts?: { skillId?: string | null; mode?: "auto" | "fast" }) => Promise<void>;
+  run: (overrideText?: string, opts?: { skillId?: string | null; mode?: "auto" | "fast"; attachments?: Record<string, any> | null }) => Promise<void>;
   stop: () => void;
   newSession: () => void;
   clearResult: () => void;
@@ -123,6 +145,7 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
   const [agentMode, setAgentMode] = useState<"auto" | "fast">("auto");
   const [selectedSkill, setSelectedSkill] = useState<string | null>(null);
   const [includeLiterature, setIncludeLiterature] = useState(true);
+  const [attachments, setAttachments] = useState<Record<string, any>>({});
   const [skills, setSkills] = useState<SkillMeta[]>(DEFAULT_SKILLS);
   const [statusInfo, setStatusInfo] = useState<AgentStatusInfo | null>(null);
   const [open, setOpen] = useState(true);
@@ -201,7 +224,7 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
   }, [sessionId]);
 
   const run = useCallback(
-    async (overrideText?: string, opts?: { skillId?: string | null; mode?: "auto" | "fast" }) => {
+    async (overrideText?: string, opts?: { skillId?: string | null; mode?: "auto" | "fast"; attachments?: Record<string, any> | null }) => {
       const q = (overrideText !== undefined ? overrideText : prompt).trim();
       if (!q) return;
       setPrompt("");
@@ -216,6 +239,15 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
 
       const useMode = opts?.mode || agentMode;
       const useSkill = opts?.skillId !== undefined ? opts.skillId : selectedSkill;
+      const rawAtt = opts?.attachments !== undefined ? opts.attachments : attachments;
+      const cleanAtt: Record<string, any> = {};
+      if (rawAtt && typeof rawAtt === "object") {
+        for (const [k, v] of Object.entries(rawAtt)) {
+          if (v !== undefined && v !== null && v !== "" && !(Array.isArray(v) && v.length === 0)) {
+            cleanAtt[k] = v;
+          }
+        }
+      }
 
       const initialTurn: AgentTurn = {
         id: turnId,
@@ -224,6 +256,7 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
         status: "streaming",
         mode_requested: useMode,
         steps: [],
+        policy_gates: [],
         facts: [],
         table: { columns: [], rows: [] },
         literature: [],
@@ -252,6 +285,7 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
             mode: useMode,
             skill_id: useSkill || null,
             include_literature: includeLiterature,
+            attachments: Object.keys(cleanAtt).length ? cleanAtt : undefined,
           }),
           signal: ctrl.signal,
         });
@@ -285,6 +319,7 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
               skill_name: payload.skill_name,
               short_label: payload.short_label,
               color: payload.color,
+              is_multi_engine: Boolean(payload.is_multi_engine),
             }));
           } else if (evName === "thinking") {
             patchTurn((t) => ({
@@ -300,6 +335,24 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
               steps: [
                 ...t.steps,
                 { type: "reflection", name: "Safety / Policy Reflection", tool: "nephrosafe_policy", detail: payload.text, status: "done" },
+              ],
+            }));
+          } else if (evName === "policy_gate") {
+            const st = String(payload.status || "INFO").toUpperCase();
+            const stepStatus: AgentStep["status"] =
+              st.includes("BLOCK") ? "blocked" : st.includes("WARN") || st.includes("CAUTION") ? "warn" : "pass";
+            patchTurn((t) => ({
+              ...t,
+              policy_gates: [...(t.policy_gates || []), payload],
+              steps: [
+                ...t.steps,
+                {
+                  type: "gate",
+                  name: payload.gate || "Policy Gate",
+                  tool: payload.gate || "policy_gate",
+                  detail: `[${st}] ${payload.message || ""}`.trim(),
+                  status: stepStatus,
+                },
               ],
             }));
           } else if (evName === "tool_start") {
@@ -339,8 +392,16 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
                 steps: nextSteps,
                 table: payload.table?.rows?.length ? payload.table : t.table,
                 facts: payload.facts?.length ? payload.facts : t.facts,
-                kprl_table: payload.kprl_table || t.kprl_table,
                 comparison: payload.comparison || t.comparison,
+                tdiki_detail: payload.tdiki_detail || t.tdiki_detail,
+                metabolic_profile: payload.metabolic_profile || t.metabolic_profile,
+                admet_audit: payload.admet_audit || t.admet_audit,
+                admet_table: payload.admet_table || t.admet_table,
+                target_gate: payload.target_gate
+                  ? { ...(t.target_gate || {}), ...payload.target_gate }
+                  : t.target_gate,
+                me_better: payload.me_better || t.me_better,
+                target_screening: payload.target_screening || t.target_screening,
                 literature: payload.literature ? [...t.literature, payload.literature] : t.literature,
                 clinical_trials: payload.clinical_trials ? [...t.clinical_trials, payload.clinical_trials] : t.clinical_trials,
                 links: payload.links ? [...t.links, ...payload.links.filter((l: any) => !t.links.some((x) => x.href === l.href))] : t.links,
@@ -410,7 +471,7 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
         if (abortRef.current === ctrl) abortRef.current = null;
       }
     },
-    [prompt, sessionId, agentMode, selectedSkill, includeLiterature]
+    [prompt, sessionId, agentMode, selectedSkill, includeLiterature, attachments]
   );
 
   const result = turns.length ? turns[turns.length - 1] : null;
@@ -426,6 +487,8 @@ export function AgentProvider({ children }: { children: React.ReactNode }) {
         setSelectedSkill,
         includeLiterature,
         setIncludeLiterature,
+        attachments,
+        setAttachments,
         skills,
         statusInfo,
         open,

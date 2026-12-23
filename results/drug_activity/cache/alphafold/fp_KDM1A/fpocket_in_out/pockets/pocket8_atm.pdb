@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     8:
+HEADER 0  - Pocket Score                      : 0.0309
+HEADER 1  - Drug Score                        : 0.0025
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1552
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6454
+HEADER 5  - Mean B-factor of pocket residues  : 0.9283
+HEADER 6  - Hydrophobicity Score              : 25.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 273.5179
+HEADER 10 - Pocket volume (convex hull)       : 5.8348
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.6250
+ATOM   3515  OE1 GLN A 461     -45.642 -42.759  65.223  0.82  2.14           O 0
+ATOM   3512   CG GLN A 461     -47.336 -41.280  66.128  0.00  0.00           C 0
+ATOM   3661  CD1 LEU A 479     -44.421 -46.518  70.532  0.00  0.00           C 0
+ATOM   3692   CE LYS A 483     -43.675 -44.486  67.338  0.00  0.00           C 0
+ATOM   3572  CG2 VAL A 468     -49.498 -43.331  77.497  0.00  0.00           C 0
+ATOM   3662  CD2 LEU A 479     -46.169 -46.106  72.244  0.00  0.00           C 0
+ATOM   3541    O GLU A 464     -49.038 -40.590  74.817  0.64  4.29           O 0
+ATOM   3547   CA ALA A 465     -46.675 -41.816  74.077  0.00  0.00           C 0
+ATOM   3540   CB GLU A 464     -49.872 -39.855  71.631  0.00  0.00           C 0
+ATOM   3511    O GLN A 461     -46.369 -40.687  70.536  0.66  1.07           O 0
+ATOM   3545  OE2 GLU A 464     -50.954 -40.520  69.152  0.71  9.64           O 0
+ATOM   3539    C GLU A 464     -48.563 -40.299  73.718  0.00  0.00           C 0
+ATOM   3510   CB GLN A 461     -46.386 -40.974  67.290  0.00  0.00           C 0
+ATOM   3508   CA GLN A 461     -46.975 -39.993  68.312  0.00  0.00           C 0
+ATOM   3546    N ALA A 465     -47.426 -40.852  73.281  0.00  0.00           N 0
+TER
+END

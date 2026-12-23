@@ -1,0 +1,21 @@
+target,stage_idx,stage,count,retention_pct
+TGFBR1,1,1. RTPS + Curated Pool,79,100.0
+TGFBR1,2,2. Direction Aligned/Neutral,79,100.0
+TGFBR1,3,3. Vina <= -7.0 & LE >= 0.25,45,57.0
+TGFBR1,4,4. T-DIKI Safe & In-Domain,35,44.3
+TGFBR1,5,5. Systemic ADMET & PAINS=0,18,22.8
+NR3C2,1,1. RTPS + Curated Pool,92,100.0
+NR3C2,2,2. Direction Aligned/Neutral,89,96.7
+NR3C2,3,3. Vina <= -7.0 & LE >= 0.25,33,35.9
+NR3C2,4,4. T-DIKI Safe & In-Domain,22,23.9
+NR3C2,5,5. Systemic ADMET & PAINS=0,17,18.5
+PPARA,1,1. RTPS + Curated Pool,95,100.0
+PPARA,2,2. Direction Aligned/Neutral,95,100.0
+PPARA,3,3. Vina <= -7.0 & LE >= 0.25,50,52.6
+PPARA,4,4. T-DIKI Safe & In-Domain,27,28.4
+PPARA,5,5. Systemic ADMET & PAINS=0,11,11.6
+JAK2,1,1. RTPS + Curated Pool,97,100.0
+JAK2,2,2. Direction Aligned/Neutral,97,100.0
+JAK2,3,3. Vina <= -7.0 & LE >= 0.25,72,74.2
+JAK2,4,4. T-DIKI Safe & In-Domain,25,25.8
+JAK2,5,5. Systemic ADMET & PAINS=0,12,12.4

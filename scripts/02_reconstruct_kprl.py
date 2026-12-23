@@ -35,9 +35,8 @@ import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (CP_TYPE, ROOT, load_settings, paths, phase_row_alignment,
-                    load_sig_table, phase_specs)
+                    load_sig_table, release_contexts, release_phase_specs, resolve_store)
 
-KAPPA_SCAN = (0.5, 1.0, 2.0, 5.0, 10.0, 20.0)
 GAMMA = 0.5
 
 
@@ -51,12 +50,21 @@ def add_rows(target, pert_idx, data):
 
 
 def read_block(fh, sig_cols, gene_order):
-    """GCTX matrix is stored as [signature, gene]; returns (n_sigs, n_genes)."""
-    if (np.diff(sig_cols) == 1).all():
-        block = fh["/0/DATA/0/matrix"][sig_cols[0]:sig_cols[-1] + 1, :]
+    """Read GCTX [signature, gene] or transposed [gene, signature]; returns (n_sigs, n_genes)."""
+    ds = fh["/0/DATA/0/matrix"]
+    contiguous = (np.diff(sig_cols) == 1).all()
+    if ds.shape[1] == len(gene_order):
+        if contiguous:
+            block = ds[sig_cols[0]:sig_cols[-1] + 1, :]
+        else:
+            block = ds[sig_cols, :]
+        return np.ascontiguousarray(block[:, gene_order])
     else:
-        block = fh["/0/DATA/0/matrix"][sig_cols, :]
-    return np.ascontiguousarray(block[:, gene_order])
+        if contiguous:
+            block = ds[:, sig_cols[0]:sig_cols[-1] + 1]
+        else:
+            block = ds[:, sig_cols]
+        return np.ascontiguousarray(block[gene_order, :].T)
 
 
 def atomic_save_npy(path, array):
@@ -102,67 +110,37 @@ def write_gmt(matrix, pert_ids, names, path_up, path_dn, symbols, top_n=250):
     print(f"[gmt] {path_dn}")
 
 
-def kprl_lambda(n_eff, kappa):
-    return np.where(n_eff > 0, n_eff / (n_eff + kappa), 0.0).astype(np.float32)
-
-
-def lock_kappa(kappa):
-    """Promote scan/kprl_k<K>.npy to the production matrix and GMTs."""
-    store = paths()["store"]
-    src = store / "matrices" / "scan" / f"kprl_k{kappa:g}.npy"
-    if not src.exists():
-        raise SystemExit(f"missing {src}; run the reconstruction first")
-    matrix = np.asarray(np.load(src, mmap_mode="r"))
-    atomic_save_npy(store / "matrices" / "kprl_cp_zscore.npy", matrix)
-    idx = pd.read_parquet(store / "cp_index.parquet")
-    lam = kprl_lambda(idx["kprl_effective_n"].to_numpy(dtype=np.float32), kappa)
-    idx["kprl_lambda"] = lam
-    idx.to_parquet(store / "cp_index.parquet", index=False)
-    cfg_path = ROOT / "config" / "settings.yaml"
-    text = cfg_path.read_text()
-    import re
-    text = re.sub(r"(\n  kappa:\s*)[0-9.]+", rf"\g<1>{kappa:g}", text)
-    cfg_path.write_text(text)
-    genes = pd.read_parquet(store / "genes" / "gene_universe.parquet")
-    names = idx.set_index("pert_id")["pert_iname"].to_dict()
-    symbols = genes["symbol"].to_numpy()
-    ddir = store / "downloads"
-    write_gmt(matrix, idx["pert_id"].tolist(), names,
-              ddir / "KPRL_UP_250.gmt", ddir / "KPRL_DN_250.gmt", symbols)
-    print(f"[lock] kappa={kappa} -> kprl_cp_zscore.npy + settings + GMTs")
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--kappa", type=float, default=None)
     ap.add_argument("--gamma", type=float, default=GAMMA)
-    ap.add_argument("--lock-kappa", type=float, default=None)
+    ap.add_argument("--release", default="phase1_2", help="phase1_2 | lincs2020")
     args = ap.parse_args()
 
-    if args.lock_kappa is not None:
-        lock_kappa(args.lock_kappa)
-        return
 
     t0 = time.time()
     cfg = load_settings()
-    kappa = args.kappa if args.kappa is not None else float(cfg["kprl"]["kappa"])
-    lv = paths()["level5"]
-    store = paths()["store"]
+    lv, specs = release_phase_specs(cfg, release=args.release)
+    base_store = paths()["store"]
+    store = resolve_store(args.release, cfg)
     mdir = store / "matrices"
     ddir = store / "downloads"
-    (mdir / "scan").mkdir(parents=True, exist_ok=True)
+    mdir.mkdir(parents=True, exist_ok=True)
     ddir.mkdir(parents=True, exist_ok=True)
+    (store / "genes").mkdir(parents=True, exist_ok=True)
 
-    universe = pd.read_parquet(store / "genes" / "gene_universe.parquet")
+    universe = pd.read_parquet(base_store / "genes" / "gene_universe.parquet")
+    if store != base_store:
+        universe.to_parquet(store / "genes" / "gene_universe.parquet", index=False)
     symbols = universe["symbol"].to_numpy()
     n_genes = len(universe)
     lm_idx = np.flatnonzero(universe["is_landmark"].to_numpy() == 1)
-    rel_mask = (universe["is_bing"] == 1).to_numpy() if cfg["kprl"]["reliability_genes"] == "bing" \
-        else (universe["is_landmark"] == 1).to_numpy()
+    rel_mask = (universe["is_bing"] == 1).to_numpy() if True else (universe["is_landmark"] == 1).to_numpy()
     n_lm = len(lm_idx)
 
-    sigs = load_sig_table(cfg)
-    align = phase_row_alignment(cfg, universe)
+    sigs = load_sig_table(cfg, release=args.release)
+    align = phase_row_alignment(cfg, universe, release=args.release)
     cp = sigs[sigs["pert_type"] == CP_TYPE].reset_index(drop=True)
     gen = sigs[sigs["pert_type"] != CP_TYPE].reset_index(drop=True)
     cp_perts = list(pd.unique(cp["pert_id"]))
@@ -170,10 +148,12 @@ def main():
     cp_idx = {p: i for i, p in enumerate(cp_perts)}
     gen_idx = {p: i for i, p in enumerate(gen_perts)}
     n_cp, n_gen = len(cp_perts), len(gen_perts)
-    print(f"[data] {len(sigs)} treatment signatures | cp={len(cp)} ({n_cp} perts) | "
+    print(f"[data:{args.release}] {len(sigs)} treatment sigs | cp={len(cp)} ({n_cp} perts) | "
           f"genetic/ligand={len(gen)} ({n_gen} perts) | genes={n_genes}")
 
-    ctx = cfg["contexts"]
+    ctx, excl = release_contexts(args.release, cfg)
+    if excl:
+        print(f"[context-filter:{args.release}] renal_epi={ctx['renal_epi']} | excluded={sorted(excl)}")
     group_cells = {
         "renal_epi": set(ctx["renal_epi"]),
         "endothelial": set(ctx["endothelial"]),
@@ -200,8 +180,12 @@ def main():
     block_size = int(cfg["build"]["cols_per_block"])
 
     def iter_blocks(tag):
-        for phase, spec in phase_specs().items():
+        for phase, spec in specs.items():
+            if phase not in align:
+                continue
             sel = sigs[sigs["phase"] == phase].sort_values("col_idx").reset_index(drop=True)
+            if sel.empty:
+                continue
             cols = sel["col_idx"].to_numpy()
             rows = align[phase]
             with h5py.File(lv / spec["matrix"], "r") as fh:
@@ -308,17 +292,40 @@ def main():
     atomic_save_npy(mdir / "pan_cp_amean.npy", amean_pan)
     atomic_save_npy(mdir / "renal_epi_cp_amean.npy", amean_renal)
 
-    for k in KAPPA_SCAN:
-        lam = kprl_lambda(n_eff, k)
-        variant = lam[:, None] * means["renal_epi"] + (1 - lam)[:, None] * means["pan"]
-        atomic_save_npy(mdir / "scan" / f"kprl_k{k:g}.npy", variant)
-        del variant
-    lam = kprl_lambda(n_eff, kappa)
-    kprl = lam[:, None] * means["renal_epi"] + (1 - lam)[:, None] * means["pan"]
-    atomic_save_npy(mdir / "kprl_cp_zscore.npy", kprl)
 
     gen_counts32 = np.maximum(gen_counts, 1).astype(np.float32)[:, None]
-    atomic_save_npy(mdir / "genetic_consensus.npy", gen_acc / gen_counts32)
+    gen_mat = gen_acc / gen_counts32
+    atomic_save_npy(mdir / "genetic_consensus.npy", gen_mat)
+
+    gnames = gen.groupby("pert_id")["pert_iname"].first().to_dict()
+    gtypes = gen.groupby("pert_id")["pert_type"].first().to_dict()
+    if (args.release or "phase1_2").strip().lower() != "phase1_2":
+        gen_df = pd.DataFrame({
+            "pert_id": gen_perts,
+            "pert_iname": [gnames.get(p) for p in gen_perts],
+            "pert_type": [gtypes.get(p) for p in gen_perts],
+        })
+        xpr_df = gen_df[gen_df["pert_type"] == "trt_xpr"].copy()
+        if not xpr_df.empty:
+            xpr_df["symbol"] = xpr_df["pert_iname"].fillna("").str.strip().str.upper()
+            xpr_df = xpr_df[xpr_df["symbol"] != ""]
+            row_lookup = {p: i for i, p in enumerate(gen_perts)}
+            by_sym = xpr_df.groupby("symbol")["pert_id"].apply(list).to_dict()
+            syms = sorted(by_sym.keys())
+            crispr_mat = np.zeros((len(syms), n_genes), dtype=np.float32)
+            counts_by_sym = []
+            for s_i, sym in enumerate(syms):
+                rows_s = [row_lookup[p] for p in by_sym[sym] if p in row_lookup]
+                counts_by_sym.append(len(rows_s))
+                if rows_s:
+                    crispr_mat[s_i] = gen_mat[rows_s].mean(axis=0)
+            atomic_save_npy(mdir / "lincs2020_crispr_consensus.npy", crispr_mat)
+            pd.DataFrame({
+                "matrix_row_idx": np.arange(len(syms)),
+                "gene_symbol": syms,
+                "n_reagents": counts_by_sym,
+            }).to_parquet(store / "lincs2020_crispr_index.parquet", index=False)
+            print(f"[crispr:lincs2020] wrote {crispr_mat.shape} to lincs2020_crispr_consensus.npy")
 
     names = cp.groupby("pert_id")["pert_iname"].first().to_dict()
     index = pd.DataFrame({
@@ -330,15 +337,11 @@ def main():
         "n_endo_sigs": cp_counts["endothelial"],
         "n_immune_sigs": cp_counts["immune"],
         "renal_reliability": reliability.astype(np.float32),
-        "kprl_lambda": lam,
-        "kprl_effective_n": n_eff.astype(np.float32),
         "tas_renal": tas_renal.astype(np.float32),
         "renal_concordance": concordance.astype(np.float32),
     })
     index.to_parquet(store / "cp_index.parquet", index=False)
 
-    gnames = gen.groupby("pert_id")["pert_iname"].first().to_dict()
-    gtypes = gen.groupby("pert_id")["pert_type"].first().to_dict()
     pd.DataFrame({
         "matrix_row_idx": np.arange(n_gen),
         "pert_id": gen_perts,
@@ -347,13 +350,8 @@ def main():
         "n_sigs": gen_counts,
     }).to_parquet(store / "genetic_index.parquet", index=False)
 
-    print(f"[kprl] kappa={kappa:g} lambda: mean={lam.mean():.3f} "
-          f"median={np.median(lam):.3f} zero={(lam == 0).sum()} full={(lam > 0.9).sum()}")
-    print(f"[kprl] tas_renal mean={np.nanmean(tas_renal):.3f} "
-          f"concordance mean={np.nanmean(concordance):.3f}")
     print(f"[time] {time.time() - t0:.0f}s")
 
-    write_gmt(kprl, cp_perts, names, ddir / "KPRL_UP_250.gmt", ddir / "KPRL_DN_250.gmt", symbols)
     write_gmt(means["pan"], cp_perts, names, ddir / "PanCell_UP_250.gmt",
               ddir / "PanCell_DN_250.gmt", symbols)
     write_gmt(means["renal_epi"], cp_perts, names, ddir / "RenalEpi_UP_250.gmt",

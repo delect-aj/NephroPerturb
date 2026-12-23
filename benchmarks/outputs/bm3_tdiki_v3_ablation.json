@@ -1,0 +1,966 @@
+{
+  "dataset": {
+    "source": "FDA_DIRIL_2024",
+    "n_drugs": 317,
+    "n_positive": 171,
+    "n_negative": 146,
+    "unique_inchikey14": 317,
+    "conformer_embed_rate": 1.0,
+    "transporter_cv": {
+      "OAT1": {
+        "n": 76,
+        "pos": 55,
+        "oof_auroc": 0.6606
+      },
+      "OAT3": {
+        "n": 65,
+        "pos": 43,
+        "oof_auroc": 0.8478
+      },
+      "OCT2": {
+        "n": 90,
+        "pos": 67,
+        "oof_auroc": 0.6781
+      },
+      "MATE1": {
+        "n": 92,
+        "pos": 51,
+        "oof_auroc": 0.7059
+      },
+      "PGP": {
+        "n": 3851,
+        "pos": 1863,
+        "oof_auroc": 0.9648
+      },
+      "BCRP": {
+        "n": 3385,
+        "pos": 1388,
+        "oof_auroc": 0.9627
+      }
+    }
+  },
+  "split_leakage_ablation": {
+    "random_5fold_v2_2d": {
+      "n": 317,
+      "auroc": 0.6889,
+      "auprc": 0.7303,
+      "brier": 0.2259,
+      "kappa": 0.2841,
+      "mcc": 0.2869,
+      "accuracy": 0.6404,
+      "sensitivity": 0.6023,
+      "specificity": 0.6849
+    },
+    "group_5fold_inchikey14_v2_2d": {
+      "n": 317,
+      "auroc": 0.6907,
+      "auprc": 0.7577,
+      "brier": 0.2253,
+      "kappa": 0.2242,
+      "mcc": 0.2249,
+      "accuracy": 0.612,
+      "sensitivity": 0.6023,
+      "specificity": 0.6233
+    }
+  },
+  "modality_ablation_group5fold": {
+    "M0_v2_2d": {
+      "n": 317,
+      "auroc": 0.6907,
+      "auprc": 0.7577,
+      "brier": 0.2253,
+      "kappa": 0.2242,
+      "mcc": 0.2249,
+      "accuracy": 0.612,
+      "sensitivity": 0.6023,
+      "specificity": 0.6233
+    },
+    "M0b_2d_plus_alerts": {
+      "n": 317,
+      "auroc": 0.6972,
+      "auprc": 0.7443,
+      "brier": 0.2239,
+      "kappa": 0.2988,
+      "mcc": 0.3035,
+      "accuracy": 0.6467,
+      "sensitivity": 0.5906,
+      "specificity": 0.7123
+    },
+    "M1_3d_phys": {
+      "n": 317,
+      "auroc": 0.6324,
+      "auprc": 0.6575,
+      "brier": 0.2391,
+      "kappa": 0.1935,
+      "mcc": 0.1973,
+      "accuracy": 0.5931,
+      "sensitivity": 0.5322,
+      "specificity": 0.6644
+    },
+    "M2_3d_unimol": {
+      "n": 317,
+      "auroc": 0.6134,
+      "auprc": 0.646,
+      "brier": 0.2513,
+      "kappa": 0.1577,
+      "mcc": 0.1578,
+      "accuracy": 0.5804,
+      "sensitivity": 0.5965,
+      "specificity": 0.5616
+    },
+    "M3_early_2d_plus_3dphys": {
+      "n": 317,
+      "auroc": 0.6887,
+      "auprc": 0.7522,
+      "brier": 0.2552,
+      "kappa": 0.2472,
+      "mcc": 0.2474,
+      "accuracy": 0.6246,
+      "sensitivity": 0.6316,
+      "specificity": 0.6164
+    },
+    "M4_transporter_only": {
+      "n": 317,
+      "auroc": 0.5883,
+      "auprc": 0.6291,
+      "brier": 0.2439,
+      "kappa": 0.146,
+      "mcc": 0.1474,
+      "accuracy": 0.571,
+      "sensitivity": 0.538,
+      "specificity": 0.6096
+    },
+    "M4b_early_2d_plus_transporter": {
+      "n": 317,
+      "auroc": 0.7035,
+      "auprc": 0.7492,
+      "brier": 0.2228,
+      "kappa": 0.2863,
+      "mcc": 0.2908,
+      "accuracy": 0.6404,
+      "sensitivity": 0.5848,
+      "specificity": 0.7055
+    },
+    "M5_early_all": {
+      "n": 317,
+      "auroc": 0.6929,
+      "auprc": 0.754,
+      "brier": 0.2522,
+      "kappa": 0.2605,
+      "mcc": 0.261,
+      "accuracy": 0.6309,
+      "sensitivity": 0.6316,
+      "specificity": 0.6301
+    },
+    "M5_joint_blend_enet_et": {
+      "n": 317,
+      "auroc": 0.6927,
+      "auprc": 0.7448,
+      "brier": 0.2206,
+      "kappa": 0.2331,
+      "mcc": 0.235,
+      "accuracy": 0.6151,
+      "sensitivity": 0.5848,
+      "specificity": 0.6507
+    },
+    "M5_joint_with_unimol": {
+      "n": 317,
+      "auroc": 0.6798,
+      "auprc": 0.7205,
+      "brier": 0.2269,
+      "kappa": 0.2538,
+      "mcc": 0.2542,
+      "accuracy": 0.6278,
+      "sensitivity": 0.6316,
+      "specificity": 0.6233
+    },
+    "M5_protective_meta_gate": {
+      "accepted_experts": [
+        "2d_v2"
+      ],
+      "trace": [
+        {
+          "step": "init",
+          "experts": [
+            "2d_v2"
+          ],
+          "metrics": {
+            "n": 317,
+            "auroc": 0.6907,
+            "auprc": 0.7577,
+            "brier": 0.2253,
+            "kappa": 0.2242,
+            "mcc": 0.2249,
+            "accuracy": 0.612,
+            "sensitivity": 0.6023,
+            "specificity": 0.6233
+          }
+        },
+        {
+          "step": "try_add_joint_2d_3d_tr",
+          "admitted": false,
+          "delta_auroc": -0.0036,
+          "metrics": {
+            "n": 317,
+            "auroc": 0.6871,
+            "auprc": 0.752,
+            "brier": 0.222,
+            "kappa": 0.2901,
+            "mcc": 0.2926,
+            "accuracy": 0.6435,
+            "sensitivity": 0.6082,
+            "specificity": 0.6849
+          }
+        },
+        {
+          "step": "try_add_3d_phys",
+          "admitted": false,
+          "delta_auroc": -0.0115,
+          "metrics": {
+            "n": 317,
+            "auroc": 0.6792,
+            "auprc": 0.7495,
+            "brier": 0.2241,
+            "kappa": 0.2339,
+            "mcc": 0.2362,
+            "accuracy": 0.6151,
+            "sensitivity": 0.5789,
+            "specificity": 0.6575
+          }
+        },
+        {
+          "step": "try_add_transporter",
+          "admitted": false,
+          "delta_auroc": -0.0068,
+          "metrics": {
+            "n": 317,
+            "auroc": 0.6839,
+            "auprc": 0.7393,
+            "brier": 0.2232,
+            "kappa": 0.2701,
+            "mcc": 0.2719,
+            "accuracy": 0.6341,
+            "sensitivity": 0.6082,
+            "specificity": 0.6644
+          }
+        },
+        {
+          "step": "try_add_3d_unimol",
+          "admitted": false,
+          "delta_auroc": -0.0082,
+          "metrics": {
+            "n": 317,
+            "auroc": 0.6825,
+            "auprc": 0.7405,
+            "brier": 0.2242,
+            "kappa": 0.2391,
+            "mcc": 0.2408,
+            "accuracy": 0.6183,
+            "sensitivity": 0.5906,
+            "specificity": 0.6507
+          }
+        }
+      ],
+      "final_metrics": {
+        "n": 317,
+        "auroc": 0.6907,
+        "auprc": 0.7577,
+        "brier": 0.2253,
+        "kappa": 0.2242,
+        "mcc": 0.2249,
+        "accuracy": 0.612,
+        "sensitivity": 0.6023,
+        "specificity": 0.6233
+      }
+    },
+    "M5_tdiki_v3_winner": {
+      "n": 317,
+      "auroc": 0.6927,
+      "auprc": 0.7448,
+      "brier": 0.2206,
+      "kappa": 0.2331,
+      "mcc": 0.235,
+      "accuracy": 0.6151,
+      "sensitivity": 0.5848,
+      "specificity": 0.6507
+    }
+  },
+  "uq_applicability_domain": {
+    "all_100pct": {
+      "n": 317,
+      "auroc": 0.6927,
+      "auprc": 0.7448,
+      "brier": 0.2206,
+      "kappa": 0.2331,
+      "mcc": 0.235,
+      "accuracy": 0.6151,
+      "sensitivity": 0.5848,
+      "specificity": 0.6507,
+      "coverage": 1.0,
+      "mean_ad_2d": 0.3717,
+      "mean_ad_3d": 0.9829
+    },
+    "top_80pct_reliable": {
+      "n": 253,
+      "auroc": 0.7275,
+      "auprc": 0.7775,
+      "brier": 0.2114,
+      "kappa": 0.313,
+      "mcc": 0.3147,
+      "accuracy": 0.6561,
+      "sensitivity": 0.6377,
+      "specificity": 0.6783,
+      "coverage": 0.7981,
+      "mean_ad_2d": 0.3997,
+      "mean_ad_3d": 0.9837
+    },
+    "top_60pct_reliable": {
+      "n": 190,
+      "auroc": 0.7599,
+      "auprc": 0.816,
+      "brier": 0.2035,
+      "kappa": 0.3529,
+      "mcc": 0.3545,
+      "accuracy": 0.6789,
+      "sensitivity": 0.6789,
+      "specificity": 0.679,
+      "coverage": 0.5994,
+      "mean_ad_2d": 0.4158,
+      "mean_ad_3d": 0.9836
+    }
+  },
+  "ad_summary": {
+    "ad_2d_mean": 0.3717,
+    "ad_3d_mean": 0.9829
+  },
+  "candidate_reports": {
+    "2d_v2": {
+      "elasticnet": {
+        "n": 317,
+        "auroc": 0.6907,
+        "auprc": 0.7577,
+        "brier": 0.2253,
+        "kappa": 0.2242,
+        "mcc": 0.2249,
+        "accuracy": 0.612,
+        "sensitivity": 0.6023,
+        "specificity": 0.6233
+      },
+      "l2": {
+        "n": 317,
+        "auroc": 0.6818,
+        "auprc": 0.7379,
+        "brier": 0.2557,
+        "kappa": 0.2487,
+        "mcc": 0.2493,
+        "accuracy": 0.6246,
+        "sensitivity": 0.6199,
+        "specificity": 0.6301
+      },
+      "extratrees": {
+        "n": 317,
+        "auroc": 0.6906,
+        "auprc": 0.7321,
+        "brier": 0.2256,
+        "kappa": 0.2605,
+        "mcc": 0.264,
+        "accuracy": 0.6278,
+        "sensitivity": 0.5789,
+        "specificity": 0.6849
+      },
+      "lightgbm": {
+        "n": 317,
+        "auroc": 0.6684,
+        "auprc": 0.7214,
+        "brier": 0.2415,
+        "kappa": 0.277,
+        "mcc": 0.277,
+        "accuracy": 0.6404,
+        "sensitivity": 0.6608,
+        "specificity": 0.6164
+      },
+      "elasticnet_oof_platt": {
+        "n": 317,
+        "auroc": 0.6788,
+        "auprc": 0.7455,
+        "brier": 0.2244,
+        "kappa": 0.2272,
+        "mcc": 0.2292,
+        "accuracy": 0.612,
+        "sensitivity": 0.5789,
+        "specificity": 0.6507
+      }
+    },
+    "2d_alerts": {
+      "elasticnet": {
+        "n": 317,
+        "auroc": 0.6951,
+        "auprc": 0.7604,
+        "brier": 0.2241,
+        "kappa": 0.2353,
+        "mcc": 0.2356,
+        "accuracy": 0.6183,
+        "sensitivity": 0.6199,
+        "specificity": 0.6164
+      },
+      "l2": {
+        "n": 317,
+        "auroc": 0.6835,
+        "auprc": 0.7384,
+        "brier": 0.2561,
+        "kappa": 0.2687,
+        "mcc": 0.2697,
+        "accuracy": 0.6341,
+        "sensitivity": 0.6199,
+        "specificity": 0.6507
+      },
+      "extratrees": {
+        "n": 317,
+        "auroc": 0.6972,
+        "auprc": 0.7443,
+        "brier": 0.2239,
+        "kappa": 0.2988,
+        "mcc": 0.3035,
+        "accuracy": 0.6467,
+        "sensitivity": 0.5906,
+        "specificity": 0.7123
+      },
+      "lightgbm": {
+        "n": 317,
+        "auroc": 0.6644,
+        "auprc": 0.7275,
+        "brier": 0.245,
+        "kappa": 0.2672,
+        "mcc": 0.2678,
+        "accuracy": 0.6341,
+        "sensitivity": 0.6316,
+        "specificity": 0.637
+      },
+      "extratrees_oof_platt": {
+        "n": 317,
+        "auroc": 0.6818,
+        "auprc": 0.7327,
+        "brier": 0.2239,
+        "kappa": 0.2981,
+        "mcc": 0.3021,
+        "accuracy": 0.6467,
+        "sensitivity": 0.5965,
+        "specificity": 0.7055
+      }
+    },
+    "3d_phys": {
+      "3dphys_l2": {
+        "n": 317,
+        "auroc": 0.6245,
+        "auprc": 0.6617,
+        "brier": 0.248,
+        "kappa": 0.1241,
+        "mcc": 0.1247,
+        "accuracy": 0.5615,
+        "sensitivity": 0.5497,
+        "specificity": 0.5753
+      },
+      "3dphys_elasticnet_k": {
+        "n": 317,
+        "auroc": 0.6165,
+        "auprc": 0.6301,
+        "brier": 0.2434,
+        "kappa": 0.1552,
+        "mcc": 0.1578,
+        "accuracy": 0.5741,
+        "sensitivity": 0.5205,
+        "specificity": 0.637
+      },
+      "3dphys_extratrees": {
+        "n": 317,
+        "auroc": 0.6324,
+        "auprc": 0.6575,
+        "brier": 0.2391,
+        "kappa": 0.1935,
+        "mcc": 0.1973,
+        "accuracy": 0.5931,
+        "sensitivity": 0.5322,
+        "specificity": 0.6644
+      },
+      "3dphys_lightgbm": {
+        "n": 317,
+        "auroc": 0.6055,
+        "auprc": 0.6323,
+        "brier": 0.2622,
+        "kappa": 0.1823,
+        "mcc": 0.1823,
+        "accuracy": 0.5931,
+        "sensitivity": 0.614,
+        "specificity": 0.5685
+      },
+      "3dphys_extratrees_oof_platt": {
+        "n": 317,
+        "auroc": 0.6284,
+        "auprc": 0.6519,
+        "brier": 0.2411,
+        "kappa": 0.1951,
+        "mcc": 0.2,
+        "accuracy": 0.5931,
+        "sensitivity": 0.5205,
+        "specificity": 0.6781
+      }
+    },
+    "3d_unimol": {
+      "unimol_pca16_l2": {
+        "n": 317,
+        "auroc": 0.5979,
+        "auprc": 0.6324,
+        "brier": 0.2502,
+        "kappa": 0.1519,
+        "mcc": 0.1532,
+        "accuracy": 0.5741,
+        "sensitivity": 0.5439,
+        "specificity": 0.6096
+      },
+      "unimol_pca32_l2": {
+        "n": 317,
+        "auroc": 0.6134,
+        "auprc": 0.646,
+        "brier": 0.2513,
+        "kappa": 0.1577,
+        "mcc": 0.1578,
+        "accuracy": 0.5804,
+        "sensitivity": 0.5965,
+        "specificity": 0.5616
+      },
+      "unimol_l2_c001": {
+        "n": 317,
+        "auroc": 0.5851,
+        "auprc": 0.6115,
+        "brier": 0.2634,
+        "kappa": 0.1206,
+        "mcc": 0.1207,
+        "accuracy": 0.5615,
+        "sensitivity": 0.5731,
+        "specificity": 0.5479
+      },
+      "unimol_pca32_l2_oof_platt": {
+        "n": 317,
+        "auroc": 0.6088,
+        "auprc": 0.6332,
+        "brier": 0.2429,
+        "kappa": 0.1485,
+        "mcc": 0.149,
+        "accuracy": 0.5741,
+        "sensitivity": 0.5673,
+        "specificity": 0.5822
+      }
+    },
+    "transporter": {
+      "tr_l2": {
+        "n": 317,
+        "auroc": 0.5883,
+        "auprc": 0.6291,
+        "brier": 0.2439,
+        "kappa": 0.146,
+        "mcc": 0.1474,
+        "accuracy": 0.571,
+        "sensitivity": 0.538,
+        "specificity": 0.6096
+      },
+      "tr_elasticnet_k": {
+        "n": 317,
+        "auroc": 0.5681,
+        "auprc": 0.6214,
+        "brier": 0.2465,
+        "kappa": 0.1177,
+        "mcc": 0.1196,
+        "accuracy": 0.5552,
+        "sensitivity": 0.5029,
+        "specificity": 0.6164
+      },
+      "tr_extratrees": {
+        "n": 317,
+        "auroc": 0.5596,
+        "auprc": 0.6163,
+        "brier": 0.247,
+        "kappa": 0.1185,
+        "mcc": 0.1208,
+        "accuracy": 0.5552,
+        "sensitivity": 0.4971,
+        "specificity": 0.6233
+      },
+      "tr_lightgbm": {
+        "n": 317,
+        "auroc": 0.5684,
+        "auprc": 0.6332,
+        "brier": 0.2666,
+        "kappa": 0.0836,
+        "mcc": 0.0837,
+        "accuracy": 0.5426,
+        "sensitivity": 0.5497,
+        "specificity": 0.5342
+      },
+      "tr_l2_oof_platt": {
+        "n": 317,
+        "auroc": 0.578,
+        "auprc": 0.617,
+        "brier": 0.2466,
+        "kappa": 0.1343,
+        "mcc": 0.1358,
+        "accuracy": 0.5647,
+        "sensitivity": 0.5263,
+        "specificity": 0.6096
+      }
+    },
+    "joint_2d_3dphys": {
+      "elasticnet": {
+        "n": 317,
+        "auroc": 0.6828,
+        "auprc": 0.7429,
+        "brier": 0.2301,
+        "kappa": 0.2353,
+        "mcc": 0.2356,
+        "accuracy": 0.6183,
+        "sensitivity": 0.6199,
+        "specificity": 0.6164
+      },
+      "l2": {
+        "n": 317,
+        "auroc": 0.6887,
+        "auprc": 0.7522,
+        "brier": 0.2552,
+        "kappa": 0.2472,
+        "mcc": 0.2474,
+        "accuracy": 0.6246,
+        "sensitivity": 0.6316,
+        "specificity": 0.6164
+      },
+      "extratrees": {
+        "n": 317,
+        "auroc": 0.6874,
+        "auprc": 0.7333,
+        "brier": 0.2247,
+        "kappa": 0.3159,
+        "mcc": 0.3192,
+        "accuracy": 0.6562,
+        "sensitivity": 0.614,
+        "specificity": 0.7055
+      },
+      "lightgbm": {
+        "n": 317,
+        "auroc": 0.644,
+        "auprc": 0.6751,
+        "brier": 0.2572,
+        "kappa": 0.2486,
+        "mcc": 0.2488,
+        "accuracy": 0.6278,
+        "sensitivity": 0.6725,
+        "specificity": 0.5753
+      },
+      "l2_oof_platt": {
+        "n": 317,
+        "auroc": 0.6789,
+        "auprc": 0.7408,
+        "brier": 0.2242,
+        "kappa": 0.2709,
+        "mcc": 0.273,
+        "accuracy": 0.6341,
+        "sensitivity": 0.6023,
+        "specificity": 0.6712
+      }
+    },
+    "joint_2d_tr": {
+      "elasticnet": {
+        "n": 317,
+        "auroc": 0.6854,
+        "auprc": 0.7445,
+        "brier": 0.228,
+        "kappa": 0.2301,
+        "mcc": 0.2308,
+        "accuracy": 0.6151,
+        "sensitivity": 0.6082,
+        "specificity": 0.6233
+      },
+      "l2": {
+        "n": 317,
+        "auroc": 0.6863,
+        "auprc": 0.7386,
+        "brier": 0.2536,
+        "kappa": 0.2576,
+        "mcc": 0.2592,
+        "accuracy": 0.6278,
+        "sensitivity": 0.6023,
+        "specificity": 0.6575
+      },
+      "extratrees": {
+        "n": 317,
+        "auroc": 0.7035,
+        "auprc": 0.7492,
+        "brier": 0.2228,
+        "kappa": 0.2863,
+        "mcc": 0.2908,
+        "accuracy": 0.6404,
+        "sensitivity": 0.5848,
+        "specificity": 0.7055
+      },
+      "lightgbm": {
+        "n": 317,
+        "auroc": 0.6596,
+        "auprc": 0.7274,
+        "brier": 0.2482,
+        "kappa": 0.2337,
+        "mcc": 0.2339,
+        "accuracy": 0.6183,
+        "sensitivity": 0.6316,
+        "specificity": 0.6027
+      },
+      "extratrees_oof_platt": {
+        "n": 317,
+        "auroc": 0.6874,
+        "auprc": 0.7375,
+        "brier": 0.2228,
+        "kappa": 0.2922,
+        "mcc": 0.2964,
+        "accuracy": 0.6435,
+        "sensitivity": 0.5906,
+        "specificity": 0.7055
+      }
+    },
+    "joint_all": {
+      "elasticnet": {
+        "n": 317,
+        "auroc": 0.6839,
+        "auprc": 0.7393,
+        "brier": 0.2296,
+        "kappa": 0.2234,
+        "mcc": 0.2239,
+        "accuracy": 0.612,
+        "sensitivity": 0.6082,
+        "specificity": 0.6164
+      },
+      "l2": {
+        "n": 317,
+        "auroc": 0.6929,
+        "auprc": 0.754,
+        "brier": 0.2522,
+        "kappa": 0.2605,
+        "mcc": 0.261,
+        "accuracy": 0.6309,
+        "sensitivity": 0.6316,
+        "specificity": 0.6301
+      },
+      "extratrees": {
+        "n": 317,
+        "auroc": 0.6859,
+        "auprc": 0.7304,
+        "brier": 0.2253,
+        "kappa": 0.2598,
+        "mcc": 0.2628,
+        "accuracy": 0.6278,
+        "sensitivity": 0.5848,
+        "specificity": 0.6781
+      },
+      "lightgbm": {
+        "n": 317,
+        "auroc": 0.6361,
+        "auprc": 0.6847,
+        "brier": 0.2612,
+        "kappa": 0.1957,
+        "mcc": 0.1958,
+        "accuracy": 0.5994,
+        "sensitivity": 0.614,
+        "specificity": 0.5822
+      },
+      "l2_oof_platt": {
+        "n": 317,
+        "auroc": 0.6834,
+        "auprc": 0.7418,
+        "brier": 0.223,
+        "kappa": 0.2694,
+        "mcc": 0.2708,
+        "accuracy": 0.6341,
+        "sensitivity": 0.614,
+        "specificity": 0.6575
+      }
+    }
+  },
+  "case_studies": [
+    {
+      "name": "Ibuprofen",
+      "diril_label": 1,
+      "atc_code": "M01AE01",
+      "prob_v2_2d": 0.2416,
+      "prob_3d_phys": 0.6134,
+      "prob_transporter": 0.4305,
+      "prob_v3_gate": 0.464,
+      "ad_2d": 0.2619,
+      "ad_3d": 0.9691,
+      "pbf_planarity": 0.9442,
+      "polar_folding_ratio": 0.0,
+      "ph74_net_charge": -0.999,
+      "tr_pt_accum_risk": 0.5244
+    },
+    {
+      "name": "Valsartan",
+      "diril_label": 1,
+      "atc_code": "C09CA03",
+      "prob_v2_2d": 0.8784,
+      "prob_3d_phys": 0.7283,
+      "prob_transporter": 0.5555,
+      "prob_v3_gate": 0.787,
+      "ad_2d": 0.44,
+      "ad_3d": 0.9863,
+      "pbf_planarity": 1.4626,
+      "polar_folding_ratio": 0.4196,
+      "ph74_net_charge": -1.996,
+      "tr_pt_accum_risk": 0.4545
+    },
+    {
+      "name": "Sulfadiazine",
+      "diril_label": 1,
+      "atc_code": "J01EC02",
+      "prob_v2_2d": 0.168,
+      "prob_3d_phys": 0.5905,
+      "prob_transporter": 0.5011,
+      "prob_v3_gate": 0.3117,
+      "ad_2d": 0.2836,
+      "ad_3d": 0.9872,
+      "pbf_planarity": 0.9761,
+      "polar_folding_ratio": 0.1429,
+      "ph74_net_charge": -0.058,
+      "tr_pt_accum_risk": 0.5719
+    },
+    {
+      "name": "Dapagliflozin",
+      "diril_label": 1,
+      "atc_code": "A10BK01",
+      "prob_v2_2d": 0.861,
+      "prob_3d_phys": 0.512,
+      "prob_transporter": 0.5083,
+      "prob_v3_gate": 0.7146,
+      "ad_2d": 0.6613,
+      "ad_3d": 0.9885,
+      "pbf_planarity": 1.1143,
+      "polar_folding_ratio": 0.0953,
+      "ph74_net_charge": 0.0,
+      "tr_pt_accum_risk": 0.4335
+    },
+    {
+      "name": "Metformin",
+      "diril_label": 0,
+      "atc_code": "A10BA02",
+      "prob_v2_2d": 0.4772,
+      "prob_3d_phys": 0.5033,
+      "prob_transporter": 0.4538,
+      "prob_v3_gate": 0.4775,
+      "ad_2d": 0.2432,
+      "ad_3d": 0.9531,
+      "pbf_planarity": 0.7138,
+      "polar_folding_ratio": 0.1667,
+      "ph74_net_charge": 4.988,
+      "tr_pt_accum_risk": 0.4333
+    },
+    {
+      "name": "Empagliflozin",
+      "diril_label": 1,
+      "atc_code": "A10BK03",
+      "prob_v2_2d": 0.8382,
+      "prob_3d_phys": 0.5415,
+      "prob_transporter": 0.5296,
+      "prob_v3_gate": 0.7147,
+      "ad_2d": 0.6613,
+      "ad_3d": 0.9911,
+      "pbf_planarity": 1.2064,
+      "polar_folding_ratio": 0.0401,
+      "ph74_net_charge": 0.0,
+      "tr_pt_accum_risk": 0.5117
+    },
+    {
+      "name": "Losartan",
+      "diril_label": 1,
+      "atc_code": "C09CA01",
+      "prob_v2_2d": 0.8355,
+      "prob_3d_phys": 0.7208,
+      "prob_transporter": 0.5837,
+      "prob_v3_gate": 0.7348,
+      "ad_2d": 0.5139,
+      "ad_3d": 0.992,
+      "pbf_planarity": 1.4369,
+      "polar_folding_ratio": 0.0,
+      "ph74_net_charge": -0.997,
+      "tr_pt_accum_risk": 0.5322
+    },
+    {
+      "name": "Naproxen",
+      "diril_label": 1,
+      "atc_code": "M01AE02",
+      "prob_v2_2d": 0.6502,
+      "prob_3d_phys": 0.678,
+      "prob_transporter": 0.4939,
+      "prob_v3_gate": 0.6612,
+      "ad_2d": 0.439,
+      "ad_3d": 0.9885,
+      "pbf_planarity": 0.6981,
+      "polar_folding_ratio": 0.0,
+      "ph74_net_charge": -0.999,
+      "tr_pt_accum_risk": 0.5405
+    },
+    {
+      "name": "Tacrolimus",
+      "diril_label": 1,
+      "atc_code": "L04AD02",
+      "prob_v2_2d": 0.9026,
+      "prob_3d_phys": 0.7882,
+      "prob_transporter": 0.6923,
+      "prob_v3_gate": 0.8138,
+      "ad_2d": 0.375,
+      "ad_3d": 0.9929,
+      "pbf_planarity": 1.2406,
+      "polar_folding_ratio": 0.2,
+      "ph74_net_charge": 0.0,
+      "tr_pt_accum_risk": 0.9007
+    },
+    {
+      "name": "Cyclosporine",
+      "diril_label": 1,
+      "atc_code": "L04AD01",
+      "prob_v2_2d": 0.9112,
+      "prob_3d_phys": 0.7008,
+      "prob_transporter": 0.4841,
+      "prob_v3_gate": 0.7851,
+      "ad_2d": 0.1545,
+      "ad_3d": 0.9875,
+      "pbf_planarity": 2.4522,
+      "polar_folding_ratio": 0.4528,
+      "ph74_net_charge": 0.0,
+      "tr_pt_accum_risk": 0.6718
+    },
+    {
+      "name": "Tenofovir disoproxil",
+      "diril_label": 1,
+      "atc_code": "J05AF07",
+      "prob_v2_2d": 0.8306,
+      "prob_3d_phys": 0.6687,
+      "prob_transporter": 0.3617,
+      "prob_v3_gate": 0.7527,
+      "ad_2d": 0.5362,
+      "ad_3d": 0.9906,
+      "pbf_planarity": 1.1052,
+      "polar_folding_ratio": 0.0359,
+      "ph74_net_charge": 0.014,
+      "tr_pt_accum_risk": 0.5095
+    },
+    {
+      "name": "Indinavir",
+      "diril_label": 1,
+      "atc_code": "J05AE02",
+      "prob_v2_2d": 0.7952,
+      "prob_3d_phys": 0.5779,
+      "prob_transporter": 0.522,
+      "prob_v3_gate": 0.66,
+      "ad_2d": 0.3025,
+      "ad_3d": 0.9922,
+      "pbf_planarity": 2.1874,
+      "polar_folding_ratio": 0.0909,
+      "ph74_net_charge": 1.998,
+      "tr_pt_accum_risk": 0.9023
+    }
+  ],
+  "elapsed_sec": 61.2
+}

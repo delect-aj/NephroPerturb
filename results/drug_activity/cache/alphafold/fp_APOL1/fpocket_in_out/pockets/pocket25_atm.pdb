@@ -1,0 +1,44 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0913
+HEADER 1  - Drug Score                        : 0.0006
+HEADER 2  - Number of alpha spheres           :    29
+HEADER 3  - Mean alpha-sphere radius          : 3.8898
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5306
+HEADER 5  - Mean B-factor of pocket residues  : 0.3617
+HEADER 6  - Hydrophobicity Score              : 37.8333
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.8333
+HEADER 9  - Pocket volume (Monte Carlo)       : 191.6557
+HEADER 10 - Pocket volume (convex hull)       : 7.9599
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.5172
+ATOM   1990    C LEU A 258     -17.160  -4.255  -9.299  0.00  0.00           C 0
+ATOM   1981    O PHE A 257     -20.527  -4.097  -9.598  0.18  7.50           O 0
+ATOM   1997   CA GLY A 259     -16.933  -6.376 -10.605  0.00  0.00           C 0
+ATOM   1996    N GLY A 259     -17.504  -5.521  -9.562  0.00  0.00           N 0
+ATOM   1992    O LEU A 258     -16.168  -3.713  -9.806  0.68  2.14           O 0
+ATOM   1043  OE1 GLN A 135     -22.098  -0.526 -15.465  0.00  0.00           O 0
+ATOM   1054   OH TYR A 136     -15.140  -0.755 -10.940  0.57  3.21           O 0
+ATOM   1989   CA LEU A 258     -18.111  -3.445  -8.383  0.00  0.00           C 0
+ATOM   1052  CE1 TYR A 136     -16.595   0.471  -9.485  0.00  0.00           C 0
+ATOM   1985  CE1 PHE A 257     -23.182  -1.230  -9.405  0.00  0.00           C 0
+ATOM   1983  CD1 PHE A 257     -22.496  -2.050  -8.494  0.00  0.00           C 0
+ATOM   1050  CD1 TYR A 136     -17.338   1.633  -9.185  0.00  0.00           C 0
+ATOM   1055   CZ TYR A 136     -15.796   0.402 -10.638  0.00  0.00           C 0
+ATOM   1053  CE2 TYR A 136     -15.697   1.532 -11.473  0.00  0.00           C 0
+ATOM   1018   CG LYS A 132     -15.825   1.207 -16.210  0.00  0.00           C 0
+ATOM   1038   CB GLN A 135     -21.417   2.071 -13.564  0.00  0.00           C 0
+ATOM   1037    C GLN A 135     -21.413   3.372 -11.400  0.00  0.00           C 0
+ATOM   1044    N TYR A 136     -20.136   3.662 -11.118  0.71  1.09           N 0
+ATOM   1041   CD GLN A 135     -21.696   0.616 -15.598  0.00  0.00           C 0
+ATOM   1017    O LYS A 132     -18.293   3.769 -13.294  0.00  0.00           O 0
+ATOM   1014   CA LYS A 132     -17.448   3.002 -15.381  0.00  0.00           C 0
+ATOM   1042  NE2 GLN A 135     -20.721   0.869 -16.439  0.00  0.00           N 0
+TER
+END

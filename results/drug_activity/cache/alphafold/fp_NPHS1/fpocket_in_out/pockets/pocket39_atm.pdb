@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    39:
+HEADER 0  - Pocket Score                      : 0.0645
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8211
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4459
+HEADER 5  - Mean B-factor of pocket residues  : 0.8480
+HEADER 6  - Hydrophobicity Score              : 13.8333
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 5.3333
+HEADER 9  - Pocket volume (Monte Carlo)       : 262.9216
+HEADER 10 - Pocket volume (convex hull)       : 14.6308
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   2841  NH1 ARG A 379      54.612 -24.331 -49.546  0.00  0.00           N 0
+ATOM   3057   CZ ARG A 407      60.588 -23.181 -53.693  0.00  0.00           C 0
+ATOM   3056  NH2 ARG A 407      61.027 -24.184 -52.985  0.00  0.00           N 0
+ATOM   3055  NH1 ARG A 407      59.939 -23.453 -54.794  0.00  0.00           N 0
+ATOM   3054   NE ARG A 407      60.805 -21.941 -53.291  0.49  2.19           N 0
+ATOM   2842  NH2 ARG A 379      55.052 -22.756 -48.047  0.00  0.00           N 0
+ATOM   3053   CD ARG A 407      60.322 -20.775 -54.040  0.00  0.00           C 0
+ATOM   3084  OD1 ASP A 410      55.689 -19.398 -51.505  0.59  8.57           O 0
+ATOM   3077  OE2 GLU A 409      57.201 -22.564 -56.744  0.54  7.50           O 0
+ATOM   3038    O LEU A 405      59.776 -19.146 -48.672  0.60  6.43           O 0
+ATOM   3085  OD2 ASP A 410      57.639 -18.406 -51.875  0.86  1.07           O 0
+ATOM   3034    N LEU A 405      60.942 -19.539 -46.096  0.62  2.19           N 0
+ATOM   3037   CB LEU A 405      62.584 -20.135 -47.813  0.00  0.00           C 0
+ATOM   3041  CD2 LEU A 405      63.899 -21.162 -49.707  0.00  0.00           C 0
+ATOM   3030  CD2 PHE A 404      57.740 -18.550 -46.057  0.00  0.00           C 0
+ATOM   3026   CB PHE A 404      58.648 -20.041 -44.218  0.00  0.00           C 0
+TER
+END

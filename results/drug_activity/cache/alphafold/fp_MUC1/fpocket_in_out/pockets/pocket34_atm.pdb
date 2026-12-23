@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    34:
+HEADER 0  - Pocket Score                      : -0.1717
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.7020
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5844
+HEADER 5  - Mean B-factor of pocket residues  : 0.1144
+HEADER 6  - Hydrophobicity Score              : 10.7500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7500
+HEADER 9  - Pocket volume (Monte Carlo)       : 209.5797
+HEADER 10 - Pocket volume (convex hull)       : 5.2868
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 12.0000
+HEADER 13 - Number of apolar alpha sphere     :    13
+HEADER 14 - Proportion of apolar alpha sphere : 0.6500
+ATOM   8534  CD2 TYR A1243      55.623 -22.273 -80.405  0.00  0.00           C 0
+ATOM   8543    O THR A1244      54.603 -21.939 -86.786  0.73  5.36           O 0
+ATOM   8525    O SER A1242      58.490 -22.843 -84.312  0.57  8.57           O 0
+ATOM   8536  CE2 TYR A1243      54.396 -22.770 -79.924  0.00  0.00           C 0
+ATOM   8549   CB ASN A1245      50.764 -21.612 -85.793  0.00  0.00           C 0
+ATOM   8538   CZ TYR A1243      53.248 -21.953 -79.944  0.00  0.00           C 0
+ATOM   8541    C THR A1244      54.150 -20.853 -86.437  0.00  0.00           C 0
+ATOM   8535  CE1 TYR A1243      53.329 -20.639 -80.460  0.00  0.00           C 0
+ATOM   8539    N THR A1244      56.025 -20.428 -84.987  0.00  0.00           N 0
+ATOM   8547   CA ASN A1245      51.821 -21.503 -86.910  0.00  0.00           C 0
+ATOM   8553  OD1 ASN A1245      49.800 -23.402 -87.061  0.00  0.00           O 0
+ATOM   8533  CD1 TYR A1243      54.559 -20.146 -80.943  0.00  0.00           C 0
+ATOM   8537   OH TYR A1243      52.072 -22.435 -79.465  0.00  0.00           O 0
+ATOM   8551   CG ASN A1245      49.688 -22.627 -86.132  0.00  0.00           C 0
+ATOM   8552  ND2 ASN A1245      48.613 -22.675 -85.381  0.55  7.66           N 0
+ATOM   8528   CA TYR A1243      57.240 -20.792 -82.916  0.00  0.00           C 0
+ATOM   8532   CG TYR A1243      55.710 -20.958 -80.905  0.00  0.00           C 0
+TER
+END

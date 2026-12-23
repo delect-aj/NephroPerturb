@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    24:
+HEADER 0  - Pocket Score                      : 0.0974
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.8430
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4598
+HEADER 5  - Mean B-factor of pocket residues  : 0.8584
+HEADER 6  - Hydrophobicity Score              : 6.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 177.2245
+HEADER 10 - Pocket volume (convex hull)       : 2.1115
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.3529
+ATOM   6545  ND1 HIS A 862     -50.735   3.160  30.510  0.00  0.00           N 0
+ATOM   6557   CB ARG A 864     -51.215   6.320  26.433  0.00  0.00           C 0
+ATOM   6546  CE1 HIS A 862     -49.857   3.488  29.548  0.00  0.00           C 0
+ATOM   6403  OE2 GLU A 841     -52.374   3.900  23.414  0.54  7.50           O 0
+ATOM   6419   CG PRO A 843     -58.431   2.626  26.693  0.00  0.00           C 0
+ATOM   6398   CB GLU A 841     -54.739   5.562  23.469  0.00  0.00           C 0
+ATOM   6399    O GLU A 841     -57.098   6.611  25.336  0.59  7.50           O 0
+ATOM   7074  OG1 THR A 931     -59.682   8.373  27.900  0.66  3.21           O 0
+ATOM   6420   CD PRO A 843     -58.787   4.033  26.220  0.00  0.00           C 0
+ATOM   7073  CG2 THR A 931     -57.730   9.390  28.753  0.00  0.00           C 0
+ATOM   6560   CD ARG A 864     -49.780   4.577  25.348  0.00  0.00           C 0
+ATOM   6542    O HIS A 862     -54.298   5.912  31.258  0.59  9.64           O 0
+ATOM   6554    N ARG A 864     -52.424   7.946  27.780  0.00  0.00           N 0
+ATOM   6448  CG2 THR A 847     -59.281   3.037  30.133  0.00  0.00           C 0
+ATOM   6449  OG1 THR A 847     -60.148   4.893  31.230  0.65  1.07           O 0
+ATOM   7090  CD1 ILE A 933     -56.870   7.341  32.871  0.00  0.00           C 0
+TER
+END

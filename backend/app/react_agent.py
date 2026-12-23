@@ -23,9 +23,11 @@ from .model_policy import (
     compact_digest,
     get_policy,
 )
+from .policy_gates import evaluate_policy_gates, register_artifact, resolve_artifact_ref
 from .rate_limit import check_llm_quota, record_llm_usage
+from .react_tools_ext import EXT_TOOL_SCHEMAS, dispatch_extended_tool
 from .session_store import load_session, resolve_session_references, save_session
-from .skills_loader import get_skill, select_skill
+from .skills_loader import get_skill, select_orchestration_plan, select_skill
 from .verifier import (
     EvidencePool,
     NCT_RE,
@@ -64,13 +66,13 @@ TOOL_SCHEMAS = {
         "type": "function",
         "function": {
             "name": "score_gene_signature",
-            "description": "Score compounds reversing an up/down disease gene list against LINCS L1000 / K-PRL.",
+            "description": "Score compounds reversing an up/down disease gene list against LINCS L1000 perturbation matrices.",
             "parameters": {
                 "type": "object",
                 "properties": {
                     "up_genes": {"type": "array", "items": {"type": "string"}},
                     "down_genes": {"type": "array", "items": {"type": "string"}},
-                    "context": {"type": "string", "default": "kprl"},
+                    "context": {"type": "string", "default": "pan"},
                     "kidney_compartment": {"type": "string"},
                     "approved_only": {"type": "boolean", "default": False},
                     "max_diki_tier": {"type": "string", "enum": ["Low", "Moderate"]},
@@ -99,7 +101,7 @@ TOOL_SCHEMAS = {
         "type": "function",
         "function": {
             "name": "profile_compound",
-            "description": "Fetch full kidney profile for a compound (MoA, phase, targets, PROGENy, 13 renal modules, K-PRL genes, T-DIKI v2, DIRIL).",
+            "description": "Fetch full kidney profile for a compound (MoA, phase, targets, PROGENy, 13 renal modules, perturbation genes, T-DIKI v3, DIRIL).",
             "parameters": {
                 "type": "object",
                 "properties": {
@@ -113,12 +115,12 @@ TOOL_SCHEMAS = {
         "type": "function",
         "function": {
             "name": "explain_tdiki",
-            "description": "Explain structural and transcriptomic T-DIKI v2 nephrotoxicity attribution drivers for a compound.",
+            "description": "Explain T-DIKI v3 mechanistic nephrotoxicity drivers (2D alerts, 3D pH 7.4->6.0 ionization, 6 renal tubular transporters, applicability domain, uncertainty) for a compound.",
             "parameters": {
                 "type": "object",
                 "properties": {
                     "token": {"type": "string"},
-                    "top_n": {"type": "integer", "default": 8},
+                    "top_n": {"type": "integer", "default": 10},
                 },
                 "required": ["token"],
             },
@@ -159,13 +161,61 @@ TOOL_SCHEMAS = {
         "type": "function",
         "function": {
             "name": "compare_compounds",
-            "description": "Head-to-head comparison of 2-4 compounds across T-DIKI/DIRIL safety, clinical phase, MoA, PROGENy pathways, and renal pathology modules.",
+            "description": "Head-to-head comparison of 2-4 compounds (or an artifact_ref handle) across T-DIKI v3/DIRIL safety, 41-ADMET flags, CG-MetaFormer metabolic rescue, PROGENy pathways, and renal pathology modules.",
             "parameters": {
                 "type": "object",
                 "properties": {
-                    "compounds": {"type": "array", "items": {"type": "string"}, "minItems": 2, "maxItems": 4},
+                    "compounds": {"type": "array", "items": {"type": "string"}},
+                    "artifact_ref": {"type": "string", "description": "Optional handle like '$dual_1:clean' or '$rtps_1:top3'."},
                 },
-                "required": ["compounds"],
+            },
+        },
+    },
+    "get_target_mechanism_edges": {
+        "type": "function",
+        "function": {
+            "name": "get_target_mechanism_edges",
+            "description": "Fetch raw per-(compound, target, source) mechanism edges and target-level genetic therapeutic direction without collapsing conflicts.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "symbol": {"type": "string"},
+                },
+                "required": ["symbol"],
+            },
+        },
+    },
+    "get_screening_run": {
+        "type": "function",
+        "function": {
+            "name": "get_screening_run",
+            "description": "Load deterministic docking, T-DIKI v3, local ADMET, and safety-first reference comparisons for an explicit screening run_id.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "run_id": {"type": "string"},
+                    "limit": {"type": "integer", "default": 15},
+                },
+                "required": ["run_id"],
+            },
+        },
+    },
+    "bridge_hits_to_screening": {
+        "type": "function",
+        "function": {
+            "name": "bridge_hits_to_screening",
+            "description": "Bridge upstream transcriptomic/mimicry candidate pert_ids into an isolated target-docking, mechanism, T-DIKI v3, and ADMET screening run manifest (queued for standalone CLI/PBS).",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "pert_ids": {"type": "array", "items": {"type": "string"}},
+                    "target": {"type": "string"},
+                    "route": {"type": "string", "enum": ["known_target", "novel_target"], "default": "known_target"},
+                    "pdb_id": {"type": "string"},
+                    "uniprot_id": {"type": "string"},
+                    "allow_network": {"type": "boolean", "default": False},
+                },
+                "required": ["pert_ids", "target"],
             },
         },
     },
@@ -203,6 +253,7 @@ TOOL_SCHEMAS = {
         },
     },
 }
+TOOL_SCHEMAS.update(EXT_TOOL_SCHEMAS)
 
 
 # ---------------------------------------------------------------------------
@@ -225,6 +276,7 @@ def _compact_candidates_list(rows: list[dict]) -> list[dict]:
             "tdiki_prob": round(float(r["tdiki_prob"]), 3) if r.get("tdiki_prob") is not None else None,
             "diril_label": int(r["diril_label"]) if r.get("diril_label") is not None else None,
             "moa": _first_moa(r.get("moa")),
+            "knowledge_evidence": r.get("knowledge_evidence") if isinstance(r.get("knowledge_evidence"), dict) else None,
         })
     return out
 
@@ -236,11 +288,22 @@ def _execute_tool(
     session_state: dict,
     pool: EvidencePool,
     include_literature: bool,
+    attachments: dict | None = None,
 ) -> tuple[dict, dict, str]:
-    """Execute one deterministic tool and ingest both raw and rounded digest values."""
-    digest, ui, summary = _dispatch_tool(
-        name, args, tools, session_state, pool, include_literature
+    """Execute one deterministic tool, run Policy-Gate middleware, and ingest evidence."""
+    ext_res = dispatch_extended_tool(
+        name, args, tools, session_state, pool, attachments=attachments
     )
+    if ext_res is not None:
+        digest, ui, summary = ext_res
+    else:
+        digest, ui, summary = _dispatch_tool(
+            name, args, tools, session_state, pool, include_literature
+        )
+    gates = evaluate_policy_gates(name, args, digest, ui, session_state)
+    if gates:
+        digest["policy_gates"] = gates
+        ui["policy_gates"] = gates
     pool.ingest(digest)
     return digest, ui, summary
 
@@ -282,6 +345,7 @@ def _dispatch_tool(
         session_state["active_case_id"] = cid
         session_state["active_disease"] = cinfo.get("disease_name") or cinfo.get("disease_code") or cid
         session_state["candidates"] = _compact_candidates_list(rows)
+        handle = register_artifact(session_state, "rtps", rows, summary=f"Cohort {cid}")
         flagged = sum(1 for r in rows[:5] if r.get("tdiki_tier") == "High" or r.get("diril_label") == 1)
         table = _rank_rows_table(rows)
         facts = [
@@ -293,6 +357,7 @@ def _dispatch_tool(
         if filters:
             facts.append({"label": "Active Filters", "value": ", ".join(f"{k}={v}" for k, v in filters.items())})
         digest = {
+            "artifact_handle": handle,
             "case_id": cid,
             "disease": session_state["active_disease"],
             "gse": cinfo.get("gse") or cinfo.get("dataset_accession"),
@@ -321,7 +386,7 @@ def _dispatch_tool(
         raw = tools["signature"](
             up_genes=up,
             down_genes=dn,
-            context=args.get("context") or "kprl",
+            context=args.get("context") or "pan",
             kidney_compartment=args.get("kidney_compartment"),
             filters=filters,
             top_k=top_k,
@@ -329,18 +394,20 @@ def _dispatch_tool(
         rows = (raw.get("results") or [])[:top_k]
         pool.ingest(raw)
         session_state["candidates"] = _compact_candidates_list(rows)
+        handle = register_artifact(session_state, "rtps", rows, summary="Signature RTPS screen")
         if not session_state.get("active_disease"):
             session_state["active_disease"] = "kidney disease"
         flagged = sum(1 for r in rows[:5] if r.get("tdiki_tier") == "High" or r.get("diril_label") == 1)
         prov = raw.get("provenance") or {}
         facts = [
-            {"label": "Context", "value": prov.get("context") or "kprl"},
+            {"label": "Context", "value": prov.get("context") or "pan"},
             {"label": "Resolved Genes", "value": f"Up {prov.get('n_up', len(up))} / Down {prov.get('n_down', len(dn))}"},
             {"label": "Top-5 Toxic Flags", "value": f"{flagged} / {min(5, len(rows))} flagged"},
         ]
         if filters:
             facts.append({"label": "Active Filters", "value": ", ".join(f"{k}={v}" for k, v in filters.items())})
         digest = {
+            "artifact_handle": handle,
             "n_up": prov.get("n_up", len(up)),
             "n_down": prov.get("n_down", len(dn)),
             "context": prov.get("context"),
@@ -433,7 +500,7 @@ def _dispatch_tool(
         ]
         table = {
             "columns": [
-                {"key": "gene", "label": "K-PRL Gene"},
+                {"key": "gene", "label": "Perturbation Gene"},
                 {"key": "direction", "label": "Direction"},
                 {"key": "z", "label": "Z-score"},
             ],
@@ -458,7 +525,7 @@ def _dispatch_tool(
         }
         ui = {
             "facts": facts,
-            "kprl_table": table,
+            "table": table,
             "links": [{"label": f"Compound Card ({cname})", "href": f"/compound/?id={quote(pid, safe='')}"}],
         }
         return digest, ui, f"{cname} · T-DIKI={tdiki.get('tier', 'NA')} (p={_fmt_num(tdiki.get('prob'), 3)}), DIRIL={_fmt_diril(tdiki.get('diril_label'))}"
@@ -485,15 +552,21 @@ def _dispatch_tool(
         ]
         digest = {
             "pert_id": raw.get("pert_id"),
+            "model_version": raw.get("model_version") or "T-DIKI v3",
             "tdiki_tier": raw.get("tdiki_tier"),
             "tdiki_prob": round(float(raw["tdiki_prob"]), 3) if raw.get("tdiki_prob") is not None else None,
             "tdiki_struct": round(float(raw["tdiki_struct"]), 3) if raw.get("tdiki_struct") is not None else None,
-            "tdiki_tx": round(float(raw["tdiki_tx"]), 3) if raw.get("tdiki_tx") is not None else None,
+            "tdiki_3d": round(float(raw["tdiki_3d"]), 3) if raw.get("tdiki_3d") is not None else None,
+            "tdiki_transporter": round(float(raw["tdiki_transporter"]), 3) if raw.get("tdiki_transporter") is not None else None,
+            "applicability_domain": raw.get("applicability_domain"),
+            "transporter_activity_clues": raw.get("transporter_activity_clues"),
+            "ionization_3d_profile": raw.get("ionization_3d_profile"),
+            "nephro_smarts_alerts": raw.get("nephro_smarts_alerts"),
             "top_contributions": contribs,
         }
         pool.ingest(raw)
         pool.ingest(digest)
-        return digest, {}, f"T-DIKI attribution for {raw.get('pert_id') or tok}: tier={raw.get('tdiki_tier', 'NA')} ({len(contribs)} drivers)"
+        return digest, {"tdiki_detail": raw}, f"T-DIKI v3 attribution for {raw.get('pert_id') or tok}: tier={raw.get('tdiki_tier', 'NA')} ({len(contribs)} drivers)"
 
     if name == "profile_target":
         sym = str(args.get("symbol") or "").strip().upper()
@@ -585,6 +658,7 @@ def _dispatch_tool(
         rows = (filtered if filtered else distinct_hits)[:top_k]
         pool.ingest({"results": rows})
         session_state["candidates"] = _compact_candidates_list(rows)
+        handle = register_artifact(session_state, "analog", rows, summary=f"ECFP4 analogs for {q_label}")
         moas = [m for r in rows[:8] for m in str(r.get("moa") or "").split("|") if m.strip()]
         consensus_moa = Counter(moas).most_common(1)[0][0] if moas else "—"
         table = {
@@ -620,6 +694,7 @@ def _dispatch_tool(
             {"label": "Neighbors Returned", "value": str(len(rows))},
         ]
         digest = {
+            "artifact_handle": handle,
             "query": q_label,
             "consensus_moa": consensus_moa,
             "max_diki_tier": max_tier,
@@ -639,7 +714,13 @@ def _dispatch_tool(
 
     if name == "compare_compounds":
         tokens = [str(x).strip() for x in (args.get("compounds") or []) if str(x).strip()]
-        comp_res = tools["compare"](tokens)
+        if args.get("artifact_ref"):
+            ref_items = resolve_artifact_ref(str(args["artifact_ref"]), session_state)
+            for it in ref_items[:4]:
+                nm = str(it.get("pert_id") or it.get("pert_iname") or "").strip()
+                if nm and nm not in tokens:
+                    tokens.append(nm)
+        comp_res = tools["compare"](tokens[:4])
         pool.ingest(comp_res)
         items = comp_res.get("compounds") or []
         session_state["candidates"] = _compact_candidates_list(items)
@@ -647,6 +728,118 @@ def _dispatch_tool(
         ui = {"comparison": comp_res}
         names = " vs ".join(c["pert_iname"] for c in items)
         return digest, ui, f"Compared {names} across pathways, renal modules & NephroSafe risk"
+
+    if name == "get_target_mechanism_edges":
+        from .engine.lookup import get_target_mechanism_edges, get_target_therapeutic_direction
+        sym = str(args.get("symbol") or "").strip().upper()
+        me = get_target_mechanism_edges(sym)
+        td = get_target_therapeutic_direction(sym)
+        pool.ingest(me)
+        pool.ingest(td)
+        edges = me.get("edges") or []
+        digest = {
+            "symbol": td.get("symbol") or sym,
+            "disease_therapeutic_direction": td.get("disease_therapeutic_direction"),
+            "rationale": td.get("rationale") or [],
+            "table_available": me.get("table_available"),
+            "edge_count": len(edges),
+            "edges_sample": edges[:12],
+        }
+        return digest, {}, f"{sym} therapeutic direction={td.get('disease_therapeutic_direction')}, {len(edges)} mechanism edges"
+
+    if name == "bridge_hits_to_screening":
+        from .main import ScreeningRunRequest, api_create_screening_run
+        pids = [str(x).strip() for x in (args.get("pert_ids") or []) if str(x).strip()]
+        tgt_sym = str(args.get("target") or "").strip()
+        req = ScreeningRunRequest(
+            pert_ids=pids,
+            source_label="agent_upstream_hits",
+            target=tgt_sym,
+            route=str(args.get("route") or "known_target"),
+            pdb_id=args.get("pdb_id"),
+            uniprot_id=args.get("uniprot_id"),
+            allow_network=bool(args.get("allow_network", False)),
+            submit_pbs=False,
+        )
+        created = api_create_screening_run(req)
+        pool.ingest(created)
+        digest = {
+            "run_id": created.get("run_id"),
+            "library_id": created.get("library_id"),
+            "source_type": created.get("source_type"),
+            "status": created.get("status"),
+            "cli_command": created.get("cli_command"),
+        }
+        return digest, {}, f"Queued bridged screening run {created.get('run_id')} for {len(pids)} hits vs {tgt_sym}"
+
+    if name == "get_screening_run":
+        from .engine.screening import get_run_dir
+        rid = str(args.get("run_id") or "").strip()
+        lim = max(1, min(50, int(args.get("limit") or 15)))
+        rdir = get_run_dir(rid)
+        rpath = rdir / "results.json"
+        mpath = rdir / "manifest.json"
+        if not rpath.exists():
+            if mpath.exists():
+                man = json.loads(mpath.read_text(encoding="utf-8"))
+                pool.ingest(man)
+                return {"run_id": rid, "overall_status": man.get("overall_status"), "results_ready": False}, {}, f"Run {rid} status={man.get('overall_status')}"
+            raise FileNotFoundError(f"Screening run {rid} not found")
+        data = json.loads(rpath.read_text(encoding="utf-8"))
+        comp = data.get("comparison") or {}
+        hits = (comp.get("hits") or [])[:lim]
+        pool.ingest(data)
+        tgt = data.get("target_context") or {}
+        st = data.get("structure_summary") or {}
+        table = {
+            "columns": [
+                {"key": "rank", "label": "#"},
+                {"key": "compound", "label": "Library Compound"},
+                {"key": "compound_dir", "label": "Compound Direction"},
+                {"key": "vina", "label": "Vina (kcal/mol)"},
+                {"key": "tdiki", "label": "T-DIKI Struct"},
+                {"key": "admet_tox", "label": "hERG / DILI"},
+                {"key": "verdict", "label": "Me-better Verdict"},
+            ],
+            "rows": [
+                {
+                    "rank": h.get("rank"),
+                    "compound": h.get("compound_id"),
+                    "compound_dir": f"{h.get('compound_functional_direction')} ({h.get('direction_alignment')})",
+                    "vina": _fmt_num((h.get("computational_binding_hypothesis") or {}).get("vina_affinity_kcal_mol"), 2),
+                    "tdiki": _fmt_num(((h.get("renal_safety_and_transporters") or {}).get("renal_injury_prediction") or {}).get("tdiki_struct"), 3),
+                    "admet_tox": (
+                        f"{_fmt_num((((h.get('general_admet') or {}).get('endpoints') or {}).get('hERG') or {}).get('value'), 2)} / "
+                        f"{_fmt_num((((h.get('general_admet') or {}).get('endpoints') or {}).get('DILI') or {}).get('value'), 2)}"
+                    ),
+                    "verdict": h.get("me_better_verdict"),
+                }
+                for h in hits
+            ],
+        }
+        facts = [
+            {"label": "Run ID", "value": rid},
+            {"label": "Target / Route", "value": f"{tgt.get('symbol')} ({comp.get('route')})"},
+            {"label": "Disease Direction", "value": str(tgt.get("disease_therapeutic_direction") or "unknown")},
+            {"label": "Structure Status", "value": str(st.get("status") or "unknown")},
+        ]
+        digest = {
+            "run_id": rid,
+            "overall_status": data.get("overall_status"),
+            "accounting": data.get("accounting"),
+            "target_context": tgt,
+            "structure_summary": {k: v for k, v in st.items() if k != "pockets"},
+            "pockets": (st.get("pockets") or [])[:3],
+            "hits": hits[:8],
+            "reference_benchmarks": comp.get("reference_benchmarks") or [],
+        }
+        ui = {
+            "table": table,
+            "facts": facts,
+            "screening_run": data,
+            "links": [{"label": "Open Target Page", "href": f"/target/?symbol={quote(str(tgt.get('symbol') or ''), safe='')}"}],
+        }
+        return digest, ui, f"Loaded screening run {rid} ({data.get('overall_status')}, {len(hits)} hits)"
 
     if name == "search_literature":
         entity = str(args.get("entity") or "").strip()
@@ -925,24 +1118,159 @@ def _build_deterministic_synthesis(
     tdiki_exp = artifacts.get("tdiki_explain") or {}
     reflections = [s["detail"] for s in steps if s.get("type") == "reflection"]
 
+    if skill_id == "metabolic-rescue":
+        mp = artifacts.get("metabolic_profile") or {}
+        admet = artifacts.get("admet_audit") or {}
+        sc = mp.get("scores") or {}
+        lines.append("### 1. Metabolic Risk Stratification & Pathway Z-Scores")
+        if mp:
+            mods = mp.get("functional_modules_z") or {}
+            mod_str = ", ".join(f"{k}={_fmt_num(v, 3)}" for k, v in mods.items())
+            mets = ", ".join(f"{m.get('name')} ({m.get('predicted_z_shift'):+})" for m in (mp.get("inferred_metabolite_shifts_top8") or [])[:4])
+            demo_txt = "with clinical age/sex/BMI calibration (pure baseline invariant)" if mp.get("demographics_applied") else "without clinical demographic adjustment"
+            lines.append(
+                f"CG-MetaFormer **{mp.get('track_used')}** scored calibrated warning probability **{sc.get('calibrated_warning_prob')}** "
+                f"(pure baseline={sc.get('pure_genetic_or_tx_prob')}, 600-signature tau={sc.get('gl_risk_tau')}, tier=**{sc.get('risk_tier')}**) {demo_txt}. "
+                f"Assessment: {mp.get('metabolic_phenotype_verdict')}. Module Z-scores: {mod_str}."
+                + (f" Leading predicted metabolite shifts: {mets}." if mets else "")
+            )
+        else:
+            lines.append("Evaluated metabolic therapeutic rescue across the 6,163 renal-active perturbation library using CG-MetaFormer and RTPS.")
+
+        lines.append("\n### 2. Dual-Benefit Therapeutic Rescue & Safety Gate")
+        if rows:
+            lines.append("| Rank | Candidate | RTPS | Risk Red. | dM2 (FAO) | dM5 (Fibrosis) | T-DIKI |")
+            lines.append("|---|---|---|---|---|---|---|")
+            for idx, r in enumerate(rows[:4], 1):
+                lines.append(
+                    f"| {idx} | {r.get('pert_iname') or r.get('pert_id')} | {_fmt_num(r.get('rtps'), 1)} | "
+                    f"{_fmt_num(r.get('risk_reduction'), 3)} | {_fmt_num(r.get('d_M2'), 3)} | {_fmt_num(r.get('d_M5'), 3)} | {r.get('tdiki_tier') or 'NA'} |"
+                )
+        if admet and admet.get("records"):
+            traps = admet.get("flagged_traps") or []
+            clean = admet.get("clean_candidates") or []
+            lines.append(
+                f"\n41-ADMET systemic audit across {admet.get('n_audited', 0)} prioritized hits quarantined {len(traps)} trap(s) "
+                f"({', '.join(traps[:4]) or 'none'}) and verified clean systemic profiles for {', '.join(clean[:4]) or 'top remaining leads'}."
+            )
+        _append_literature_section(lines, lits, trials, "### 3. Integrated Literature & Clinical Review")
+        lines.append("\n### 4. Translational Recommendation & Next Steps")
+        clean_lead = next(
+            (r for r in rows if (r.get("pert_iname") in (admet.get("clean_candidates") or [])) or (not admet.get("flagged_traps"))),
+            rows[0] if rows else None,
+        )
+        if clean_lead:
+            lines.append(
+                f"Prioritize **{clean_lead.get('pert_iname')}** (`{clean_lead.get('pert_id')}`, RTPS={_fmt_num(clean_lead.get('rtps'), 1)}, "
+                f"risk reduction={_fmt_num(clean_lead.get('risk_reduction'), 3)}) for human proximal tubule FAO and fibrosis rescue validation."
+            )
+        else:
+            lines.append("Validate metabolic pathway drivers in human renal proximal tubule cells before advancing rescue candidates.")
+        return "\n".join(lines).strip()
+
+    if skill_id == "target-admet-evaluation":
+        tgate = artifacts.get("target_gate") or {}
+        pqc = tgate.get("pocket_qc") or {}
+        sdir = tgate.get("stereo_direction") or {}
+        mb = artifacts.get("me_better") or {}
+        admet = artifacts.get("admet_audit") or {}
+        lines.append("### 1. Target Structure Gate & Mechanism Direction")
+        if pqc:
+            lines.append(
+                f"Structure quality gating for **{pqc.get('target_symbol')}** returned **{pqc.get('docking_gate')}**: {pqc.get('gate_reason')}. "
+                + (f"gnomAD LOEUF={(pqc.get('genetics_and_essentiality') or {}).get('gnomad_loeuf')}. " if (pqc.get('genetics_and_essentiality') or {}).get('gnomad_loeuf') is not None else "")
+            )
+        if sdir:
+            lines.append(
+                f"Target therapeutic direction is **{sdir.get('disease_therapeutic_direction')}** across {sdir.get('total_curated_mechanism_edges', 0)} 27-char stereochemically resolved edges."
+            )
+        lines.append("\n### 2. Screened Leads, 41-ADMET & Me-Better Comparison")
+        if mb:
+            lines.append(
+                f"Head-to-head comparison for **{mb.get('target')}** ({mb.get('lead_name')} vs. clinical reference {mb.get('ref_name')}, verdict=`{mb.get('verdict')}`): "
+                f"Vina={_fmt_num(mb.get('lead_vina_kcal_mol'), 2)} vs {_fmt_num(mb.get('ref_vina_kcal_mol'), 2)} kcal/mol, "
+                f"T-DIKI reduction={_fmt_num(mb.get('delta_tdiki_reduction'), 3)}, DILI reduction={_fmt_num(mb.get('delta_dili_reduction'), 3)}, "
+                f"hERG reduction={_fmt_num(mb.get('delta_herg_reduction'), 3)}, solubility gain={_fmt_num(mb.get('delta_solubility_gain'), 3)}."
+            )
+        elif admet and admet.get("records"):
+            lines.append(
+                f"41-ADMET safety audit evaluated {admet.get('n_audited', 0)} candidate(s), flagging {len(admet.get('flagged_traps') or [])} systemic trap(s)."
+            )
+        else:
+            lines.append("Docking poses were withheld where structure quality gates failed; rely on human genetics and transcriptional concordance.")
+        _append_literature_section(lines, lits, trials, "### 3. Integrated Literature & Clinical Review")
+        lines.append("\n### 4. Translational Recommendation & Next Steps")
+        if pqc.get("docking_gate", "").startswith("BLOCKED"):
+            lines.append(
+                f"Do not run automated docking on **{pqc.get('target_symbol')}** until cofactor/metal parameterization or loop modeling is curated manually; prioritize genetic and transcriptomic evidence instead."
+            )
+        elif mb:
+            lines.append(
+                f"Advance **{mb.get('lead_name')}** for SPR/MST direct binding confirmation and functional EC50/IC50 profiling alongside {mb.get('ref_name')}."
+            )
+        else:
+            lines.append("Proceed with SPR/CETSA binding confirmation and human proximal tubule safety assays for gate-passing leads.")
+        return "\n".join(lines).strip()
+
+    sr = artifacts.get("screening_run")
+    if sr and isinstance(sr, dict):
+        tgt = sr.get("target_context") or {}
+        st = sr.get("structure_summary") or {}
+        comp = sr.get("comparison") or {}
+        hits = comp.get("hits") or []
+        acc = sr.get("accounting") or {}
+        lines.append("### 1. Target Therapeutic Direction & Structure Gate")
+        lines.append(
+            f"Screening run `{sr.get('run_id')}` for **{tgt.get('symbol')}** (`{comp.get('route')}`, status=`{sr.get('overall_status')}`) "
+            f"evaluated {acc.get('n_screened', 0)}/{acc.get('n_input', 0)} user-library compounds. "
+            f"Target disease therapeutic direction is **{tgt.get('disease_therapeutic_direction', 'unknown')}**; structure status is **{st.get('status')}** ({st.get('structure_source')})."
+        )
+        lines.append("\n### 2. Prioritized Library Candidates & Mechanistic Hypotheses")
+        if hits:
+            lines.append("| Rank | Compound | Compound Direction | Pocket / Vina | T-DIKI Struct | Me-better Verdict |")
+            lines.append("|---|---|---|---|---|---|")
+            for h in hits[:5]:
+                dock = h.get("computational_binding_hypothesis") or {}
+                tdp = ((h.get("renal_safety_and_transporters") or {}).get("renal_injury_prediction") or {})
+                lines.append(
+                    f"| {h.get('rank')} | {h.get('compound_id')} | {h.get('compound_functional_direction')} ({h.get('direction_alignment')}) | "
+                    f"{dock.get('pocket_id') or '-'} / {_fmt_num(dock.get('vina_affinity_kcal_mol'), 2)} | "
+                    f"{_fmt_num(tdp.get('tdiki_struct'), 3)} | {h.get('me_better_verdict')} |"
+                )
+        else:
+            lines.append(f"No user-library hits prioritized (blocking reason: `{st.get('blocking_reason') or 'none'}`).")
+        lines.append("\n### 3. Safety, ADMET & Reference Benchmark Comparison")
+        if hits and (hits[0].get("reference_comparisons") or []):
+            rc0 = hits[0]["reference_comparisons"][0]
+            lines.append(
+                f"Comparing top hit **{hits[0]['compound_id']}** against reference **{rc0.get('reference_name')}** (`{rc0.get('verdict')}`): "
+                f"advantages=[{'; '.join(rc0.get('advantages') or ['none'])}]; regressions=[{'; '.join(rc0.get('regressions') or ['none'])}]."
+            )
+        else:
+            lines.append("No same-protocol reference drugs available; structure/ADMET predictions are computational hypotheses and knockdown/ECFP4 cues do not prove direct binding.")
+        lines.append("\n### 4. Recommended Validation Loop")
+        lines.append("Follow the 4-step experimental loop: (1) direct binding (SPR/MST/CETSA), (2) functional EC50/IC50 & Emax directionality, (3) site mutagenesis/competition, and (4) human renal cell safety & phenotype rescue.")
+        return "\n".join(lines).strip()
+
     if skill_id == "compound-compare" and comp_cmp and comp_cmp.get("compounds"):
         cps = comp_cmp["compounds"]
         hl = comp_cmp.get("highlights") or {}
-        lines.append("### 1. Head-to-Head Safety & Clinical Maturity")
+        lines.append("### 1. Head-to-Head Safety, ADMET & Clinical Maturity")
         names = " vs. ".join(f"**{c['pert_iname']}**" for c in cps)
         lines.append(
-            f"Comparing {names}, **{hl.get('safest_kidney')}** exhibits the lowest predicted nephrotoxicity profile across NephroSafe T-DIKI v2 and FDA DIRIL."
+            f"Comparing {names}, **{hl.get('safest_kidney')}** exhibits the lowest predicted nephrotoxicity profile across NephroSafe T-DIKI v3 and FDA DIRIL."
         )
-        lines.append("\n| Compound | pert_id | Phase | MoA | T-DIKI | DIRIL | ECM_fibrosis | Podocyte_slit |")
+        lines.append("\n| Compound | pert_id | Phase | MoA | T-DIKI v3 | DIRIL | ADMET | ECM_fibrosis |")
         lines.append("|---|---|---|---|---|---|---|---|")
         for c in cps:
             rm = c.get("renal_modules") or {}
+            ad = (c.get("admet_summary") or {}).get("verdict") or "—"
             lines.append(
                 f"| {c['pert_iname']} | `{c['pert_id']}` | {c['clinical_phase']} | {c['moa']} | "
-                f"{c['tdiki_tier']} ({_fmt_num(c.get('tdiki_prob'), 3)}) | {_fmt_diril(c.get('diril_label'))} | "
-                f"{_fmt_num(rm.get('ECM_fibrosis'), 2)} | {_fmt_num(rm.get('Podocyte_slit'), 2)} |"
+                f"{c['tdiki_tier']} ({_fmt_num(c.get('tdiki_prob'), 3)}) | {_fmt_diril(c.get('diril_label'))} | {ad} | "
+                f"{_fmt_num(rm.get('ECM_fibrosis'), 2)} |"
             )
-        lines.append("\n### 2. Mechanistic & Renal Module Trade-offs")
+        lines.append("\n### 2. Mechanistic, Metabolic & Renal Module Trade-offs")
         mod_parts = [
             f"**{c['pert_iname']}** shifts ECM_fibrosis={_fmt_num((c.get('renal_modules') or {}).get('ECM_fibrosis'), 2)}, "
             f"TGFb_SMAD={_fmt_num((c.get('renal_modules') or {}).get('TGFb_SMAD'), 2)}, "
@@ -962,19 +1290,40 @@ def _build_deterministic_synthesis(
         return "\n".join(lines).strip()
 
     if skill_id == "toxicity-rescue":
-        lines.append("### 1. NephroSafe Verdict & Attribution Rationale")
+        td_det = artifacts.get("tdiki_detail") or tdiki_exp
+        admet = artifacts.get("admet_audit") or {}
+        lines.append("### 1. NephroSafe T-DIKI v3 Verdict & Mechanistic Drivers")
         if prof:
             contribs = ", ".join(
                 f"`{c['feature']}` ({c['contribution']:+})"
-                for c in (tdiki_exp.get("top_contributions") or [])[:4]
+                for c in (td_det.get("top_contributions") or td_det.get("contributions") or [])[:4]
                 if c.get("feature") and c.get("contribution") is not None
+            )
+            tr_clues = td_det.get("transporter_activity_clues") or {}
+            tr_txt = (
+                f" Renal transporter clues: OAT1={_fmt_num(tr_clues.get('OAT1'), 2)}, OAT3={_fmt_num(tr_clues.get('OAT3'), 2)}, "
+                f"PT accum={_fmt_num(tr_clues.get('pt_accum_risk_clue'), 2)}."
+                if tr_clues else ""
             )
             lines.append(
                 f"**{prof.get('pert_iname')}** (`{prof.get('pert_id')}`, {prof.get('clinical_phase') or 'Preclinical'}, MoA: `{prof.get('moa') or '—'}`) "
-                f"carries a T-DIKI v2 risk tier of **{prof.get('tdiki_tier', 'NA')}** (p={_fmt_num(prof.get('tdiki_prob'), 3)}) with FDA DIRIL status **{_fmt_diril(prof.get('diril_label'))}**."
-                + (f" Attribution analysis highlights {contribs} as primary drivers of its predicted renal liability." if contribs else "")
+                f"carries a T-DIKI v3 risk tier of **{prof.get('tdiki_tier', 'NA')}** (p={_fmt_num(prof.get('tdiki_prob'), 3)}) with FDA DIRIL status **{_fmt_diril(prof.get('diril_label'))}**."
+                + tr_txt
+                + (f" Top drivers: {contribs}." if contribs else "")
             )
-        lines.append("\n### 2. Safer Structural Analog Rescue")
+        elif td_det and td_det.get("renal_injury_prediction"):
+            rp = td_det["renal_injury_prediction"]
+            lines.append(
+                f"External SMILES `{td_det.get('compound_id')}` received T-DIKI v3 tier **{rp.get('tdiki_tier')}** "
+                f"(prob={_fmt_num(rp.get('tdiki_struct'), 3)}, 3D={_fmt_num(rp.get('tdiki_3d'), 3)}, transporter={_fmt_num(rp.get('tdiki_transporter'), 3)})."
+            )
+        lines.append("\n### 2. Systemic 41-ADMET & Safer Analog Rescue")
+        if admet and admet.get("records"):
+            r0 = admet["records"][0]
+            lines.append(
+                f"41-ADMET audit verdict: **{r0.get('admet_verdict')}** "
+                + (f"(flags: {', '.join(r0.get('red_flags') or [])}). " if r0.get("red_flags") else "(no severe systemic traps). ")
+            )
         if reflections:
             lines.append(" ".join(reflections))
         if rows:
@@ -1017,8 +1366,8 @@ def _build_deterministic_synthesis(
 
     sec_titles = {
         "target-to-lead": (
-            "### 1. Target Nephron Biology & Direct Drugs",
-            "### 2. Knockdown-Mimicking Leads & Safety",
+            "### 1. Target Nephron Biology, Genetics & Structure Gate",
+            "### 2. Knockdown-Mimicking Leads, Direction & Safety",
             "### 3. Integrated Literature & Clinical Review",
             "### 4. Translational Recommendation & Next Steps",
         ),
@@ -1032,7 +1381,7 @@ def _build_deterministic_synthesis(
         skill_id,
         (
             "### 1. Executive Synthesis & Prioritized Candidates",
-            "### 2. Mechanistic & NephroSafe Rationale",
+            "### 2. Mechanistic, Metabolic & NephroSafe Rationale",
             "### 3. Integrated Literature & Clinical Review",
             "### 4. Translational Recommendation & Next Steps",
         ),
@@ -1064,6 +1413,30 @@ def _build_deterministic_synthesis(
             )
 
     lines.append(f"\n{sec_titles[1]}")
+    kb_notes = []
+    for cand in rows[:5]:
+        ke = cand.get("knowledge_evidence") or {}
+        if not isinstance(ke, dict) or not ke.get("has_knowledge_evidence"):
+            continue
+        parts = []
+        if ke.get("expr_kidney") is not None:
+            parts.append(f"kidney compartment expression={_fmt_num(ke['expr_kidney'], 3)}")
+        if ke.get("mimicry") is not None:
+            parts.append(f"genetic knockdown mimicry={_fmt_num(ke['mimicry'], 3)}")
+        if ke.get("genetic_causal") is not None:
+            gc_str = f"human renal genetic causality={_fmt_num(ke['genetic_causal'], 3)}"
+            if ke.get("tissue_specificity_class"):
+                gc_str += f" ({ke['tissue_specificity_class']})"
+            if ke.get("gnomad_loeuf_min") is not None:
+                gc_str += f", LOEUF={_fmt_num(ke['gnomad_loeuf_min'], 2)}"
+            parts.append(gc_str)
+        if parts:
+            kb_notes.append(f"- **{cand.get('pert_iname') or cand.get('pert_id')}**: " + "; ".join(parts))
+    if kb_notes:
+        lines.append(
+            "Knowledge-base target evidence (reported separately from the fair 2-term RTPS ranking of RenalConn and T-DIKI):"
+        )
+        lines.extend(kb_notes)
     if prof:
         pws = ", ".join(f"{k} ({v})" for k, v in list((prof.get("top_progeny") or {}).items())[:4]) or "none"
         mods = ", ".join(f"{k} ({v})" for k, v in list((prof.get("top_renal_modules") or {}).items())[:3]) or "none"
@@ -1071,10 +1444,10 @@ def _build_deterministic_synthesis(
         lines.append(
             f"The leading candidate **{prof.get('pert_iname')}** (`{prof.get('pert_id')}`) acts as a {prof.get('moa') or 'compound with unannotated mechanism'} "
             f"(molecular targets: {tgs}) and carries a predicted T-DIKI nephrotoxicity risk tier of **{prof.get('tdiki_tier', 'NA')}** (probability {_fmt_num(prof.get('tdiki_prob'), 3)}). "
-            f"Within the kidney-context perturbation signature (K-PRL), its primary PROGENy signaling shifts include {pws}, with key renal pathology module effects across {mods}."
+            f"Within the perturbation signature, its primary PROGENy signaling shifts include {pws}, with key renal pathology module effects across {mods}."
         )
     else:
-        lines.append("Review the ranked candidates table and supporting evidence tabs below for detailed pathway and K-PRL metrics.")
+        lines.append("Review the ranked candidates table and supporting evidence tabs below for detailed pathway and perturbation metrics.")
 
     _append_literature_section(lines, lits, trials, sec_titles[2])
 
@@ -1146,6 +1519,7 @@ def _run_deterministic_skill(
     include_literature: bool,
     emit,
     cancel_event: threading.Event | None,
+    attachments: dict | None = None,
 ) -> tuple[dict, list[dict]]:
     steps: list[dict] = []
     artifacts: dict = {
@@ -1154,11 +1528,19 @@ def _run_deterministic_skill(
         "links": [],
         "facts": [],
         "table": {"columns": [], "rows": []},
-        "kprl_table": None,
         "comparison": None,
         "raw_rows": [],
+        "policy_gates": [],
+        "tdiki_detail": None,
+        "metabolic_profile": None,
+        "admet_audit": None,
+        "admet_table": None,
+        "target_gate": None,
+        "me_better": None,
+        "target_screening": None,
     }
     step_no = 0
+    att = attachments or {}
 
     def cancelled() -> bool:
         return bool(cancel_event and cancel_event.is_set())
@@ -1172,7 +1554,7 @@ def _run_deterministic_skill(
         args_brief = ", ".join(f"{k}={str(v)[:36]}" for k, v in args.items() if v is not None)
         emit("tool_start", {"step": step_no, "tool": tool_name, "args": args_brief})
         digest, ui, summary = _execute_tool(
-            tool_name, args, tools, session_state, pool, include_literature
+            tool_name, args, tools, session_state, pool, include_literature, attachments=att
         )
         ms = _ms(t0)
         if ui.get("table") and ui["table"].get("rows"):
@@ -1181,10 +1563,29 @@ def _run_deterministic_skill(
             artifacts["raw_rows"] = ui["raw_rows"]
         if ui.get("facts"):
             artifacts["facts"] = ui["facts"]
-        if ui.get("kprl_table"):
-            artifacts["kprl_table"] = ui["kprl_table"]
         if ui.get("comparison"):
             artifacts["comparison"] = ui["comparison"]
+        if ui.get("screening_run"):
+            artifacts["screening_run"] = ui["screening_run"]
+        if ui.get("tdiki_detail"):
+            artifacts["tdiki_detail"] = ui["tdiki_detail"]
+        if ui.get("metabolic_profile"):
+            artifacts["metabolic_profile"] = ui["metabolic_profile"]
+        if ui.get("admet_audit"):
+            artifacts["admet_audit"] = ui["admet_audit"]
+        if ui.get("admet_table"):
+            artifacts["admet_table"] = ui["admet_table"]
+        if ui.get("target_gate"):
+            tg = artifacts.get("target_gate") or {}
+            tg.update(ui["target_gate"])
+            artifacts["target_gate"] = tg
+        if ui.get("me_better"):
+            artifacts["me_better"] = ui["me_better"]
+        if ui.get("target_screening"):
+            artifacts["target_screening"] = ui["target_screening"]
+        for g in ui.get("policy_gates") or []:
+            artifacts["policy_gates"].append(g)
+            emit("policy_gate", g)
         if ui.get("literature"):
             artifacts["literature"].append(ui["literature"])
         if ui.get("clinical_trials"):
@@ -1225,7 +1626,7 @@ def _run_deterministic_skill(
                 {
                     "up_genes": up,
                     "down_genes": dn,
-                    "context": params.get("context") or "kprl",
+                    "context": params.get("context") or "pan",
                     "kidney_compartment": params.get("kidney_compartment"),
                     "approved_only": bool(flt.get("approved_only")),
                     "max_diki_tier": flt.get("max_diki_tier"),
@@ -1258,7 +1659,7 @@ def _run_deterministic_skill(
                 call_and_emit("score_gene_signature", {
                     "up_genes": params.get("up_genes") or [],
                     "down_genes": params.get("down_genes") or [],
-                    "context": params.get("context") or "kprl",
+                    "context": params.get("context") or "pan",
                     "approved_only": True,
                     "max_diki_tier": "Low",
                     "top_k": 15,
@@ -1271,7 +1672,19 @@ def _run_deterministic_skill(
             return artifacts, steps
 
         safe_cands = _first_safe_candidates(artifacts.get("raw_rows") or [], limit=2)
-        if safe_cands:
+        # Cross-engine escalation when metabolic/FAO or 41-ADMET safety requested
+        if not cancelled() and re.search(r"\b(fao|metabolic|cg-?metaformer|lipotox|dual[- ]?benefit)\b", query, re.I):
+            focus_m = "M2" if re.search(r"\bfao\b|fatty\s+acid", query, re.I) else ("M5" if re.search(r"fibros|lipotox", query, re.I) else None)
+            dual_dig = call_and_emit("screen_dual_benefit_rescue", {"focus_module": focus_m, "max_tdiki_tier": "Moderate", "top_k": 12})
+            if dual_dig and dual_dig.get("artifact_handle") and not cancelled():
+                aud_dig = call_and_emit("audit_admet_41", {"artifact_ref": f"{dual_dig['artifact_handle']}:top8"})
+                clean_names = (aud_dig or {}).get("clean_candidates") or []
+                if clean_names:
+                    safe_cands = [(c, c) for c in clean_names[:2]]
+        elif not cancelled() and re.search(r"\b(admet|herg|dili|ames|clintox)\b", query, re.I) and safe_cands:
+            call_and_emit("audit_admet_41", {"compounds": [c[1] for c in safe_cands]})
+
+        if safe_cands and not cancelled():
             pid0, nm0 = safe_cands[0]
             emit("thinking", {"text": f"Profiling #1 candidate ({nm0} [{pid0}]) and synthesizing real-world kidney literature & clinical trials."})
             artifacts["profile"] = call_and_emit("profile_compound", {"token": pid0})
@@ -1280,19 +1693,162 @@ def _run_deterministic_skill(
                     call_and_emit("search_literature", {"entity": nm, "disease_context": disease_ctx, "include_safety": True, "max_papers": 5})
                     call_and_emit("search_clinical_trials", {"compound": nm, "condition": disease_ctx, "max_trials": 4})
 
+    elif skill.id == "metabolic-rescue":
+        from .agent import _extract_pathway_targets, _parse_signature, CASE_NAMES
+        up_p, dn_p = _parse_signature(query)
+        up = att.get("up_genes") or up_p
+        dn = att.get("down_genes") or dn_p
+        case_hit = next((c for c in CASE_NAMES if re.search(rf"\b{c}\b", query, re.I)), None)
+        if case_hit and not cancelled():
+            call_and_emit("run_cohort_case", {"case_id": case_hit, "approved_only": bool(re.search(r"approved", query, re.I)), "max_diki_tier": "Moderate", "top_k": 15})
+        is_dna = bool(
+            att.get("variants_text")
+            or att.get("sample_id")
+            or re.search(r"\b(dna|vcf|hg00403|germline|variant|ancestry)\b", query, re.I)
+        )
+        m_age = re.search(r"\bage\s*[:=]?\s*(\d{2,3})\b", query, re.I)
+        m_bmi = re.search(r"\bbmi\s*[:=]?\s*(\d{2}(?:\.\d+)?)\b", query, re.I)
+        age_v = att.get("age") if att.get("age") is not None else (float(m_age.group(1)) if m_age else None)
+        bmi_v = att.get("bmi") if att.get("bmi") is not None else (float(m_bmi.group(1)) if m_bmi else None)
+        sex_v = att.get("sex")
+
+        mp_dig = None
+        if is_dna:
+            emit("thinking", {"text": "Running CG-MetaFormer Track-G germline DNA risk prediction (pure baseline invariance + demographic calibration)."})
+            mp_dig = call_and_emit("predict_metabolic_risk_dna", {
+                "sample_id": att.get("sample_id") or "HG00403",
+                "ancestry": att.get("ancestry") or "EAS",
+                "age": age_v, "sex": sex_v, "bmi": bmi_v,
+            })
+        elif up or dn or att.get("expression_map"):
+            emit("thinking", {"text": "Running CG-MetaFormer Track-T metabolic risk stratification across M1-M5 pathways and 96 metabolites."})
+            mp_dig = call_and_emit("predict_metabolic_risk_rna", {
+                "up_genes": up, "down_genes": dn,
+                "sample_source": att.get("sample_source") or "kidney_biopsy",
+                "age": age_v, "sex": sex_v, "bmi": bmi_v,
+            })
+
+        # Non-metabolic vs Metabolic branch
+        is_non_metabolic = False
+        if mp_dig:
+            mods = mp_dig.get("functional_modules_z") or {}
+            if all(float(v) <= 0.0 for v in mods.values()) and (mp_dig.get("scores") or {}).get("calibrated_warning_prob", 0.0) < 0.25:
+                is_non_metabolic = True
+
+        if is_non_metabolic and not cancelled():
+            ref_txt = "CG-MetaFormer classified signature as non-metabolic (negative M1-M5 Z-scores); branching to RTPS transcriptomic reversal instead of metabolic rescue."
+            emit("reflection", {"text": ref_txt})
+            steps.append({"step": step_no + 0.5, "type": "reflection", "name": "Non-metabolic branch", "tool": "cg_metaformer_branch", "status": "done", "detail": ref_txt, "ms": 0.0})
+            if up and dn:
+                call_and_emit("score_gene_signature", {"up_genes": up, "down_genes": dn, "max_diki_tier": "Low", "top_k": 15})
+        elif not cancelled():
+            focus_m = None
+            if re.search(r"\b(m2|fao|fatty\s+acid)\b", query, re.I):
+                focus_m = "M2"
+            elif re.search(r"\b(m5|fibros|lipotox)\b", query, re.I):
+                focus_m = "M5"
+            elif mp_dig:
+                mods = mp_dig.get("functional_modules_z") or {}
+                worst = max(mods.items(), key=lambda kv: float(kv[1]), default=("", 0.0))
+                if float(worst[1]) > 0.05:
+                    focus_m = worst[0].split("_", 1)[0]
+            emit("thinking", {"text": f"Co-screening 6,163 renal-active drugs for dual RTPS reversal + CG-MetaFormer rescue (focus={focus_m or 'all'}) and auditing 41-ADMET."})
+            dual_dig = call_and_emit("screen_dual_benefit_rescue", {
+                "focus_module": focus_m,
+                "approved_only": bool(re.search(r"approved", query, re.I)),
+                "max_tdiki_tier": "Moderate",
+                "top_k": 15,
+            })
+            if dual_dig and dual_dig.get("artifact_handle") and not cancelled():
+                aud_dig = call_and_emit("audit_admet_41", {"artifact_ref": f"{dual_dig['artifact_handle']}:top8"})
+                clean_list = (aud_dig or {}).get("clean_candidates") or []
+                lead_tok = clean_list[0] if clean_list else ((dual_dig.get("results") or [{}])[0].get("pert_iname"))
+                if lead_tok and not cancelled():
+                    artifacts["profile"] = call_and_emit("profile_compound", {"token": lead_tok})
+                    if include_literature and not cancelled():
+                        call_and_emit("search_literature", {"entity": lead_tok, "disease_context": "diabetic kidney disease", "include_safety": True, "max_papers": 5})
+                        call_and_emit("search_clinical_trials", {"compound": lead_tok, "condition": "diabetic kidney disease", "max_trials": 4})
+
+    elif skill.id == "target-admet-evaluation":
+        run_id_param = params.get("run_id")
+        if run_id_param:
+            sr_dig = call_and_emit("query_target_screening_results", {"target_or_run_id": run_id_param, "top_k": 12})
+            sym = ((sr_dig or {}).get("target_context") or {}).get("symbol")
+            if sym and not cancelled():
+                call_and_emit("inspect_target_structure_and_pockets", {"target_symbol": sym})
+                call_and_emit("check_stereo_and_direction", {"target_symbol": sym})
+                if sym in ("TGFBR1", "NR3C2", "PPARA", "JAK2"):
+                    call_and_emit("compare_me_better_vs_clinical_ref", {"target_symbol": sym})
+                    call_and_emit("audit_admet_41", {"artifact_ref": f"{sr_dig['artifact_handle']}:top5"})
+            return artifacts, steps
+
+        m_sym = re.search(r"\b(TGFBR1|NR3C2|PPARA|PPARG|JAK2|ACE|SLC5A2|BRD4|PDE5A|ROCK2|MAPK14|TYK2|GSK3B)\b", query, re.I)
+        sym = m_sym.group(1).upper() if m_sym else ""
+        if not sym:
+            m_g = re.findall(r"\b([A-Z][A-Z0-9]{1,8})\b", query)
+            sym = next((g for g in m_g if g not in {"ADMET", "HERG", "DILI", "AMES", "RMSD", "PDB", "LOEUF", "LOF", "GOF"}), "")
+        if not sym:
+            # Pure ADMET audit on compounds without a target
+            cands = resolve_session_references(query, session_state, tools["find_compound"])
+            if cands:
+                call_and_emit("audit_admet_41", {"compounds": cands[:8]})
+                return artifacts, steps
+            raise ValueError("Please specify a target gene symbol (e.g. TGFBR1, NR3C2, PPARA, JAK2, ACE) or compound names.")
+
+        emit("thinking", {"text": f"Running structure pocket QC gate and 27-char stereochemical direction checks for {sym}."})
+        pqc = call_and_emit("inspect_target_structure_and_pockets", {"target_symbol": sym})
+        cands = resolve_session_references(query, session_state, tools["find_compound"])
+        call_and_emit("check_stereo_and_direction", {"target_symbol": sym, "compounds": cands[:4] or None})
+
+        if (pqc or {}).get("docking_gate", "").startswith("BLOCKED"):
+            ref_txt = f"Structure Pocket Gate BLOCKED docking for {sym}: {pqc.get('gate_reason')}. Pivoting to human genetics & knockdown mimicry."
+            emit("reflection", {"text": ref_txt})
+            steps.append({"step": step_no + 0.5, "type": "reflection", "name": "Pocket gate stop", "tool": "pocket_qc_gate", "status": "done", "detail": ref_txt, "ms": 0.0})
+            if not cancelled():
+                call_and_emit("profile_target", {"symbol": sym, "top_k": 10})
+        elif sym in ("TGFBR1", "NR3C2", "PPARA", "JAK2") and not cancelled():
+            sr_dig = call_and_emit("query_target_screening_results", {"target_or_run_id": sym, "top_k": 12})
+            mb_dig = call_and_emit("compare_me_better_vs_clinical_ref", {"target_symbol": sym})
+            lead_nm = (mb_dig or {}).get("lead_name")
+            ref_nm = (mb_dig or {}).get("ref_name")
+            audit_list = [x for x in (lead_nm, ref_nm) if x]
+            if audit_list and not cancelled():
+                call_and_emit("audit_admet_41", {"compounds": audit_list})
+            if include_literature and lead_nm and not cancelled():
+                call_and_emit("search_literature", {"entity": sym, "disease_context": disease_ctx, "include_safety": False, "max_papers": 4})
+                call_and_emit("search_literature", {"entity": lead_nm, "disease_context": disease_ctx, "include_safety": True, "max_papers": 4})
+                call_and_emit("search_clinical_trials", {"compound": lead_nm, "condition": disease_ctx, "max_trials": 3})
+
     elif skill.id == "toxicity-rescue":
+        from .agent import _extract_smiles
+        smiles_in = params.get("smiles") or att.get("smiles") or _extract_smiles(query)
         refs = resolve_session_references(query, session_state, tools["find_compound"])
         tok = refs[0] if refs else (params.get("compound") or "")
-        if not tok:
+        if not tok and not smiles_in:
             cands = _extract_compound_candidates(query)
             tok = cands[0] if cands else query.strip()
-        emit("thinking", {"text": f"Auditing NephroSafe risk for '{tok}' and checking structural rescue options."})
+
+        if smiles_in and not tok:
+            emit("thinking", {"text": "Scoring external SMILES with frozen T-DIKI v3 (3D ionization & 6 renal transporters), auditing 41-ADMET, and finding safer analogs."})
+            td_sm = call_and_emit("score_smiles_tdiki", {"smiles": [smiles_in]})
+            call_and_emit("audit_admet_41", {"smiles": [smiles_in]})
+            call_and_emit("find_safe_analogs", {"smiles": smiles_in, "max_diki_tier": "Low", "top_k": 10})
+            if include_literature and not cancelled():
+                first_res = ((td_sm or {}).get("results") or [{}])[0]
+                m_name = first_res.get("matched_library_name")
+                if m_name:
+                    call_and_emit("search_literature", {"entity": m_name, "disease_context": disease_ctx, "include_safety": True, "max_papers": 5})
+            return artifacts, steps
+
+        emit("thinking", {"text": f"Auditing T-DIKI v3 risk and 41-ADMET profile for '{tok}' and checking structural rescue options."})
         prof = call_and_emit("profile_compound", {"token": tok})
         artifacts["profile"] = prof
         target_name = (prof or {}).get("pert_iname") or tok
         target_pid = (prof or {}).get("pert_id") or target_name
         if not cancelled():
-            artifacts["tdiki_explain"] = call_and_emit("explain_tdiki", {"token": target_pid, "top_n": 8})
+            artifacts["tdiki_explain"] = call_and_emit("explain_tdiki", {"token": target_pid, "top_n": 10})
+        if not cancelled():
+            call_and_emit("audit_admet_41", {"compounds": [target_pid]})
         need_rescue = (
             (prof or {}).get("tdiki_tier") in ("High", "Moderate")
             or (prof or {}).get("diril_label") == 1
@@ -1308,6 +1864,14 @@ def _run_deterministic_skill(
             call_and_emit("search_clinical_trials", {"compound": target_name, "condition": disease_ctx, "max_trials": 4})
 
     elif skill.id == "target-to-lead":
+        run_id_param = params.get("run_id")
+        if run_id_param:
+            emit("thinking", {"text": f"Loading deterministic screening run {run_id_param} and target mechanism edges."})
+            sr_dig = call_and_emit("get_screening_run", {"run_id": run_id_param, "limit": 15})
+            sym_from_run = ((sr_dig or {}).get("target_context") or {}).get("symbol")
+            if sym_from_run and not cancelled():
+                call_and_emit("get_target_mechanism_edges", {"symbol": sym_from_run})
+            return artifacts, steps
         gene = params.get("gene") or ""
         if not gene:
             m_g = re.findall(r"\b([A-Z][A-Z0-9]{1,8})\b", query)
@@ -1383,12 +1947,56 @@ def _run_deterministic_skill(
     return artifacts, steps
 
 
+def _collect_ui_artifacts(tname: str, digest: dict, ui: dict, artifacts: dict, emit) -> None:
+    if ui.get("table") and ui["table"].get("rows"):
+        artifacts["table"] = ui["table"]
+    if ui.get("raw_rows"):
+        artifacts["raw_rows"] = ui["raw_rows"]
+    if ui.get("facts"):
+        artifacts["facts"] = ui["facts"]
+    if ui.get("comparison"):
+        artifacts["comparison"] = ui["comparison"]
+    if ui.get("screening_run"):
+        artifacts["screening_run"] = ui["screening_run"]
+    if ui.get("tdiki_detail"):
+        artifacts["tdiki_detail"] = ui["tdiki_detail"]
+    if ui.get("metabolic_profile"):
+        artifacts["metabolic_profile"] = ui["metabolic_profile"]
+    if ui.get("admet_audit"):
+        artifacts["admet_audit"] = ui["admet_audit"]
+    if ui.get("admet_table"):
+        artifacts["admet_table"] = ui["admet_table"]
+    if ui.get("target_gate"):
+        tg = artifacts.get("target_gate") or {}
+        tg.update(ui["target_gate"])
+        artifacts["target_gate"] = tg
+    if ui.get("me_better"):
+        artifacts["me_better"] = ui["me_better"]
+    if ui.get("target_screening"):
+        artifacts["target_screening"] = ui["target_screening"]
+    for g in ui.get("policy_gates") or []:
+        artifacts.setdefault("policy_gates", []).append(g)
+        emit("policy_gate", g)
+    if ui.get("literature"):
+        artifacts["literature"].append(ui["literature"])
+    if ui.get("clinical_trials"):
+        artifacts["clinical_trials"].append(ui["clinical_trials"])
+    if tname == "profile_compound":
+        artifacts["profile"] = digest
+    elif tname == "explain_tdiki":
+        artifacts["tdiki_explain"] = digest
+    for lk in ui.get("links") or []:
+        if lk not in artifacts["links"]:
+            artifacts["links"].append(lk)
+
+
 # ---------------------------------------------------------------------------
 # DeepSeek ReAct Multi-Step Loop
 # ---------------------------------------------------------------------------
 def _run_deepseek_react(
     query: str,
     skill,
+    route_meta: dict,
     tools: dict,
     session_state: dict,
     pool: EvidencePool,
@@ -1396,26 +2004,44 @@ def _run_deepseek_react(
     client_ip: str,
     emit,
     cancel_event: threading.Event | None,
+    attachments: dict | None = None,
 ) -> tuple[str, dict, list[dict], dict, bool]:
-    """Execute bounded ReAct tool loop via DeepSeek; returns (summary, artifacts, steps, usage, fallback_used)."""
+    """Execute bounded policy-gated ReAct loop via DeepSeek."""
     from openai import OpenAI
 
     policy = get_policy()
     api_key = os.environ.get("DEEPSEEK_API_KEY", "").strip()
-    client = OpenAI(api_key=api_key, base_url=policy.base_url, timeout=25.0)
+    client = OpenAI(api_key=api_key, base_url=policy.base_url, timeout=30.0)
 
-    sys_prompt = build_system_prompt(skill, session_state, include_literature=include_literature)
-    messages = [
-        {"role": "system", "content": sys_prompt},
-        {"role": "user", "content": query},
-    ]
-
-    allowed_names = list(skill.allowed_tools)
+    allowed_names = list(route_meta.get("unlocked_tools") or skill.allowed_tools)
     if not include_literature:
         allowed_names = [t for t in allowed_names if t not in ("search_literature", "search_clinical_trials")]
     tool_defs = [TOOL_SCHEMAS[t] for t in allowed_names if t in TOOL_SCHEMAS]
 
-    max_iters = min(skill.max_steps, policy.max_steps_ceiling)
+    is_multi = bool(route_meta.get("is_multi_engine"))
+    sys_prompt = build_system_prompt(
+        skill, session_state, include_literature=include_literature,
+        active_tools=allowed_names, is_multi_engine=is_multi,
+    )
+    user_msg = query
+    if attachments:
+        att_meta = []
+        if attachments.get("variants_text"):
+            att_meta.append(f"germline_variants_lines={len(str(attachments['variants_text']).splitlines())}")
+        if attachments.get("expression_map"):
+            att_meta.append(f"rna_expression_genes={len(attachments['expression_map'])}")
+        for k in ("sample_id", "ancestry", "sample_source", "age", "sex", "bmi", "smiles"):
+            if attachments.get(k) is not None:
+                att_meta.append(f"{k}={attachments[k]}")
+        if att_meta:
+            user_msg += f"\n\n[Attached Structured Inputs (handled automatically by tools): {', '.join(att_meta)}]"
+
+    messages = [
+        {"role": "system", "content": sys_prompt},
+        {"role": "user", "content": user_msg},
+    ]
+
+    max_iters = min(int(route_meta.get("max_steps") or skill.max_steps), policy.max_steps_ceiling)
     t_start = time.perf_counter()
     usage = {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0}
     quota_recorded = False
@@ -1428,13 +2054,21 @@ def _run_deepseek_react(
         "links": [],
         "facts": [],
         "table": {"columns": [], "rows": []},
-        "kprl_table": None,
         "comparison": None,
         "raw_rows": [],
+        "policy_gates": [],
+        "tdiki_detail": None,
+        "metabolic_profile": None,
+        "admet_audit": None,
+        "admet_table": None,
+        "target_gate": None,
+        "me_better": None,
+        "target_screening": None,
     }
     step_no = 0
     draft_answer = ""
     nudge_sent = False
+    gate_nudge_sent = False
 
     def call_llm(with_tools: bool, max_tok: int):
         nonlocal quota_recorded
@@ -1479,16 +2113,34 @@ def _run_deepseek_react(
         tool_calls = getattr(msg, "tool_calls", None) or []
 
         if not tool_calls:
-            # Guard: ensure the agent actually used tools before finalizing
             if not used_tool_names and not nudge_sent:
                 nudge_sent = True
                 messages.append({"role": "assistant", "content": content})
                 messages.append({
                     "role": "user",
-                    "content": "Execute the required tool(s) for this Skill first before writing the final answer.",
+                    "content": "Execute the required tool(s) for this workflow first before writing the final answer.",
                 })
                 continue
-            # Guard: nudge once for missing literature if Skill requires it and budget remains
+            # Code-level Policy-Gate check: enforce Gate 1 or Gate 2 before finalizing if budget remains
+            pending_gate_1 = any(
+                g.get("gate") == "GATE_1_KIDNEY_SAFETY" and g.get("status") == "ACTION_REQUIRED"
+                for g in (artifacts.get("policy_gates") or [])[-2:]
+            )
+            need_gate_2 = (
+                "screen_dual_benefit_rescue" in used_tool_names
+                and "audit_admet_41" in allowed_names
+                and "audit_admet_41" not in used_tool_names
+            )
+            if (pending_gate_1 or need_gate_2) and not gate_nudge_sent and it < max_iters - 1:
+                gate_nudge_sent = True
+                directive = (
+                    "Kidney Safety Gate (Gate 1) flagged High T-DIKI / DIRIL=1 hits in top results. Re-screen with max_diki_tier='Low' or call find_safe_analogs before finalizing."
+                    if pending_gate_1
+                    else "Policy Gate 2 requires calling audit_admet_41 on your dual-benefit handle (e.g. artifact_ref='$dual_1:top8') to quarantine systemic traps before finalizing."
+                )
+                messages.append({"role": "assistant", "content": content})
+                messages.append({"role": "user", "content": directive})
+                continue
             if (
                 include_literature
                 and skill.requires_literature
@@ -1558,31 +2210,11 @@ def _run_deepseek_react(
             emit("tool_start", {"step": step_no, "tool": tname, "args": args_brief})
             try:
                 digest, ui, summary = _execute_tool(
-                    tname, targs, tools, session_state, pool, include_literature
+                    tname, targs, tools, session_state, pool, include_literature, attachments=attachments
                 )
                 used_tool_names.add(tname)
                 ms = _ms(t0)
-                if ui.get("table") and ui["table"].get("rows"):
-                    artifacts["table"] = ui["table"]
-                if ui.get("raw_rows"):
-                    artifacts["raw_rows"] = ui["raw_rows"]
-                if ui.get("facts"):
-                    artifacts["facts"] = ui["facts"]
-                if ui.get("kprl_table"):
-                    artifacts["kprl_table"] = ui["kprl_table"]
-                if ui.get("comparison"):
-                    artifacts["comparison"] = ui["comparison"]
-                if ui.get("literature"):
-                    artifacts["literature"].append(ui["literature"])
-                if ui.get("clinical_trials"):
-                    artifacts["clinical_trials"].append(ui["clinical_trials"])
-                if tname == "profile_compound":
-                    artifacts["profile"] = digest
-                elif tname == "explain_tdiki":
-                    artifacts["tdiki_explain"] = digest
-                for lk in ui.get("links") or []:
-                    if lk not in artifacts["links"]:
-                        artifacts["links"].append(lk)
+                _collect_ui_artifacts(tname, digest, ui, artifacts, emit)
 
                 steps.append({"step": step_no, "type": "tool", "name": tname, "tool": tname, "status": "done", "detail": summary, "ms": ms})
                 emit("tool_result", {"step": step_no, "tool": tname, "status": "done", "ms": ms, "detail": summary, **ui})
@@ -1643,6 +2275,7 @@ def execute_agent_stream(
     include_literature: bool = True,
     client_ip: str = "local",
     cancel_event: threading.Event | None = None,
+    attachments: dict | None = None,
 ) -> dict:
     """Execute one multi-step turn, invoking `emit(event_name, data_dict)` in real time."""
     t_total = time.perf_counter()
@@ -1688,7 +2321,13 @@ def execute_agent_stream(
         emit("done", payload)
         return payload
 
-    skill, route_meta = select_skill(clean_q, session_state=session_state, preferred_skill=skill_id)
+    skill, route_meta = select_orchestration_plan(
+        clean_q,
+        session_state=session_state,
+        preferred_skill=skill_id,
+        include_literature=include_literature,
+        attachments=attachments,
+    )
     if skill is None:
         emit("skill_selected", {"skill_id": "out_of_scope", "skill_name": "Scope Guardrail", "reason": route_meta.get("reason")})
         payload = {
@@ -1698,11 +2337,11 @@ def execute_agent_stream(
             "skill_id": "out_of_scope",
             "skill_name": "Scope Guardrail",
             "mode_effective": mode_effective,
-            "summary": route_meta.get("reason") or "This question is outside NephroPerturb's kidney drug-repurposing scope.",
-            "links": [{"label": "Browse Cohorts", "href": "/cases/"}, {"label": "Signature Workbench", "href": "/workbench/"}],
+            "summary": route_meta.get("reason") or "This question is outside RenalKB–NephroAgent's kidney drug-discovery scope.",
+            "links": [{"label": "Browse Cohorts", "href": "/cases/"}, {"label": "Metabolic Risk Lab", "href": "/metabolic-risk/"}],
             "suggestions": [
                 "Find reversal drugs for the DKD glomeruli case and verify literature",
-                "Is tacrolimus nephrotoxic? Find safer Low T-DIKI analogs",
+                "Assess early metabolic risk for HG00403 germline DNA with age 62 and BMI 32",
                 "Compare dexamethasone and losartan",
             ],
             "elapsed_ms": _ms(t_total),
@@ -1710,14 +2349,16 @@ def execute_agent_stream(
         emit("done", payload)
         return payload
 
+    unlocked = list(route_meta.get("unlocked_tools") or skill.allowed_tools)
     emit("skill_selected", {
         "skill_id": skill.id,
         "skill_name": skill.name,
         "short_label": skill.short_label,
         "color": skill.color,
         "reason": route_meta.get("reason"),
-        "max_steps": skill.max_steps,
-        "allowed_tools": list(skill.allowed_tools),
+        "is_multi_engine": bool(route_meta.get("is_multi_engine")),
+        "max_steps": int(route_meta.get("max_steps") or skill.max_steps),
+        "allowed_tools": unlocked,
     })
 
     # Seed EvidencePool with session ledger so follow-up citations verify cleanly
@@ -1739,8 +2380,8 @@ def execute_agent_stream(
     if use_deepseek:
         try:
             summary, artifacts, steps, usage, fallback_used = _run_deepseek_react(
-                clean_q, skill, tools, session_state, pool, include_literature,
-                client_ip, emit, cancel_event,
+                clean_q, skill, route_meta, tools, session_state, pool, include_literature,
+                client_ip, emit, cancel_event, attachments=attachments,
             )
         except Exception as exc:
             llm_error = str(exc)[:180]
@@ -1752,7 +2393,7 @@ def execute_agent_stream(
         try:
             artifacts, steps = _run_deterministic_skill(
                 clean_q, skill, route_meta, tools, session_state, pool,
-                include_literature, emit, cancel_event,
+                include_literature, emit, cancel_event, attachments=attachments,
             )
             summary = _build_deterministic_synthesis(skill.id, artifacts, steps)
         except Exception as exc:
@@ -1816,8 +2457,16 @@ def execute_agent_stream(
         "steps": steps,
         "facts": artifacts.get("facts") or [],
         "table": artifacts.get("table") or {"columns": [], "rows": []},
-        "kprl_table": artifacts.get("kprl_table"),
         "comparison": artifacts.get("comparison"),
+        "tdiki_detail": artifacts.get("tdiki_detail"),
+        "metabolic_profile": artifacts.get("metabolic_profile"),
+        "admet_audit": artifacts.get("admet_audit"),
+        "admet_table": artifacts.get("admet_table"),
+        "target_gate": artifacts.get("target_gate"),
+        "me_better": artifacts.get("me_better"),
+        "target_screening": artifacts.get("target_screening"),
+        "policy_gates": artifacts.get("policy_gates") or [],
+        "is_multi_engine": bool(route_meta.get("is_multi_engine")),
         "literature": artifacts.get("literature") or [],
         "clinical_trials": artifacts.get("clinical_trials") or [],
         "references": references,
@@ -1847,6 +2496,7 @@ def stream_agent_events(
     include_literature: bool = True,
     client_ip: str = "local",
     cancel_event: threading.Event | None = None,
+    attachments: dict | None = None,
 ):
     """Synchronous generator convenience wrapper yielding `(event_name, data_dict)`."""
     events: list[tuple[str, dict]] = []
@@ -1854,7 +2504,7 @@ def stream_agent_events(
         query, tools, lambda ev, data: events.append((ev, data)),
         session_id=session_id, mode=mode, skill_id=skill_id,
         include_literature=include_literature, client_ip=client_ip,
-        cancel_event=cancel_event,
+        cancel_event=cancel_event, attachments=attachments,
     )
     for item in events:
         yield item

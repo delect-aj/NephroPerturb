@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    61:
+HEADER 0  - Pocket Score                      : 0.0222
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.8845
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6927
+HEADER 5  - Mean B-factor of pocket residues  : 0.9715
+HEADER 6  - Hydrophobicity Score              : 0.7500
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 146.5586
+HEADER 10 - Pocket volume (convex hull)       : 1.2836
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   5717  ND2 ASN A 752     -49.203  24.062  11.468  0.00  0.00           N 0
+ATOM   5718  OD1 ASN A 752     -47.902  22.491  12.253  0.00  0.00           O 0
+ATOM   6355   CZ ARG A 835     -45.219  23.286  14.384  0.00  0.00           C 0
+ATOM   6354  NH2 ARG A 835     -46.217  24.041  14.746  0.11  3.28           N 0
+ATOM   6352   NE ARG A 835     -45.482  22.157  13.758  0.00  0.00           N 0
+ATOM   5703  OE2 GLU A 750     -41.765  22.775  13.488  0.00  0.00           O 0
+ATOM   5698   CB GLU A 750     -41.447  21.699  10.956  0.00  0.00           C 0
+ATOM   5711    N ASN A 752     -47.227  21.187   9.275  0.58  3.28           N 0
+ATOM   5716   CG ASN A 752     -48.741  22.834  11.431  0.00  0.00           C 0
+ATOM   6353  NH1 ARG A 835     -44.016  23.696  14.660  0.00  6.56           N 0
+ATOM   5699    O GLU A 750     -42.513  22.180   8.046  0.18  5.36           O 0
+ATOM   5697    C GLU A 750     -42.577  21.202   8.792  0.00  0.00           C 0
+ATOM   5705   CA VAL A 751     -44.980  20.844   8.293  0.00  0.00           C 0
+ATOM   5704    N VAL A 751     -43.697  20.485   8.918  0.00  0.00           N 0
+TER
+END

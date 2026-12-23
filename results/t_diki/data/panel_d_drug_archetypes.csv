@@ -1,0 +1,15 @@
+name,mechanism_group,atc_code,diril_label,prob_2d_base,prob_3d_phys,prob_transporter,prob_tdiki_final,tr_pt_accum_risk
+Tacrolimus,Calcineurin Inhibitors,L04AD02,1,0.9026,0.7882,0.6923,0.8138,0.9007
+Cyclosporine,Calcineurin Inhibitors,L04AD01,1,0.9112,0.7008,0.4841,0.7851,0.6718
+Indinavir,Antivirals,J05AE02,1,0.7952,0.5779,0.522,0.66,0.9023
+Tenofovir disoproxil,Antivirals,J05AF07,1,0.8306,0.6687,0.3617,0.7527,0.5095
+Valsartan,Cardiometabolic,C09CA03,1,0.8784,0.7283,0.5555,0.787,0.4545
+Losartan,Cardiometabolic,C09CA01,1,0.8355,0.7208,0.5837,0.7348,0.5322
+Dapagliflozin,Cardiometabolic,A10BK01,1,0.861,0.512,0.5083,0.7146,0.4335
+Empagliflozin,Cardiometabolic,A10BK03,1,0.8382,0.5415,0.5296,0.7147,0.5117
+Naproxen,NSAIDs & Sulfonamides,M01AE02,1,0.6502,0.678,0.4939,0.6612,0.5405
+Ibuprofen,NSAIDs & Sulfonamides,M01AE01,1,0.2416,0.6134,0.4305,0.464,0.5244
+Sulfadiazine,NSAIDs & Sulfonamides,J01EC02,1,0.168,0.5905,0.5011,0.3117,0.5719
+Metformin,Safe Controls,A10BA02,0,0.4772,0.5033,0.4538,0.4775,0.4333
+Acetaminophen,Safe Controls,N02BE01,0,0.17,0.428,0.5253,0.247,0.4115
+Cetirizine,Safe Controls,R06AE07,0,0.181,0.4821,0.4794,0.3538,0.6291

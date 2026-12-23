@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { DikiBadge } from "@/components/Badges";
+import DockHitsBar from "@/components/DockHitsBar";
 import { useAgent } from "@/components/AgentContext";
 import { apiJson } from "@/lib/api";
 import { PATHWAY_PRESETS } from "@/lib/examples";
@@ -234,6 +235,7 @@ export default function PathwayTF() {
           <div className="row">
             <h2 style={{ margin: 0 }}>Candidate Drugs ({data.results?.length || 0})</h2>
             <span className="spacer" />
+            <DockHitsBar pertIds={(data.results || []).map((r: any) => r.pert_id).filter(Boolean)} sourceLabel="pathway_tf_search" />
             <span className="small muted">
               Matched {data.used?.length || 0} · Unrecognized {(data.missing || []).join(", ") || "None"}
             </span>

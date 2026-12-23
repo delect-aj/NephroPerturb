@@ -1,0 +1,85 @@
+REMARK  Name = SLC5A2_ACT_7_TOFOGLIFLOZIN
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_7  and  C_8
+REMARK    5  A    between atoms: C_18  and  C_19
+REMARK    6  A    between atoms: C_19  and  O_20
+REMARK    7  A    between atoms: C_21  and  O_22
+REMARK    8  A    between atoms: C_23  and  O_24
+REMARK    9  A    between atoms: C_25  and  O_26
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1       0.719  -1.703  -0.119  1.00  0.00    +0.000 A 
+ATOM      2  C   UNL     1       0.865  -2.345   1.129  1.00  0.00    +0.000 A 
+ATOM      3  C   UNL     1      -0.101  -2.207   2.129  1.00  0.00    +0.000 A 
+ATOM      4  C   UNL     1      -1.212  -1.427   1.863  1.00  0.00    +0.000 A 
+ATOM      5  C   UNL     1      -1.368  -0.785   0.643  1.00  0.00    +0.000 A 
+ATOM      6  C   UNL     1      -0.418  -0.914  -0.360  1.00  0.00    +0.000 A 
+ATOM      7  C   UNL     1      -2.646  -0.004   0.662  1.00  0.00    +0.000 C 
+ATOM      8  O   UNL     1      -3.327  -0.479   1.851  1.00  0.00    +0.000 OA
+ATOM      9  C   UNL     1      -2.361  -1.090   2.738  1.00  0.00    +0.000 C 
+ATOM     10  O   UNL     1      -3.393  -0.367  -0.507  1.00  0.00    +0.000 OA
+ATOM     11  C   UNL     1      -4.688   0.238  -0.549  1.00  0.00    +0.000 C 
+ATOM     12  C   UNL     1      -4.582   1.773  -0.548  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      -3.772   2.237   0.663  1.00  0.00    +0.000 C 
+ATOM     14  C   UNL     1      -2.417   1.529   0.721  1.00  0.00    +0.000 C 
+ENDROOT
+BRANCH  12  15
+ATOM     15  O   UNL     1      -5.860   2.418  -0.493  1.00  0.00    +0.000 OA
+ATOM     16  H   UNL     1      -6.426   1.971  -1.162  1.00  0.00    +0.000 HD
+ENDBRANCH  12  15
+BRANCH  13  17
+ATOM     17  O   UNL     1      -3.555   3.659   0.589  1.00  0.00    +0.000 OA
+ATOM     18  H   UNL     1      -4.439   4.032   0.390  1.00  0.00    +0.000 HD
+ENDBRANCH  13  17
+BRANCH  14  19
+ATOM     19  O   UNL     1      -1.729   1.970   1.906  1.00  0.00    +0.000 OA
+ATOM     20  H   UNL     1      -1.844   2.942   1.915  1.00  0.00    +0.000 HD
+ENDBRANCH  14  19
+BRANCH   1  21
+ATOM     21  C   UNL     1       1.777  -1.864  -1.189  1.00  0.00    +0.000 C 
+BRANCH  21  25
+ATOM     22  C   UNL     1       5.619  -0.118  -0.202  1.00  0.00    +0.000 A 
+ATOM     23  C   UNL     1       5.504  -1.490  -0.453  1.00  0.00    +0.000 A 
+ATOM     24  C   UNL     1       4.264  -2.053  -0.766  1.00  0.00    +0.000 A 
+ATOM     25  C   UNL     1       3.115  -1.254  -0.837  1.00  0.00    +0.000 A 
+ATOM     26  C   UNL     1       3.235   0.121  -0.598  1.00  0.00    +0.000 A 
+ATOM     27  C   UNL     1       4.474   0.684  -0.283  1.00  0.00    +0.000 A 
+BRANCH  22  29
+ATOM     28  C   UNL     1       7.690   0.946  -1.133  1.00  0.00    +0.000 C 
+ATOM     29  C   UNL     1       6.958   0.492   0.121  1.00  0.00    +0.000 C 
+ENDBRANCH  22  29
+ENDBRANCH  21  25
+ENDBRANCH   1  21
+BRANCH  11  30
+ATOM     30  C   UNL     1      -5.400  -0.263  -1.812  1.00  0.00    +0.000 C 
+BRANCH  30  31
+ATOM     31  O   UNL     1      -6.724   0.263  -1.897  1.00  0.00    +0.000 OA
+ATOM     32  H   UNL     1      -7.310  -0.378  -1.451  1.00  0.00    +0.000 HD
+ENDBRANCH  30  31
+ENDBRANCH  11  30
+TORSDOF 8
+REMARK  Name = SLC5A2_ACT_7_TOFOGLIFLOZIN
+REMARK  9 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_6  and  C_7
+REMARK    4  A    between atoms: C_7  and  C_8
+REMARK    5  A    between atoms: C_18  and  C_19
+REMARK    6  A    between atoms: C_19  and  O_20
+REMARK    7  A    between atoms: C_21  and  O_22
+REMARK    8  A    between atoms: C_23  and  O_24
+REMARK    9  A    between atoms: C_25  and  O_26
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   HOH     1       0.018   0.397   0.000  1.00  0.00    +0.000 OA
+ATOM      2  H   HOH     0      -0.771  -0.165   0.000  1.00  0.00    +0.000 HD
+ATOM      3  H   HOH     0       0.754  -0.232   0.000  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0

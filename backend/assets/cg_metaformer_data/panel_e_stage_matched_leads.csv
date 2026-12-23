@@ -1,0 +1,43 @@
+stage,compound,moa_short,compound_label,rtps,d_logit,risk_reduction,d_M2,d_M5,tdiki_tier,is_dual_rescue
+"Overt DKD Glom
+(GSE96804)",bardoxolone-methyl,Nrf2 act.,bardoxolone-methyl (Nrf2 act.),56.941192626953125,-1.1201977729797363,1.1201977729797363,-0.3212890625,-0.4517822265625,Moderate,1
+"Overt DKD Glom
+(GSE96804)",homoharringtonine,Protein synth. inh.,homoharringtonine (Protein synth. inh.),69.1151123046875,-0.8600525856018066,0.8600525856018066,-0.5390625,-0.601806640625,Moderate,1
+"Overt DKD Glom
+(GSE96804)",dacinostat,HDAC inh.,dacinostat (HDAC inh.),68.37273406982422,-0.7582135200500488,0.7582135200500488,-0.462890625,-0.4786376953125,Moderate,1
+"Overt DKD Glom
+(GSE96804)",YM-155,survivin inh.,YM-155 (survivin inh.),64.22016143798828,-0.7870726585388184,0.7870726585388184,-0.2353515625,-0.777587890625,Moderate,1
+"Overt DKD Glom
+(GSE96804)",proxymetacaine,sodium channel blocker,proxymetacaine (sodium channel blocker),65.83777618408203,-0.21372318267822266,0.21372318267822266,-0.07421875,-0.1351318359375,Low,1
+"Overt DKD Glom
+(GSE96804)",methylene-blue,sGC inh.,methylene-blue (sGC inh.),51.068023681640625,-0.6897263526916504,0.6897263526916504,-0.38671875,-0.3104248046875,Moderate,1
+"Overt DKD Glom
+(GSE96804)",diphencyprone,immunostimulant,diphencyprone (immunostimulant),3.8779239654541016,-0.31610631942749023,0.31610631942749023,0.23583984375,-0.12109375,Moderate,0
+"Early DN
+(GSE111154)",bardoxolone-methyl,Nrf2 act.,bardoxolone-methyl (Nrf2 act.),46.65623474121094,-1.7791945934295654,1.7791945934295654,-0.27734375,-0.408203125,Moderate,1
+"Early DN
+(GSE111154)",homoharringtonine,Protein synth. inh.,homoharringtonine (Protein synth. inh.),63.19279479980469,-1.1498196125030518,1.1498196125030518,-0.44140625,-0.3759765625,Moderate,1
+"Early DN
+(GSE111154)",dacinostat,HDAC inh.,dacinostat (HDAC inh.),53.92426300048828,-1.248323678970337,1.248323678970337,-0.517578125,-0.4892578125,Moderate,1
+"Early DN
+(GSE111154)",YM-155,survivin inh.,YM-155 (survivin inh.),53.779457092285156,-1.2334778308868408,1.2334778308868408,-0.2265625,-0.64208984375,Moderate,1
+"Early DN
+(GSE111154)",proxymetacaine,sodium channel blocker,proxymetacaine (sodium channel blocker),36.8372802734375,-0.4381711483001709,0.4381711483001709,0.0673828125,0.08447265625,Low,0
+"Early DN
+(GSE111154)",methylene-blue,sGC inh.,methylene-blue (sGC inh.),54.30671691894531,-0.8802058696746826,0.8802058696746826,-0.150390625,-0.173828125,Moderate,1
+"Early DN
+(GSE111154)",diphencyprone,immunostimulant,diphencyprone (immunostimulant),17.749263763427734,-0.5024716854095459,0.5024716854095459,0.1044921875,-0.11865234375,Moderate,0
+"Liver MASLD-CKM
+(GSE135251)",bardoxolone-methyl,Nrf2 act.,bardoxolone-methyl (Nrf2 act.),-19.6806640625,-0.6490492820739746,0.6490492820739746,-0.3828125,-0.4345703125,Moderate,0
+"Liver MASLD-CKM
+(GSE135251)",homoharringtonine,Protein synth. inh.,homoharringtonine (Protein synth. inh.),23.83233070373535,-0.7641587257385254,0.7641587257385254,-0.482421875,-0.35546875,Moderate,1
+"Liver MASLD-CKM
+(GSE135251)",dacinostat,HDAC inh.,dacinostat (HDAC inh.),-10.243194580078125,-0.4345555305480957,0.4345555305480957,-0.3134765625,-0.10595703125,Moderate,0
+"Liver MASLD-CKM
+(GSE135251)",YM-155,survivin inh.,YM-155 (survivin inh.),-17.22174835205078,-0.4642624855041504,0.4642624855041504,-0.0673828125,-0.408203125,Moderate,0
+"Liver MASLD-CKM
+(GSE135251)",proxymetacaine,sodium channel blocker,proxymetacaine (sodium channel blocker),68.6412353515625,-0.15531110763549805,0.15531110763549805,0.0380859375,0.02923583984375,Low,1
+"Liver MASLD-CKM
+(GSE135251)",methylene-blue,sGC inh.,methylene-blue (sGC inh.),41.86293029785156,-0.42249035835266113,0.42249035835266113,-0.1953125,0.0062255859375,Moderate,1
+"Liver MASLD-CKM
+(GSE135251)",diphencyprone,immunostimulant,diphencyprone (immunostimulant),31.068504333496094,-0.5230627059936523,0.5230627059936523,0.1337890625,0.014892578125,Moderate,1

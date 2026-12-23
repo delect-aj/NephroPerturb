@@ -1,0 +1,29 @@
+target,compound_id,compound_name,is_reference,rank,evidence_tier,evidence_tier_label,direction_alignment,vina_affinity_kcal_mol,ligand_efficiency,has_steric_clash,tdiki_struct,tdiki_in_domain,sys_tox_mean,combined_safety_risk,qed,sa_score,pains_count,rtps_cohort,me_better_verdict,ecfp4_tanimoto,novel_murcko_scaffold
+TGFBR1,CHEMBL2364611,Galunisertib,True,0,-1,Clinical Reference Drug,reference,-11.408,0.4074,False,0.51665,False,0.5642,0.5404,0.599,2.648,0,,reference_benchmark,1.0,False
+TGFBR1,CHEMBL3260567,Vactosertib,True,0,-1,Clinical Reference Drug,reference,-10.919,0.364,False,0.87013,False,0.6139,0.742,0.462,2.741,0,,reference_benchmark,1.0,False
+TGFBR1,BRD-K34469523,levalbuterol,False,5,1,tier_2_binding_pending_functional_validation,unknown,-6.87,0.4041,False,0.13427,True,0.0602,0.0972,0.639,2.736,0,29.09708723425865,tradeoff_candidate,0.0706,True
+TGFBR1,BRD-K69688083,mestinon,False,10,1,tier_2_binding_pending_functional_validation,unknown,-5.82,0.4477,False,0.17054,True,0.0401,0.1053,0.593,2.819,0,77.2652832865715,tradeoff_candidate,0.1013,True
+TGFBR1,BRD-K03981224,ethisterone,False,13,1,tier_2_binding_pending_functional_validation,unknown,-8.763,0.381,False,0.20171,True,0.085,0.1434,0.689,4.228,0,60.45150479674339,tradeoff_candidate,0.0745,True
+TGFBR1,BRD-K80700417,SGI-1776,False,70,1,tier_2_binding_pending_functional_validation,unknown,-9.432,0.3252,False,0.82637,True,0.6613,0.7439,0.694,2.62,0,52.134119153022766,tradeoff_candidate,0.15,True
+TGFBR1,BRD-K84528570,BRD-K84528570,False,78,3,tier_4_disqualified_opposite_or_clash,unknown,,,False,0.79411,False,0.6691,0.7316,0.299,4.266,0,51.35934638977051,cannot_claim_mebetter,0.122,True
+NR3C2,CHEMBL1095097,Eplerenone,True,0,-1,Clinical Reference Drug,reference,-7.238,0.2413,False,0.12878,True,0.1732,0.151,0.484,5.574,0,,reference_benchmark,1.0,False
+NR3C2,CHEMBL1393,Spironolactone,True,0,-1,Clinical Reference Drug,reference,-5.444,0.1877,False,0.16711,True,0.1474,0.1573,0.572,5.132,0,,reference_benchmark,1.0,False
+NR3C2,NR3C2_VAMOROLONE,VAMOROLONE,False,1,0,tier_1_aligned_functional_and_binding,aligned,-10.291,0.3958,False,0.09885,True,0.1738,0.1363,0.746,4.59,0,,pk_or_potency_preferred_candidate,0.1957,True
+NR3C2,NR3C2_CANRENONE,CANRENONE,False,2,0,tier_1_aligned_functional_and_binding,aligned,-10.17,0.4068,False,0.42178,True,0.0987,0.2602,0.615,4.933,0,,tradeoff_candidate,0.4028,True
+NR3C2,NR3C2_CANRENOATE,CANRENOATE,False,4,0,tier_1_aligned_functional_and_binding,aligned,-10.005,0.3848,False,0.80883,True,0.088,0.4484,0.802,4.38,0,,tradeoff_candidate,0.2471,True
+NR3C2,NR3C2_LY2623091,LY2623091,False,83,2,tier_3_functional_aligned_weak_or_unverified_binding,aligned,6.843,-0.1755,False,0.94132,False,0.8416,0.8914,0.409,3.69,0,,cannot_claim_mebetter,0.0726,True
+NR3C2,BRD-K37764012,PF-03758309,False,80,2,tier_3_weak_or_blocked_structure,unknown,2.093,-0.0598,False,0.87926,False,0.7488,0.814,0.367,3.599,0,54.59513318538666,cannot_claim_mebetter,0.0862,True
+PPARA,CHEMBL672,Fenofibrate,True,0,-1,Clinical Reference Drug,reference,-7.783,0.3113,False,0.53446,True,0.3044,0.4194,0.554,2.039,0,,reference_benchmark,1.0,False
+PPARA,CHEMBL457,Gemfibrozil,True,0,-1,Clinical Reference Drug,reference,-6.866,0.3814,False,0.59473,False,0.2352,0.415,0.785,2.005,0,,reference_benchmark,1.0,False
+PPARA,PPARA_CLOFIBRATE,CLOFIBRATE,False,2,0,tier_1_aligned_functional_and_binding,aligned,-6.343,0.3964,False,0.37671,True,0.1611,0.2689,0.762,1.827,0,,tradeoff_candidate,0.5476,True
+PPARA,PPARA_MK-0767,MK-0767,False,1,0,tier_1_aligned_functional_and_binding,aligned,-9.618,0.3206,False,0.36962,True,0.4317,0.4007,0.747,2.873,0,,tradeoff_candidate,0.1125,True
+PPARA,BRD-K73381542,phenylephrine,False,20,1,tier_2_binding_pending_functional_validation,unknown,-5.702,0.4752,False,0.1149,True,0.0625,0.0887,0.619,2.48,0,61.272318586707115,tradeoff_candidate,0.1071,True
+PPARA,BRD-K53561341,aurora-a-inhibitor-i,False,82,1,tier_2_binding_pending_functional_validation,unknown,-10.847,0.2583,False,0.84578,True,0.7596,0.8027,0.23,2.46,0,52.1500403881073,tradeoff_candidate,0.1222,True
+PPARA,BRD-K97514127,vinorelbine,False,95,3,tier_4_disqualified_opposite_or_clash,unknown,,,False,0.7536,False,0.8097,0.7817,0.196,6.661,0,55.69382393360138,cannot_claim_mebetter,0.0645,True
+JAK2,CHEMBL1789941,Ruxolitinib,True,0,-1,Clinical Reference Drug,reference,-8.652,0.3762,False,0.55637,False,0.5806,0.5685,0.8,3.4,0,,reference_benchmark,1.0,False
+JAK2,CHEMBL221959,Tofacitinib,True,0,-1,Clinical Reference Drug,reference,-8.264,0.3593,False,0.45068,False,0.5215,0.4861,0.928,3.67,0,,reference_benchmark,1.0,False
+JAK2,JAK2_PEFICITINIB,PEFICITINIB,False,1,0,tier_1_aligned_functional_and_binding,aligned,-9.301,0.3875,False,0.31117,False,0.47,0.3906,0.692,5.124,0,,tradeoff_candidate,0.2222,True
+JAK2,BRD-K34469523,levalbuterol,False,25,1,tier_2_binding_pending_functional_validation,unknown,-6.869,0.4041,False,0.13427,True,0.0602,0.0972,0.639,2.736,0,-24.267485290765762,tradeoff_candidate,0.0769,True
+JAK2,BRD-A34299591,budesonide,False,24,1,tier_2_binding_pending_functional_validation,unknown,-6.777,0.2186,False,0.12474,True,0.2493,0.187,0.712,4.872,0,-70.8414323925972,tradeoff_candidate,0.0654,True
+JAK2,BRD-K09499853,KU-0060648,False,89,1,tier_2_binding_pending_functional_validation,unknown,-10.933,0.2603,False,0.89377,True,0.8911,0.8924,0.293,2.914,0,34.9023540019989,tradeoff_candidate,0.0811,True
+JAK2,BRD-K49328571,dasatinib,False,88,1,tier_2_binding_pending_functional_validation,unknown,-8.955,0.2714,False,0.87146,True,0.7792,0.8253,0.466,2.65,0,41.5540497303009,tradeoff_candidate,0.1048,True

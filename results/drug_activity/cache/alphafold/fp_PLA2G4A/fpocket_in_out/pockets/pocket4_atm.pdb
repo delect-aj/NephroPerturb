@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0501
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.7606
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5211
+HEADER 5  - Mean B-factor of pocket residues  : 0.4857
+HEADER 6  - Hydrophobicity Score              : 2.0000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.8571
+HEADER 9  - Pocket volume (Monte Carlo)       : 227.4145
+HEADER 10 - Pocket volume (convex hull)       : 8.5962
+HEADER 11 - Charge Score                      :     3
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.1905
+ATOM   3422   CG ASN A 432      21.510  18.791   0.096  0.00  0.00           C 0
+ATOM   3381    O LYS A 427      19.000  15.908   5.953  0.00  0.00           O 0
+ATOM   3420   CB ASN A 432      22.506  17.706  -0.258  0.00  0.00           C 0
+ATOM   3423  ND2 ASN A 432      21.986  19.909   0.593  0.51  5.47           N 0
+ATOM   3417    N ASN A 432      21.496  15.511   0.273  0.56  2.19           N 0
+ATOM   3380   CB LYS A 427      18.300  18.886   6.025  0.00  0.00           C 0
+ATOM   3424  OD1 ASN A 432      20.316  18.700  -0.094  0.69  4.29           O 0
+ATOM   3382   CG LYS A 427      18.117  20.150   5.179  0.00  0.00           C 0
+ATOM   3383   CD LYS A 427      19.005  21.276   5.717  0.00  0.00           C 0
+ATOM   3408    O VAL A 430      18.686  14.785   2.983  0.70  3.21           O 0
+ATOM   3378   CA LYS A 427      17.483  17.695   5.508  0.00  0.00           C 0
+ATOM   3823   CA GLY A 484      19.298   9.113   3.409  0.00  0.00           C 0
+ATOM   3390    O HIS A 428      17.395  12.369   7.426  0.40  6.43           O 0
+ATOM   3806    O ARG A 482      23.622  10.016   4.048  0.61  5.36           O 0
+ATOM   3412   CA SER A 431      20.505  13.524   1.307  0.00  0.00           C 0
+ATOM   3416   OG SER A 431      22.740  12.688   0.970  0.28  3.21           O 0
+ATOM   3414   CB SER A 431      21.384  12.294   1.047  0.00  0.00           C 0
+ATOM   3411    N SER A 431      19.091  13.165   1.487  0.00  0.00           N 0
+TER
+END

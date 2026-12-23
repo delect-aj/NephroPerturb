@@ -1,0 +1,71 @@
+cohort,study_id,disease,disease_group,method,method_group,median_pct,recovery_pct,recall_10pct
+AKI,GSE30718,AKI,Immune / Acute,Unsplit-500,Baseline,0.673177,32.6823,12.5
+AKI,GSE30718,AKI,Immune / Acute,Func,Single method,0.55242,44.758,12.5
+AKI,GSE30718,AKI,Immune / Acute,XSum,Single method,0.443237,55.6763,12.5
+AKI,GSE30718,AKI,Immune / Acute,Zhang,Single method,0.272548,72.7452,25.0
+AKI,GSE30718,AKI,Immune / Acute,WTCS,Single method,0.227687,77.2313,25.0
+AKI,GSE30718,AKI,Immune / Acute,4-Method,4-method (+Func),0.315813,68.4187,25.0
+AKI,GSE30718,AKI,Immune / Acute,3-Gene,3-gene combined,0.093526,90.6474,50.0
+CKD,GSE66494,CKD,Chronic Metabolic,Unsplit-500,Baseline,0.829288,17.0712,0.0
+CKD,GSE66494,CKD,Chronic Metabolic,Func,Single method,0.616602,38.3398,11.1111
+CKD,GSE66494,CKD,Chronic Metabolic,XSum,Single method,0.689798,31.0202,0.0
+CKD,GSE66494,CKD,Chronic Metabolic,Zhang,Single method,0.638715,36.1285,0.0
+CKD,GSE66494,CKD,Chronic Metabolic,WTCS,Single method,0.448894,55.1106,0.0
+CKD,GSE66494,CKD,Chronic Metabolic,4-Method,4-method (+Func),0.652331,34.7669,22.2222
+CKD,GSE66494,CKD,Chronic Metabolic,3-Gene,3-gene combined,0.485234,51.4766,33.3333
+DKD_glom,GSE30528,DKD,Chronic Metabolic,Unsplit-500,Baseline,0.604676,39.5324,20.0
+DKD_glom,GSE30528,DKD,Chronic Metabolic,Func,Single method,0.706559,29.3441,6.6667
+DKD_glom,GSE30528,DKD,Chronic Metabolic,XSum,Single method,0.450913,54.9087,0.0
+DKD_glom,GSE30528,DKD,Chronic Metabolic,Zhang,Single method,0.613597,38.6403,6.6667
+DKD_glom,GSE30528,DKD,Chronic Metabolic,WTCS,Single method,0.693037,30.6963,6.6667
+DKD_glom,GSE30528,DKD,Chronic Metabolic,4-Method,4-method (+Func),0.622564,37.7436,26.6667
+DKD_glom,GSE30528,DKD,Chronic Metabolic,3-Gene,3-gene combined,0.482793,51.7207,26.6667
+DKD_tub,GSE30529,DKD,Chronic Metabolic,Unsplit-500,Baseline,0.307291,69.2709,13.3333
+DKD_tub,GSE30529,DKD,Chronic Metabolic,Func,Single method,0.569604,43.0396,13.3333
+DKD_tub,GSE30529,DKD,Chronic Metabolic,XSum,Single method,0.713085,28.6915,6.6667
+DKD_tub,GSE30529,DKD,Chronic Metabolic,Zhang,Single method,0.685337,31.4663,13.3333
+DKD_tub,GSE30529,DKD,Chronic Metabolic,WTCS,Single method,0.489178,51.0822,13.3333
+DKD_tub,GSE30529,DKD,Chronic Metabolic,4-Method,4-method (+Func),0.656463,34.3537,20.0
+DKD_tub,GSE30529,DKD,Chronic Metabolic,3-Gene,3-gene combined,0.541246,45.8754,20.0
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,Unsplit-500,Baseline,0.650641,34.9359,13.3333
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,Func,Single method,0.631391,36.8609,6.6667
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,XSum,Single method,0.648293,35.1707,6.6667
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,Zhang,Single method,0.70454,29.546,6.6667
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,WTCS,Single method,0.45974,54.026,6.6667
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,4-Method,4-method (+Func),0.386262,61.3738,13.3333
+ERCB_DKD_glom,ERCB,DKD,Chronic Metabolic,3-Gene,3-gene combined,0.398939,60.1061,20.0
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,Unsplit-500,Baseline,0.537678,46.2322,0.0
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,Func,Single method,0.273557,72.6443,4.5455
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,XSum,Single method,0.357364,64.2636,4.5455
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,Zhang,Single method,0.260388,73.9612,27.2727
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,WTCS,Single method,0.284896,71.5104,18.1818
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,4-Method,4-method (+Func),0.22264,77.736,36.3636
+ERCB_IgAN_glom,ERCB,IgAN,Immune / Acute,3-Gene,3-gene combined,0.248603,75.1397,40.9091
+ERCB_LN_glom,ERCB,LN,Immune / Acute,Unsplit-500,Baseline,0.568102,43.1898,4.5455
+ERCB_LN_glom,ERCB,LN,Immune / Acute,Func,Single method,0.237124,76.2876,31.8182
+ERCB_LN_glom,ERCB,LN,Immune / Acute,XSum,Single method,0.426358,57.3642,0.0
+ERCB_LN_glom,ERCB,LN,Immune / Acute,Zhang,Single method,0.27621,72.379,18.1818
+ERCB_LN_glom,ERCB,LN,Immune / Acute,WTCS,Single method,0.276774,72.3226,13.6364
+ERCB_LN_glom,ERCB,LN,Immune / Acute,4-Method,4-method (+Func),0.258111,74.1889,40.9091
+ERCB_LN_glom,ERCB,LN,Immune / Acute,3-Gene,3-gene combined,0.227053,77.2947,31.8182
+LN2,GSE112943,LN,Immune / Acute,Unsplit-500,Baseline,0.495915,50.4085,4.5455
+LN2,GSE112943,LN,Immune / Acute,Func,Single method,0.653951,34.6049,0.0
+LN2,GSE112943,LN,Immune / Acute,XSum,Single method,0.325086,67.4914,13.6364
+LN2,GSE112943,LN,Immune / Acute,Zhang,Single method,0.466806,53.3194,13.6364
+LN2,GSE112943,LN,Immune / Acute,WTCS,Single method,0.309475,69.0525,18.1818
+LN2,GSE112943,LN,Immune / Acute,4-Method,4-method (+Func),0.236795,76.3205,22.7273
+LN2,GSE112943,LN,Immune / Acute,3-Gene,3-gene combined,0.220785,77.9215,22.7273
+LN_glom,GSE32591,LN,Immune / Acute,Unsplit-500,Baseline,0.503075,49.6925,9.0909
+LN_glom,GSE32591,LN,Immune / Acute,Func,Single method,0.266233,73.3767,13.6364
+LN_glom,GSE32591,LN,Immune / Acute,XSum,Single method,0.375628,62.4372,9.0909
+LN_glom,GSE32591,LN,Immune / Acute,Zhang,Single method,0.32356,67.644,13.6364
+LN_glom,GSE32591,LN,Immune / Acute,WTCS,Single method,0.27405,72.595,13.6364
+LN_glom,GSE32591,LN,Immune / Acute,4-Method,4-method (+Func),0.223485,77.6515,36.3636
+LN_glom,GSE32591,LN,Immune / Acute,3-Gene,3-gene combined,0.188765,81.1235,31.8182
+LN_tub,GSE32591,LN,Immune / Acute,Unsplit-500,Baseline,0.359946,64.0054,9.0909
+LN_tub,GSE32591,LN,Immune / Acute,Func,Single method,0.565731,43.4269,4.5455
+LN_tub,GSE32591,LN,Immune / Acute,XSum,Single method,0.368116,63.1884,0.0
+LN_tub,GSE32591,LN,Immune / Acute,Zhang,Single method,0.398258,60.1742,4.5455
+LN_tub,GSE32591,LN,Immune / Acute,WTCS,Single method,0.352951,64.7049,9.0909
+LN_tub,GSE32591,LN,Immune / Acute,4-Method,4-method (+Func),0.391309,60.8691,13.6364
+LN_tub,GSE32591,LN,Immune / Acute,3-Gene,3-gene combined,0.350885,64.9115,22.7273

@@ -1,0 +1,66 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.1094
+HEADER 1  - Drug Score                        : 0.0227
+HEADER 2  - Number of alpha spheres           :    56
+HEADER 3  - Mean alpha-sphere radius          : 3.7608
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5597
+HEADER 5  - Mean B-factor of pocket residues  : 0.3050
+HEADER 6  - Hydrophobicity Score              : 25.6000
+HEADER 7  - Polarity Score                    :     9
+HEADER 8  - Amino Acid based volume Score     : 2.9333
+HEADER 9  - Pocket volume (Monte Carlo)       : 640.2432
+HEADER 10 - Pocket volume (convex hull)       : 185.4617
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.1429
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   6363  ND2 ASN A 957     -56.335 -15.406  91.627  0.61  6.56           N 0
+ATOM   6371  CG2 VAL A 958     -56.343 -14.263  97.938  0.00  0.00           C 0
+ATOM   6364  OD1 ASN A 957     -56.670 -16.868  93.208  0.38  4.29           O 0
+ATOM   6230  CG1 VAL A 938     -52.821 -11.086  92.187  0.00  0.00           C 0
+ATOM   6369    O VAL A 958     -58.531 -11.155  95.785  0.30  7.50           O 0
+ATOM   6224    O GLY A 937     -56.148 -12.774  90.242  0.54  3.21           O 0
+ATOM   6226   CA VAL A 938     -54.647 -10.408  90.580  0.00  0.00           C 0
+ATOM   6365    N VAL A 958     -58.395 -14.220  95.847  0.76  1.09           N 0
+ATOM   6360   CB ASN A 957     -58.377 -15.171  92.928  0.00  0.00           C 0
+ATOM   6228   CB VAL A 938     -53.338  -9.973  91.268  0.00  0.00           C 0
+ATOM   6232    N THR A 939     -56.533  -8.879  90.549  0.44  2.19           N 0
+ATOM   6244   OG SER A 940     -55.653  -3.517  91.850  0.00  0.00           O 0
+ATOM   6231  CG2 VAL A 938     -52.218  -9.594  90.296  0.00  0.00           C 0
+ATOM   6229    O VAL A 938     -54.987  -8.711  88.917  0.79  2.14           O 0
+ATOM   6236    O THR A 939     -58.283  -7.241  92.186  0.49  7.50           O 0
+ATOM   6368   CB VAL A 958     -57.059 -12.967  97.529  0.00  0.00           C 0
+ATOM   6370  CG1 VAL A 958     -57.136 -12.073  98.774  0.00  0.00           C 0
+ATOM   6362   CG ASN A 957     -57.080 -15.899  92.588  0.00  0.00           C 0
+ATOM   6227    C VAL A 938     -55.399  -9.239  89.949  0.00  0.00           C 0
+ATOM   6239    N SER A 940     -57.417  -5.589  90.932  0.61  1.09           N 0
+ATOM   5972    O THR A 899     -54.050  -4.335  82.258  0.67  2.14           O 0
+ATOM   6112   OG SER A 920     -53.775  -1.814  86.625  0.00  0.00           O 0
+ATOM   6097    O VAL A 918     -52.646  -7.264  84.104  0.85  2.14           O 0
+ATOM   5980   OG SER A 900     -51.630  -0.709  81.900  0.00  0.00           O 0
+ATOM   6234    C THR A 939     -57.751  -6.860  91.143  0.00  0.00           C 0
+ATOM   5965    O VAL A 898     -50.479  -6.222  79.374  0.81  1.07           O 0
+ATOM   5964   CB VAL A 898     -48.574  -6.662  81.630  0.00  0.00           C 0
+ATOM   5834  CG1 VAL A 878     -46.463  -4.621  78.056  0.00  0.00           C 0
+ATOM   5966  CG1 VAL A 898     -48.217  -6.603  83.116  0.00  0.00           C 0
+ATOM   5967  CG2 VAL A 898     -47.372  -7.276  80.901  0.00  0.00           C 0
+ATOM   6098  CG1 VAL A 918     -50.393  -8.203  87.757  0.00  0.00           C 0
+ATOM   6104    O THR A 919     -56.252  -5.655  87.098  0.59  2.14           O 0
+ATOM   5970    C THR A 899     -53.413  -4.140  81.220  0.00  0.00           C 0
+ATOM   5963    C VAL A 898     -50.826  -6.527  80.518  0.00  0.00           C 0
+ATOM   6096   CB VAL A 918     -50.741  -8.068  86.273  0.00  0.00           C 0
+ATOM   6095    C VAL A 918     -53.002  -7.685  85.208  0.00  0.00           C 0
+ATOM   6102    C THR A 919     -55.598  -5.379  86.091  0.00  0.00           C 0
+ATOM   6107    N SER A 920     -55.274  -4.130  85.760  0.59  1.09           N 0
+ATOM   5840    O THR A 879     -51.837  -3.415  77.519  0.64  2.14           O 0
+ATOM   5968    N THR A 899     -51.975  -6.128  81.063  0.70  1.09           N 0
+ATOM   6100    N THR A 919     -54.153  -7.333  85.780  0.74  1.09           N 0
+ATOM   5975    N SER A 900     -53.116  -2.923  80.767  0.00  0.00           N 0
+ATOM   5848   OG SER A 880     -49.616   0.360  76.887  0.29  8.57           O 0
+ATOM   5838    C THR A 879     -51.168  -3.246  76.497  0.00  0.00           C 0
+TER
+END

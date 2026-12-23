@@ -3,6 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { RadarChart } from "@/components/Chart";
 import { DikiBadge, DirilBadge } from "@/components/Badges";
+import DockHitsBar from "@/components/DockHitsBar";
 import { useAgent } from "@/components/AgentContext";
 import { apiJson } from "@/lib/api";
 import { SIGNATURE_PRESETS } from "@/lib/examples";
@@ -25,7 +26,7 @@ export default function Workbench() {
   const [activePreset, setActivePreset] = useState(SIGNATURE_PRESETS[0].id);
   const [up, setUp] = useState(SIGNATURE_PRESETS[0].up);
   const [down, setDown] = useState(SIGNATURE_PRESETS[0].down);
-  const [context, setContext] = useState("kprl");
+  const [context, setContext] = useState("pan");
   const [tier, setTier] = useState("all");
   const [compartment, setCompartment] = useState("whole_kidney");
   const [approvedOnly, setApprovedOnly] = useState(false);
@@ -35,6 +36,9 @@ export default function Workbench() {
   const [w2, setW2] = useState(0.5);
   const [w3, setW3] = useState(0.2);
   const [w4, setW4] = useState(0.2);
+  const [w5, setW5] = useState(0.0);
+  const [unbiased, setUnbiased] = useState(false);
+  const [genOnly, setGenOnly] = useState(false);
   const [loading, setLoading] = useState(false);
   const [data, setData] = useState<any>(null);
   const [selected, setSelected] = useState<any>(null);
@@ -69,10 +73,12 @@ export default function Workbench() {
             context,
             gene_tier: tier,
             kidney_compartment: compartment,
-            weights: { w1, w2, w3, w4 },
+            weights: { w1, w2 },
             filters: {
               approved_only: approvedOnly,
               collapse_scaffold: collapse,
+              unbiased_discovery: unbiased,
+              human_genetic_support_only: genOnly,
               ...(maxDiki ? { max_diki_tier: maxDiki } : {}),
             },
             top_k: 50,
@@ -184,7 +190,6 @@ export default function Workbench() {
             <div>
               <label>Perturbation context</label>
               <select value={context} onChange={(e) => setContext(e.target.value)}>
-                <option value="kprl">K-PRL (Kidney Consensus Signature)</option>
                 <option value="pan">Pan-cell consensus (systemic)</option>
                 <option value="renal_epi">HA1E renal epithelium (tubular/fibrosis)</option>
                 <option value="renal_endo">Endothelium (glomerular/vascular)</option>
@@ -236,14 +241,28 @@ export default function Workbench() {
               />
               Collapse by scaffold
             </label>
+            <label style={{ margin: 0, display: "flex", alignItems: "center", gap: 5 }}>
+              <input
+                type="checkbox"
+                checked={unbiased}
+                onChange={(e) => setUnbiased(e.target.checked)}
+              />
+              Unbiased discovery
+            </label>
+            <label style={{ margin: 0, display: "flex", alignItems: "center", gap: 5 }}>
+              <input
+                type="checkbox"
+                checked={genOnly}
+                onChange={(e) => setGenOnly(e.target.checked)}
+              />
+              Genetic support only
+            </label>
           </div>
 
           <div className="grid cols-2" style={{ marginTop: 8 }}>
             {[
               ["Efficacy (RenalConn)", w1, setW1],
-              ["Nephrotoxicity penalty", w2, setW2],
-              ["Compartment expression", w3, setW3],
-              ["Genetic support", w4, setW4],
+              ["Nephrotoxicity penalty (T-DIKI)", w2, setW2],
             ].map(([label, val, set]: any) => (
               <div key={label}>
                 <label style={{ marginTop: 4 }}>
@@ -269,6 +288,7 @@ export default function Workbench() {
           <div className="row">
             <h2 style={{ margin: 0 }}>Candidate Drugs ({data.results?.length || 0})</h2>
             <span className="spacer" />
+            <DockHitsBar pertIds={(data.results || []).map((r: any) => r.pert_id).filter(Boolean)} sourceLabel="workbench_signature" />
             <span className="small muted mono">job {data.job_id}</span>
           </div>
           <div className="scroll" style={{ marginTop: 8 }}>

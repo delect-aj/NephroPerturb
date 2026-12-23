@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : 0.0255
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.9850
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5563
+HEADER 5  - Mean B-factor of pocket residues  : 0.9940
+HEADER 6  - Hydrophobicity Score              : -4.5000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 193.2247
+HEADER 10 - Pocket volume (convex hull)       : 3.4934
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM    539  CE1 HIS A  65     -16.519  -7.449  -3.808  0.00  0.00           C 0
+ATOM    355  NE2 GLN A  42     -16.253  -3.879 -10.088  0.19  3.28           N 0
+ATOM   2417    O VAL A 308     -14.061  -8.354  -6.079  0.74  3.21           O 0
+ATOM    523    O GLY A  63     -21.999  -6.024  -7.289  0.45  8.57           O 0
+ATOM   2407  OD1 ASP A 306     -18.117  -2.980  -5.659  0.68  1.07           O 0
+ATOM    354   CD GLN A  42     -17.356  -3.170 -10.133  0.00  0.00           C 0
+ATOM    356  OE1 GLN A  42     -18.289  -3.578 -10.803  0.67  6.43           O 0
+ATOM   2421   CA PRO A 309     -14.116 -10.795  -7.372  0.00  0.00           C 0
+ATOM   2424    O PRO A 309     -15.483 -12.295  -6.106  0.00  0.00           O 0
+ATOM    540  NE2 HIS A  65     -17.649  -7.964  -3.307  0.65  9.84           N 0
+ATOM    531    N HIS A  65     -19.825  -4.052  -3.751  0.00  0.00           N 0
+ATOM   2402   CA ASP A 306     -15.238  -3.294  -5.849  0.00  0.00           C 0
+ATOM   2405    O ASP A 306     -14.369  -3.493  -8.071  0.39  2.14           O 0
+ATOM    538  ND1 HIS A  65     -16.431  -6.143  -3.523  0.00  0.00           N 0
+TER
+END

@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    20:
+HEADER 0  - Pocket Score                      : -0.0926
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8949
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3922
+HEADER 5  - Mean B-factor of pocket residues  : 0.9337
+HEADER 6  - Hydrophobicity Score              : 9.8750
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 204.7346
+HEADER 10 - Pocket volume (convex hull)       : 6.5191
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3684
+ATOM    460   NZ LYS A  54      11.839  -3.557 -18.466  0.00  0.00           N 0
+ATOM   2034   CG PRO A 257       4.886  -2.501 -15.957  0.00  0.00           C 0
+ATOM    468  OD1 ASN A  55       8.270   1.643 -16.866  0.54  6.43           O 0
+ATOM    459   CE LYS A  54      11.318  -2.562 -19.437  0.00  0.00           C 0
+ATOM    700    N SER A  85       8.542  -1.851 -11.720  0.63  1.09           N 0
+ATOM   2063   CZ PHE A 260       5.947   0.760 -13.416  0.00  0.00           C 0
+ATOM    458   CD LYS A  54      12.069  -1.229 -19.335  0.00  0.00           C 0
+ATOM    703   CB SER A  85       6.671  -3.448 -11.840  0.00  0.00           C 0
+ATOM    713  OE1 GLU A  86       9.748  -6.512 -12.152  0.00  0.00           O 0
+ATOM    714  OE2 GLU A  86      10.715  -4.601 -11.624  0.73  6.43           O 0
+ATOM    696   CB THR A  84      11.610  -1.554 -11.992  0.00  0.00           C 0
+ATOM    694   CA THR A  84      10.539  -0.452 -11.963  0.00  0.00           C 0
+ATOM    427  CG2 ILE A  51      12.525   2.639 -14.576  0.00  0.00           C 0
+ATOM    698  CG2 THR A  84      12.983  -1.072 -12.456  0.00  0.00           C 0
+ATOM    426  CG1 ILE A  51      14.932   1.881 -14.611  0.00  0.00           C 0
+TER
+END

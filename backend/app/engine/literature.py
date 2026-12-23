@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import re
+import ssl
 import threading
 import time
 import urllib.error
@@ -20,7 +21,7 @@ from ..state_db import connect_state_db, prune_table_if_needed, write_lock
 CACHE_TTL_SEC = 7 * 24 * 3600.0
 MAX_CACHE_ROWS = 5000
 EPMC_COOLDOWN_SEC = 300.0
-USER_AGENT = "NephroPerturb/1.2 (kidney drug repurposing research agent)"
+USER_AGENT = "RenalKB-NephroAgent/2.0 (kidney drug repurposing research agent)"
 
 _CB_LOCK = threading.Lock()
 _EPMC_FAIL_UNTIL = 0.0
@@ -159,17 +160,37 @@ def _build_pubmed_query(entity: str, phrases: list[str]) -> str:
     return f'"{entity}"[Title/Abstract] AND ({or_terms})'
 
 
+_PREFER_TLS12 = False
+
+
 def _http_get(url: str, timeout: float = 8.0) -> bytes:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "application/json, application/xml;q=0.9, */*;q=0.8",
-        },
-        method="GET",
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    global _PREFER_TLS12
+    headers = {
+        "User-Agent": USER_AGENT,
+        "Accept": "application/json, application/xml;q=0.9, */*;q=0.8",
+    }
+    if _PREFER_TLS12:
+        ctx = ssl.create_default_context()
+        ctx.maximum_version = ssl.TLSVersion.TLSv1_2
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers, method="GET"), timeout=timeout, context=ctx) as resp:
+                return resp.read()
+        except Exception:
+            _PREFER_TLS12 = False
+            raise
+    req = urllib.request.Request(url, headers=headers, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=min(timeout, 3.0)) as resp:
+            return resp.read()
+    except (ssl.SSLError, urllib.error.URLError, TimeoutError) as first_exc:
+        # Some institutional gateways reset or hang on TLS 1.3 middlebox connections; latch cleanly to TLS 1.2.
+        if isinstance(first_exc, urllib.error.HTTPError):
+            raise
+        ctx = ssl.create_default_context()
+        ctx.maximum_version = ssl.TLSVersion.TLSv1_2
+        with urllib.request.urlopen(urllib.request.Request(url, headers=headers, method="GET"), timeout=timeout, context=ctx) as resp:
+            _PREFER_TLS12 = True
+            return resp.read()
 
 
 def _classify_paper(paper: dict, is_safety_query: bool = False) -> str:

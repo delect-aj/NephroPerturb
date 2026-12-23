@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    52:
+HEADER 0  - Pocket Score                      : -0.2497
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    25
+HEADER 3  - Mean alpha-sphere radius          : 3.9884
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4130
+HEADER 5  - Mean B-factor of pocket residues  : 0.1582
+HEADER 6  - Hydrophobicity Score              : 14.7500
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 2.8750
+HEADER 9  - Pocket volume (Monte Carlo)       : 235.6265
+HEADER 10 - Pocket volume (convex hull)       : 5.4793
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 8.0000
+HEADER 13 - Number of apolar alpha sphere     :     9
+HEADER 14 - Proportion of apolar alpha sphere : 0.3600
+ATOM     99    O ALA A  17      -0.393  -3.226   5.518  0.38  2.14           O 0
+ATOM    103   CB ALA A  18      -2.770  -6.242   6.168  0.00  0.00           C 0
+ATOM     21    O SER A   3      -1.175  -3.682  13.070  0.00  0.00           O 0
+ATOM     48   CB ALA A   7      -5.083  -2.211  10.808  0.00  0.00           C 0
+ATOM   4320  OE2 GLU A 559       2.334  -1.040   6.309  0.44  1.07           O 0
+ATOM     39   CB LYS A   6      -0.203   0.131  11.607  0.00  0.00           C 0
+ATOM     42   CD LYS A   6       2.303   0.343  11.422  0.00  0.00           C 0
+ATOM     20   CB SER A   3       0.570  -6.275  13.330  0.00  0.00           C 0
+ATOM    110  CG2 THR A  19       2.348  -7.997   7.325  0.00  0.00           C 0
+ATOM    101   CA ALA A  18      -1.369  -6.102   5.562  0.00  0.00           C 0
+ATOM    111  OG1 THR A  19       0.370  -9.284   7.609  0.00  0.00           O 0
+ATOM     45    N ALA A   7      -3.532  -0.502  11.538  0.68  1.09           N 0
+ATOM     46   CA ALA A   7      -4.570  -0.792  10.544  0.00  0.00           C 0
+ATOM     18   CA SER A   3       0.597  -4.932  14.072  0.00  0.00           C 0
+ATOM     38    C LYS A   6      -2.715   0.547  11.438  0.00  0.00           C 0
+ATOM     63   CB ALA A  10      -2.353   2.386   7.977  0.00  0.00           C 0
+ATOM   4319  OE1 GLU A 559       1.374   0.862   5.728  0.75  2.14           O 0
+TER
+END

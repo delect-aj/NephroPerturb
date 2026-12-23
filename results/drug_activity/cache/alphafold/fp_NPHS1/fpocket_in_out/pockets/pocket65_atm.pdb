@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    65:
+HEADER 0  - Pocket Score                      : 0.0020
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9213
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6393
+HEADER 5  - Mean B-factor of pocket residues  : 0.2556
+HEADER 6  - Hydrophobicity Score              : 10.4000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 2.4000
+HEADER 9  - Pocket volume (Monte Carlo)       : 201.7017
+HEADER 10 - Pocket volume (convex hull)       : 1.4579
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1176
+ATOM   8171    N SER A1079     -30.290  -9.028 -52.781  0.00  0.00           N 0
+ATOM   8161   CB ASN A1077     -35.990  -7.639 -50.439  0.00  0.00           C 0
+ATOM   8162    O ASN A1077     -34.751  -6.756 -52.935  0.00  0.00           O 0
+ATOM   8182   SG CYS A1080     -30.521 -13.325 -52.188  0.00  0.00           S 0
+ATOM   8177    N CYS A1080     -29.110 -11.185 -50.314  0.00  0.00           N 0
+ATOM   8168    C ALA A1078     -30.663  -7.842 -52.270  0.00  0.00           C 0
+ATOM   8166    N ALA A1078     -32.835  -6.739 -51.755  0.63  3.28           N 0
+ATOM   8165  OD1 ASN A1077     -35.481  -8.201 -48.174  0.67  7.50           O 0
+ATOM   8167   CA ALA A1078     -31.951  -7.198 -52.833  0.00  0.00           C 0
+ATOM   8160    C ASN A1077     -34.164  -6.633 -51.861  0.00  0.00           C 0
+ATOM   8170    O ALA A1078     -30.029  -7.257 -51.400  0.47  6.43           O 0
+ATOM   8175    O SER A1079     -28.295  -9.158 -50.266  0.00  0.00           O 0
+ATOM   8156    O SER A1076     -33.895  -3.990 -49.994  0.00  0.00           O 0
+ATOM   8159   CA ASN A1077     -34.986  -6.472 -50.566  0.00  0.00           C 0
+TER
+END

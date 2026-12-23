@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : -0.1087
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.9500
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4948
+HEADER 5  - Mean B-factor of pocket residues  : 0.8742
+HEADER 6  - Hydrophobicity Score              : 33.5714
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.7143
+HEADER 9  - Pocket volume (Monte Carlo)       : 209.7842
+HEADER 10 - Pocket volume (convex hull)       : 3.7989
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2105
+ATOM   7724    O ILE A1136      -4.745  40.818  -2.172  0.55  6.43           O 0
+ATOM   7720    N ILE A1136      -2.574  40.488  -0.213  0.77  3.28           N 0
+ATOM   7647  CG2 THR A1126      -8.756  43.288   4.119  0.00  0.00           C 0
+ATOM   7648  OG1 THR A1126      -9.601  41.939   2.378  0.24  6.43           O 0
+ATOM   7718  CG2 THR A1135      -1.453  44.139   0.092  0.00  0.00           C 0
+ATOM   7643   CA THR A1126      -8.455  40.743   4.117  0.00  0.00           C 0
+ATOM   7709    O LEU A1134      -1.930  40.621   3.615  0.71  7.50           O 0
+ATOM   7714   CA THR A1135      -1.154  41.875   1.205  0.00  0.00           C 0
+ATOM   7719  OG1 THR A1135      -0.218  43.932   2.071  0.27  5.36           O 0
+ATOM   7666   CB ALA A1129      -4.142  38.310   4.132  0.00  0.00           C 0
+ATOM   7638   CG LYS A1125      -7.682  38.048   0.572  0.00  0.00           C 0
+ATOM   7637    O LYS A1125      -7.175  38.275   4.040  0.00  0.00           O 0
+ATOM   7640   CE LYS A1125      -6.966  39.026  -1.605  0.00  0.00           C 0
+ATOM   7646    O THR A1126      -7.266  41.116   6.153  0.60  4.29           O 0
+ATOM   7671   CB SER A1130      -4.806  42.002   8.270  0.00  0.00           C 0
+ATOM   7668    N SER A1130      -4.233  39.913   7.052  0.00  0.00           N 0
+TER
+END

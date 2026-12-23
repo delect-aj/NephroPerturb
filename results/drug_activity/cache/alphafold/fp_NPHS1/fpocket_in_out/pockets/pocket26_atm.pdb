@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    26:
+HEADER 0  - Pocket Score                      : 0.0946
+HEADER 1  - Drug Score                        : 0.0008
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.0598
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6661
+HEADER 5  - Mean B-factor of pocket residues  : 0.8477
+HEADER 6  - Hydrophobicity Score              : 41.4000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 3.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 221.6740
+HEADER 10 - Pocket volume (convex hull)       : 2.9335
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.4667
+ATOM   2831  CZ2 TRP A 378      41.587 -20.832 -51.492  0.00  0.00           C 0
+ATOM   3112  OG1 THR A 414      46.313 -13.585 -48.792  0.52  6.43           O 0
+ATOM   2818    O GLY A 377      45.941 -20.483 -47.132  0.18  9.64           O 0
+ATOM   2816   CA GLY A 377      47.411 -19.524 -48.764  0.00  0.00           C 0
+ATOM   3106    N THR A 414      48.728 -14.987 -49.140  0.59  1.09           N 0
+ATOM   3105  CD2 LEU A 413      49.754 -17.859 -52.832  0.00  0.00           C 0
+ATOM   3109   CB THR A 414      46.795 -14.377 -47.731  0.00  0.00           C 0
+ATOM   2829  NE1 TRP A 378      43.940 -21.505 -52.213  0.00  0.00           N 0
+ATOM   2827  CE2 TRP A 378      42.829 -21.477 -51.396  0.00  0.00           C 0
+ATOM   2830  CH2 TRP A 378      40.641 -21.021 -50.470  0.00  0.00           C 0
+ATOM   2817    C GLY A 377      46.562 -20.650 -48.175  0.00  0.00           C 0
+ATOM   2832  CZ3 TRP A 378      40.950 -21.842 -49.371  0.00  0.00           C 0
+ATOM   3097    O GLY A 412      48.732 -13.275 -52.302  0.63  9.64           O 0
+ATOM   2828  CE3 TRP A 378      42.202 -22.481 -49.284  0.00  0.00           C 0
+ATOM   2826  CD2 TRP A 378      43.173 -22.319 -50.296  0.00  0.00           C 0
+ATOM   3099   CA LEU A 413      50.101 -15.339 -51.099  0.00  0.00           C 0
+TER
+END

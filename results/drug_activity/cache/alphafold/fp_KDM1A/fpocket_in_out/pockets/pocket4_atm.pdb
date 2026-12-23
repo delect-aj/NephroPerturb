@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : 0.0582
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    22
+HEADER 3  - Mean alpha-sphere radius          : 3.6011
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.3903
+HEADER 5  - Mean B-factor of pocket residues  : 0.9954
+HEADER 6  - Hydrophobicity Score              : 44.4545
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.2727
+HEADER 9  - Pocket volume (Monte Carlo)       : 123.2080
+HEADER 10 - Pocket volume (convex hull)       : 3.8146
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 5.0000
+HEADER 13 - Number of apolar alpha sphere     :     6
+HEADER 14 - Proportion of apolar alpha sphere : 0.2727
+ATOM   1940    O LEU A 261      17.414   4.618  -9.072  0.59  2.14           O 0
+ATOM   1292  NH2 ARG A 182      11.506   1.978  -6.663  0.30  6.56           N 0
+ATOM   1278   CA SER A 181      15.302   1.250  -4.130  0.00  0.00           C 0
+ATOM   1968  CE1 PHE A 264      14.531   6.900  -8.972  0.00  0.00           C 0
+ATOM   1280   CB SER A 181      16.635   1.053  -4.851  0.00  0.00           C 0
+ATOM   1943  CD2 LEU A 261      15.403   0.323  -9.096  0.00  0.00           C 0
+ATOM   1970   CZ PHE A 264      13.404   7.435  -8.323  0.00  0.00           C 0
+ATOM   1935    O GLY A 260      14.294   4.269 -11.644  0.46  3.21           O 0
+ATOM   6292  CD1 LEU A 819      10.964   5.018 -12.224  0.00  0.00           C 0
+ATOM   6275  CD2 LEU A 816       9.221   2.339  -9.006  0.00  0.00           C 0
+ATOM   1291  NH1 ARG A 182      10.983   2.574  -4.619  0.27  1.09           N 0
+ATOM   2527   CA PRO A 341      10.182   6.482  -5.204  0.00  0.00           C 0
+ATOM   1937   CA LEU A 261      16.528   2.949 -10.565  0.00  0.00           C 0
+ATOM   1272    O GLN A 180      13.860   3.153  -2.618  0.41  4.29           O 0
+ATOM   1623  CD2 LEU A 222      17.318   7.023  -4.022  0.00  0.00           C 0
+ATOM   1282   OG SER A 181      17.410   2.232  -4.743  0.61  1.07           O 0
+ATOM   2552  CG2 VAL A 344      14.479   8.823  -5.026  0.00  0.00           C 0
+TER
+END

@@ -1,6 +1,7 @@
 #!/usr/bin/env python
 """Build the chemical core: pert_info merge, RDKit descriptors, ECFP4,
 InChIKey-14 scaffold merge."""
+import argparse
 import sys
 import time
 from pathlib import Path
@@ -13,7 +14,7 @@ from rdkit.Chem import FilterCatalog
 from rdkit.Chem import rdFingerprintGenerator
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CP_TYPE, load_settings, paths, phase_specs, read_tsv_gz
+from common import CP_TYPE, load_settings, paths, phase_specs, read_tsv_gz, resolve_store
 
 RDLogger.DisableLog("rdApp.*")
 MISSING = {"-666", "", "nan", "None"}
@@ -34,22 +35,37 @@ def build_pains():
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--release", default="phase1_2", help="phase1_2 | lincs2020")
+    args = ap.parse_args()
+
     t0 = time.time()
     cfg = load_settings()
-    lv = paths()["level5"]
     share = paths()["share_lincs"]
-    store = paths()["store"]
+    store = resolve_store(args.release, cfg)
     out = store / "chem"
     out.mkdir(parents=True, exist_ok=True)
+    cp_index = pd.read_parquet(store / "cp_index.parquet")
 
-    p1 = read_tsv_gz(share / phase_specs()["phase1"]["pert"])
-    p2 = read_tsv_gz(share / phase_specs()["phase2"]["pert"])
-    p1 = p1[p1["pert_type"] == CP_TYPE]
-    p2 = p2[p2["pert_type"] == CP_TYPE]
-    p1 = p1.drop_duplicates("pert_id").set_index("pert_id")
-    p2 = p2.drop_duplicates("pert_id").set_index("pert_id")
-    all_ids = list(dict.fromkeys(list(p1.index) + list(p2.index)))
-    print(f"[pert_info] p1 cp={len(p1)} p2 cp={len(p2)} union={len(all_ids)}")
+    if (args.release or "phase1_2").strip().lower() in ("lincs2020", "lincs2020_human", "l1000_2020_human"):
+        l20_pert = Path(cfg["lincs2020"]["data_dir"]) / cfg["lincs2020"]["files"]["pert"]
+        p20 = pd.read_csv(l20_pert, sep="\t", dtype=str).rename(columns={"cmap_name": "pert_iname"})
+        p20 = p20.drop_duplicates("pert_id").set_index("pert_id")
+        p1, p2 = p20, pd.DataFrame()
+        # Keep exact cp_index order + any remaining pert_ids from compoundinfo_beta
+        cp_names = cp_index.set_index("pert_id")["pert_iname"].to_dict()
+        all_ids = cp_index["pert_id"].tolist()
+        print(f"[pert_info:lincs2020] compoundinfo={len(p20)} cp_index={len(all_ids)}")
+    else:
+        p1 = read_tsv_gz(share / phase_specs()["phase1"]["pert"])
+        p2 = read_tsv_gz(share / phase_specs()["phase2"]["pert"])
+        p1 = p1[p1["pert_type"] == CP_TYPE]
+        p2 = p2[p2["pert_type"] == CP_TYPE]
+        p1 = p1.drop_duplicates("pert_id").set_index("pert_id")
+        p2 = p2.drop_duplicates("pert_id").set_index("pert_id")
+        cp_names = {}
+        all_ids = list(dict.fromkeys(list(p1.index) + list(p2.index)))
+        print(f"[pert_info] p1 cp={len(p1)} p2 cp={len(p2)} union={len(all_ids)}")
 
     def pick(pid, col):
         for frame in (p1, p2):
@@ -57,6 +73,8 @@ def main():
                 v = clean(frame.at[pid, col])
                 if v:
                     return v
+        if col == "pert_iname":
+            return clean(cp_names.get(pid))
         return None
 
     catalog = build_pains()
@@ -95,9 +113,8 @@ def main():
     compounds["inchikey14"] = compounds["inchikey"].where(
         compounds["inchikey"].notna(), "").str.slice(0, 14).replace("", None)
 
-    cp_index = pd.read_parquet(store / "cp_index.parquet")
     compounds = compounds.merge(
-        cp_index[["pert_id", "matrix_row_idx", "n_sigs", "kprl_lambda"]],
+        cp_index[["pert_id", "matrix_row_idx", "n_sigs"]],
         on="pert_id", how="left")
     unmatched = int(compounds["matrix_row_idx"].isna().sum())
     compounds["matrix_row_idx"] = compounds["matrix_row_idx"].astype("Int64")

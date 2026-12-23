@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    78:
+HEADER 0  - Pocket Score                      : -0.0755
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9349
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4460
+HEADER 5  - Mean B-factor of pocket residues  : 0.9139
+HEADER 6  - Hydrophobicity Score              : 25.4286
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 235.1049
+HEADER 10 - Pocket volume (convex hull)       : 11.6563
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     0
+HEADER 14 - Proportion of apolar alpha sphere : 0.0000
+ATOM   7632  NE2 GLN A1004     -71.641 -38.995  25.300  0.00  0.00           N 0
+ATOM   7444   CB ALA A 979     -74.852 -32.864  25.757  0.00  0.00           C 0
+ATOM   7633  OE1 GLN A1004     -72.882 -38.002  23.819  0.30  7.50           O 0
+ATOM   7463  CG2 THR A 982     -77.115 -36.232  27.707  0.00  0.00           C 0
+ATOM   7675   OH TYR A1009     -70.696 -33.844  24.154  0.72  2.14           O 0
+ATOM   7496  NE2 HIS A 986     -71.507 -33.747  31.134  0.65  7.66           N 0
+ATOM   7461   CB THR A 982     -77.373 -35.200  28.804  0.00  0.00           C 0
+ATOM   7464  OG1 THR A 982     -76.597 -34.064  28.517  0.68  7.50           O 0
+ATOM   7631   CD GLN A1004     -71.761 -38.233  24.235  0.00  0.00           C 0
+ATOM   7429  CE2 TYR A 977     -68.912 -30.557  28.333  0.00  0.00           C 0
+ATOM   7616    O GLY A1002     -66.374 -35.380  25.626  0.46  6.43           O 0
+ATOM   7430   OH TYR A 977     -66.991 -31.461  29.435  0.54  5.36           O 0
+ATOM   7495  CE1 HIS A 986     -70.572 -34.238  31.962  0.00  0.00           C 0
+ATOM   7630   CG GLN A1004     -70.488 -37.683  23.597  0.00  0.00           C 0
+ATOM   7673  CE1 TYR A1009     -71.433 -31.778  25.105  0.00  0.00           C 0
+TER
+END

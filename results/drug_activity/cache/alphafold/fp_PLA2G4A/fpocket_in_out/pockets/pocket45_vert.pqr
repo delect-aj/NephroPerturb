@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.1022
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of V. Vertices             :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.6954
+HEADER 4  - Mean alpha-sphere SA              : 0.5115
+HEADER 5  - Mean B-factor                     : 0.1378
+HEADER 6  - Hydrophobicity Score              : 30.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Volume Score                      : 4.0000
+HEADER 9  - Real volume (approximation)       : 224.3908
+HEADER 10 - Charge Score                      :    -1
+HEADER 11 - Local hydrophobic density Score   : 0.0000
+HEADER 12 - Number of apolar alpha sphere     :     1
+HEADER 13 - Proportion of apolar alpha sphere : 0.0667
+ATOM      1    O STP    45     -24.790  31.972  -0.069    0.00     4.28
+ATOM      2    O STP    45     -24.591  31.156  -0.596    0.00     3.85
+ATOM      3    C STP    45     -25.294  29.511  -2.150    0.00     4.14
+ATOM      4    O STP    45     -22.532  34.818  -0.888    0.00     3.87
+ATOM      5    O STP    45     -22.270  34.994  -0.302    0.00     3.52
+ATOM      6    O STP    45     -22.493  35.852  -0.500    0.00     3.54
+ATOM      7    O STP    45     -22.670  33.437  -0.161    0.00     3.73
+ATOM      8    O STP    45     -23.358  32.847  -0.067    0.00     3.76
+ATOM      9    O STP    45     -22.272  34.756  -0.116    0.00     3.42
+ATOM     10    O STP    45     -22.186  35.029  -0.182    0.00     3.43
+ATOM     11    O STP    45     -22.540  33.199   0.390    0.00     3.59
+ATOM     12    O STP    45     -22.558  33.127   0.484    0.00     3.58
+ATOM     13    O STP    45     -22.362  33.067   0.552    0.00     3.45
+ATOM     14    O STP    45     -23.899  31.741   1.979    0.00     3.79
+ATOM     15    O STP    45     -22.600  32.993   0.769    0.00     3.50
+TER
+END

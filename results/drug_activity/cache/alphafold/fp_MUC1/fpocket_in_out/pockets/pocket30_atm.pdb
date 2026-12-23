@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : -0.1639
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    24
+HEADER 3  - Mean alpha-sphere radius          : 3.9158
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5209
+HEADER 5  - Mean B-factor of pocket residues  : 0.7988
+HEADER 6  - Hydrophobicity Score              : 18.1667
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 230.0336
+HEADER 10 - Pocket volume (convex hull)       : 5.7281
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 7.0000
+HEADER 13 - Number of apolar alpha sphere     :     8
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   7632   CZ TYR A1124     -16.594  34.673   6.437  0.00  0.00           C 0
+ATOM   7296   CB LYS A1082     -13.884  27.694  10.033  0.00  0.00           C 0
+ATOM   7299   CD LYS A1082     -13.078  29.726  11.279  0.00  0.00           C 0
+ATOM   7631   OH TYR A1124     -17.890  34.537   6.820  0.00  0.00           O 0
+ATOM   7629  CE1 TYR A1124     -15.731  35.532   7.153  0.00  0.00           C 0
+ATOM   7301   NZ LYS A1082     -12.003  31.932  11.712  0.00  0.00           N 0
+ATOM   7627  CD1 TYR A1124     -14.388  35.671   6.754  0.00  0.00           C 0
+ATOM   7268    O GLN A1079     -10.999  31.189   8.844  0.42  6.43           O 0
+ATOM   7591  NE2 GLN A1120     -15.095  29.211   4.226  0.50  1.09           N 0
+ATOM   7630  CE2 TYR A1124     -16.108  33.955   5.326  0.00  0.00           C 0
+ATOM   7309  NE2 GLN A1083     -18.935  27.958   4.816  0.11  5.47           N 0
+ATOM   7307   CG GLN A1083     -17.761  26.496   6.410  0.00  0.00           C 0
+ATOM   7293    N LYS A1082     -13.056  27.228   7.769  0.00  0.00           N 0
+ATOM   7277    O ILE A1080     -12.950  30.091   5.865  0.28  3.21           O 0
+ATOM   7628  CD2 TYR A1124     -14.763  34.090   4.937  0.00  0.00           C 0
+ATOM   7626   CG TYR A1124     -13.903  34.952   5.644  0.00  0.00           C 0
+TER
+END

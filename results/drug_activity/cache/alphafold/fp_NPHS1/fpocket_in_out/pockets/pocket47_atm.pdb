@@ -1,0 +1,34 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    47:
+HEADER 0  - Pocket Score                      : 0.0524
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.2706
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6039
+HEADER 5  - Mean B-factor of pocket residues  : 0.9159
+HEADER 6  - Hydrophobicity Score              : 18.0000
+HEADER 7  - Polarity Score                    :     2
+HEADER 8  - Amino Acid based volume Score     : 5.2500
+HEADER 9  - Pocket volume (Monte Carlo)       : 225.7395
+HEADER 10 - Pocket volume (convex hull)       : 1.7769
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2667
+ATOM   4811  CE2 PHE A 637      11.899  24.920 -56.240  0.00  0.00           C 0
+ATOM   4812   CZ PHE A 637      12.977  24.051 -56.486  0.00  0.00           C 0
+ATOM   4831   CD ARG A 639       9.931  26.803 -51.636  0.00  0.00           C 0
+ATOM   4833  NH1 ARG A 639      10.538  25.485 -49.112  0.00  0.00           N 0
+ATOM   4681   CZ ARG A 620       9.668  21.753 -56.391  0.00  0.00           C 0
+ATOM   4835   CZ ARG A 639       9.329  25.473 -49.603  0.00  0.00           C 0
+ATOM   4679  NH1 ARG A 620       9.117  20.627 -56.033  0.00  0.00           N 0
+ATOM   4677   CD ARG A 620       7.822  23.119 -55.432  0.00  0.00           C 0
+ATOM   4834  NH2 ARG A 639       8.405  24.867 -48.915  0.00  0.00           N 0
+ATOM   4661    O GLY A 618       6.211  26.103 -51.850  0.55  4.29           O 0
+ATOM   4832   NE ARG A 639       9.022  26.046 -50.755  0.59  1.09           N 0
+ATOM   4678   NE ARG A 620       9.081  22.917 -56.177  0.65  1.09           N 0
+TER
+END

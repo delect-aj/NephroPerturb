@@ -1,0 +1,13 @@
+direction_class,match_type,n_edges,n_targets
+activator,Exact 27-char InChIKey,724,176
+activator,External / non-LINCS,2494,318
+activator,InChIKey-14 mismatch (blocked),133,90
+inhibitor,Exact 27-char InChIKey,2976,773
+inhibitor,External / non-LINCS,7011,1188
+inhibitor,InChIKey-14 mismatch (blocked),321,203
+modulator,Exact 27-char InChIKey,135,119
+modulator,External / non-LINCS,348,168
+modulator,InChIKey-14 mismatch (blocked),8,7
+unknown,Exact 27-char InChIKey,27,22
+unknown,External / non-LINCS,511,206
+unknown,InChIKey-14 mismatch (blocked),2,1

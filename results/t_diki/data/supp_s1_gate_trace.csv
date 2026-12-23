@@ -1,0 +1,6 @@
+step_idx,step_label,admitted,auroc,delta_auroc
+0,2D Ensemble,True,0.7733,0.0132
+1,+ 3D Descriptors,True,0.7783,0.005
+2,+ Structural alerts,True,0.7824,0.0041
+3,+ Renal transporters,True,0.7843,0.0019
+4,+ Transcriptomics,False,0.7813,-0.003

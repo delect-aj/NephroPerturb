@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    71:
+HEADER 0  - Pocket Score                      : -0.0242
+HEADER 1  - Drug Score                        : 0.0010
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 3.9082
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5041
+HEADER 5  - Mean B-factor of pocket residues  : 0.8921
+HEADER 6  - Hydrophobicity Score              : 24.1111
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 2.8889
+HEADER 9  - Pocket volume (Monte Carlo)       : 180.9942
+HEADER 10 - Pocket volume (convex hull)       : 2.7321
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2500
+ATOM   4333   CB PRO A 575      16.497  25.750 -81.146  0.00  0.00           C 0
+ATOM   4341    O VAL A 576      13.016  26.749 -77.809  0.46  2.14           O 0
+ATOM   4478   CB PRO A 594      16.185  31.426 -81.024  0.00  0.00           C 0
+ATOM   4480   CG PRO A 594      15.410  31.782 -82.291  0.00  0.00           C 0
+ATOM   4481   CD PRO A 594      14.490  32.906 -81.818  0.00  0.00           C 0
+ATOM   4554   CB ALA A 604      14.577  30.127 -76.485  0.00  0.00           C 0
+ATOM   4467    O ALA A 592      12.254  34.050 -78.172  0.78  6.43           O 0
+ATOM   4461   CB ALA A 591       7.750  33.307 -76.430  0.00  0.00           C 0
+ATOM   4560    O ALA A 605      11.140  33.466 -74.436  0.77  1.07           O 0
+ATOM   4351  OD1 ASN A 577       7.982  27.225 -77.245  0.64  4.29           O 0
+ATOM   4352    N LEU A 578       9.490  27.071 -74.802  0.57  1.09           N 0
+ATOM   4345   CA ASN A 577      10.464  25.910 -76.776  0.00  0.00           C 0
+ATOM   4358  CD1 LEU A 578      12.214  29.961 -73.059  0.00  0.00           C 0
+ATOM   4355   CB LEU A 578      10.055  28.692 -73.036  0.00  0.00           C 0
+ATOM   4357   CG LEU A 578      11.588  28.574 -73.099  0.00  0.00           C 0
+TER
+END

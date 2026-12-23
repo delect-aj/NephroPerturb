@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    38:
+HEADER 0  - Pocket Score                      : -0.2115
+HEADER 1  - Drug Score                        : 0.0000
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 4.2297
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4830
+HEADER 5  - Mean B-factor of pocket residues  : 0.4329
+HEADER 6  - Hydrophobicity Score              : 11.7143
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 5.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 365.3912
+HEADER 10 - Pocket volume (convex hull)       : 18.3276
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1000
+ATOM    341   CA GLN A  48       1.236  13.380 -29.430  0.00  0.00           C 0
+ATOM    347  NE2 GLN A  48      -2.712  11.113 -28.780  0.59  5.47           N 0
+ATOM    345   CG GLN A  48      -1.266  12.857 -29.701  0.00  0.00           C 0
+ATOM    343   CB GLN A  48       0.175  12.435 -30.024  0.00  0.00           C 0
+ATOM    344    O GLN A  48       3.025  11.801 -29.309  0.00  0.00           O 0
+ATOM    920   CD GLN A 121       0.902   8.806 -21.408  0.00  0.00           C 0
+ATOM    919   CG GLN A 121      -0.352   9.010 -20.558  0.00  0.00           C 0
+ATOM    954   CE LYS A 125      -2.958   6.525 -25.088  0.00  0.00           C 0
+ATOM    337    O PRO A  47       1.903  15.704 -28.006  0.69  3.21           O 0
+ATOM    955   NZ LYS A 125      -1.633   6.082 -25.577  0.56  5.47           N 0
+ATOM    922  OE1 GLN A 121       1.093   7.789 -22.064  0.74  5.36           O 0
+ATOM    358   CB LYS A  50       6.320  15.011 -26.602  0.00  0.00           C 0
+ATOM    401  NE1 TRP A  55       6.515  12.812 -21.936  0.82  2.19           N 0
+ATOM    403  CZ2 TRP A  55       4.286  13.502 -20.915  0.00  0.00           C 0
+ATOM    359    O LYS A  50       6.528  11.984 -26.672  0.63  8.57           O 0
+ATOM    921  NE2 GLN A 121       1.779   9.782 -21.472  0.76  9.84           N 0
+ATOM    377  CD1 LEU A  52       6.043   7.715 -22.790  0.00  0.00           C 0
+TER
+END

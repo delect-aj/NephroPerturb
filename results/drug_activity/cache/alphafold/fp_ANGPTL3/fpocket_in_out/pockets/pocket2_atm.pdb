@@ -1,0 +1,41 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     2:
+HEADER 0  - Pocket Score                      : 0.1326
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    16
+HEADER 3  - Mean alpha-sphere radius          : 4.1700
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7801
+HEADER 5  - Mean B-factor of pocket residues  : 0.8628
+HEADER 6  - Hydrophobicity Score              : -21.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 383.7862
+HEADER 10 - Pocket volume (convex hull)       : 11.7497
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 1.0000
+HEADER 13 - Number of apolar alpha sphere     :     2
+HEADER 14 - Proportion of apolar alpha sphere : 0.1250
+ATOM   1443   CB ASP A 177     -32.303  10.524  47.448  0.00  0.00           C 0
+ATOM   1413    O ASN A 173     -35.023   8.637  48.707  0.00  0.00           O 0
+ATOM   1445   CG ASP A 177     -31.239  11.587  47.723  0.00  0.00           C 0
+ATOM   1446  OD1 ASP A 177     -31.548  12.776  47.489  0.00  0.00           O 0
+ATOM   1447  OD2 ASP A 177     -30.161  11.202  48.229  0.00  0.00           O 0
+ATOM   1422   OG SER A 174     -32.107   5.650  51.019  0.64  8.57           O 0
+ATOM   1412   CB ASN A 173     -36.859   8.257  51.467  0.00  0.00           C 0
+ATOM   1411    C ASN A 173     -35.409   7.725  49.436  0.00  0.00           C 0
+ATOM   1388   CG LYS A 170     -34.478   4.495  55.363  0.00  0.00           C 0
+ATOM   1387    O LYS A 170     -35.337   4.952  52.176  0.61  2.14           O 0
+ATOM   1353    O THR A 166     -38.549   2.560  56.850  0.61  4.29           O 0
+ATOM   1383    N LYS A 170     -38.061   4.032  54.178  0.71  1.09           N 0
+ATOM   1382  OE2 GLU A 169     -42.787   5.298  56.786  0.00  0.00           O 0
+ATOM   1415  ND2 ASN A 173     -38.643   8.427  53.109  0.00  0.00           N 0
+ATOM   1386   CB LYS A 170     -35.884   3.893  55.281  0.00  0.00           C 0
+ATOM   1384   CA LYS A 170     -36.665   4.473  54.098  0.00  0.00           C 0
+ATOM   1377   CB GLU A 169     -41.174   4.541  54.668  0.00  0.00           C 0
+ATOM   1418   CA SER A 174     -33.308   6.493  49.090  0.00  0.00           C 0
+ATOM   1417    N SER A 174     -34.638   6.662  49.697  0.00  0.00           N 0
+TER
+END

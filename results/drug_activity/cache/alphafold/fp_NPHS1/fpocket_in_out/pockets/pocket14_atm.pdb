@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : 0.1242
+HEADER 1  - Drug Score                        : 0.0018
+HEADER 2  - Number of alpha spheres           :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.7799
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5386
+HEADER 5  - Mean B-factor of pocket residues  : 0.9029
+HEADER 6  - Hydrophobicity Score              : 12.6000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 160.6787
+HEADER 10 - Pocket volume (convex hull)       : 2.0885
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.4762
+ATOM   4847   CB ASN A 641       9.887  33.632 -49.946  0.00  0.00           C 0
+ATOM   4851  OD1 ASN A 641       9.448  33.525 -47.581  0.63  3.21           O 0
+ATOM   4831   CD ARG A 639       9.931  26.803 -51.636  0.00  0.00           C 0
+ATOM   4833  NH1 ARG A 639      10.538  25.485 -49.112  0.00  0.00           N 0
+ATOM   4849   CG ASN A 641      10.163  33.943 -48.480  0.00  0.00           C 0
+ATOM   4845   CA ASN A 641       8.394  33.350 -50.177  0.00  0.00           C 0
+ATOM   4830   CG ARG A 639       9.142  27.637 -52.652  0.00  0.00           C 0
+ATOM   4844    N ASN A 641       8.154  32.934 -51.562  0.00  0.00           N 0
+ATOM   4829    O ARG A 639       9.656  31.292 -53.892  0.50  4.29           O 0
+ATOM   4828   CB ARG A 639      10.065  28.227 -53.729  0.00  0.00           C 0
+ATOM   4656  CE1 HIS A 617       7.039  31.058 -46.630  0.00  0.00           C 0
+ATOM   4657  NE2 HIS A 617       6.742  29.767 -46.421  0.00  0.00           N 0
+ATOM   4835   CZ ARG A 639       9.329  25.473 -49.603  0.00  0.00           C 0
+ATOM   4832   NE ARG A 639       9.022  26.046 -50.755  0.59  1.09           N 0
+ATOM   4659   CA GLY A 618       5.903  27.786 -50.221  0.00  0.00           C 0
+ATOM   4840    O LEU A 640       6.592  31.403 -51.063  0.66  1.07           O 0
+TER
+END

@@ -13,7 +13,7 @@ import re
 
 SOP_IDS = ["SOP-1", "SOP-2", "SOP-3", "SOP-4", "SOP-5", "SOP-6", "OUT_OF_SCOPE"]
 
-SYSTEM_PROMPT = """You are a parameter extractor for NephroPerturb, a kidney drug-repurposing engine.
+SYSTEM_PROMPT = """You are a parameter extractor for RenalKB–NephroAgent, a kidney drug-repurposing engine.
 Return ONLY compact JSON with keys: sop_id, params, missing, confidence.
 sop_id is one of SOP-1..SOP-6 or OUT_OF_SCOPE.
 SOP-1 gene-signature reversal (params: up_genes, down_genes, context,
@@ -215,7 +215,7 @@ def _rule_route(text):
     if not SCOPE_WORDS.search(text):
         return {"sop_id": "OUT_OF_SCOPE", "params": {},
                 "missing": [], "confidence": 0.8, "mode": "rules",
-                "message": "This question is outside NephroPerturb's scope (kidney disease drug repurposing)."}
+                "message": "This question is outside RenalKB–NephroAgent's scope (kidney disease drug repurposing)."}
     # Explicit up/down gene lists always mean the signature-reversal SOP,
     # even if genes collide with pathway keywords (TGFB1, PPARA ...)
     up_genes, down_genes = _parse_signature(text)
@@ -326,8 +326,13 @@ def route(text, use_llm=True):
 NUMBER_RE = re.compile(r"(?<![A-Za-z0-9_.])(-?\d+(?:\.\d+)?)(%?)")
 NAME_RE = re.compile(r"\b([A-Za-z][a-z]+(?:-[a-z]+)+)\b")
 BRD_RE = re.compile(r"\bBRD-[A-Z0-9]{4,}\b")
-ALLOW_NAMES = {"t-diki", "renalconn", "diril", "lincs", "progeny", "collectri",
-               "rtps", "pcr", "dna", "rna", "kg", "mg", "nm", "μm", "um"}
+ALLOW_NAMES = {
+    "t-diki", "renalconn", "diril", "lincs", "progeny", "collectri",
+    "rtps", "pcr", "dna", "rna", "kg", "mg", "nm", "μm", "um",
+    "cis-pqtl", "cis-eqtl", "cf-eqtl", "loss-of-function",
+    "on-target", "off-tissue", "single-cell", "cell-fraction",
+    "knowledge-base", "target-level", "renal-enriched", "ckm-shared",
+}
 EXEMPT_NUMBERS = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
 
@@ -380,6 +385,31 @@ def verify_summary(text, results):
     return (len(reasons) == 0), reasons
 
 
+def _format_kb_evidence(r):
+    ke = r.get("knowledge_evidence") or {}
+    parts = []
+    ek = ke.get("expr_kidney") if "expr_kidney" in ke else r.get("expr_kidney")
+    if ek is not None and float(ek) > 0:
+        parts.append(f"KidneyExpr={float(ek):.3f}")
+    mm = ke.get("mimicry") if "mimicry" in ke else r.get("mimicry")
+    if mm is not None and float(mm) > 0:
+        parts.append(f"KnockdownMimicry={float(mm):.3f}")
+    gc = ke.get("genetic_causal") if "genetic_causal" in ke else r.get("genetic_causal")
+    if gc is not None and float(gc) > 0:
+        gc_txt = f"HumanGeneticCausal={float(gc):.3f}"
+        dc = ke.get("dir_concordance") if "dir_concordance" in ke else r.get("dir_concordance")
+        if dc is not None and int(dc) != 0:
+            gc_txt += f" (dir={int(dc):+d})"
+        tsc = ke.get("tissue_specificity_class") or r.get("tissue_specificity_class")
+        if tsc:
+            gc_txt += f", class={tsc}"
+        loeuf = ke.get("gnomad_loeuf_min") if "gnomad_loeuf_min" in ke else r.get("gnomad_loeuf_min")
+        if loeuf is not None and loeuf == loeuf:
+            gc_txt += f", LOEUF={float(loeuf):.2f}"
+        parts.append(gc_txt)
+    return parts
+
+
 def summarize(results, question="", use_llm=True):
     top = results.get("results", [])[:5]
     if not top:
@@ -391,7 +421,18 @@ def summarize(results, question="", use_llm=True):
         f"T-DIKI={r.get('tdiki_tier', 'NA')}, DIRIL={r.get('diril_label', 'NA')}"
         for r in top
     ]
-    template = "Top 5 candidates ranked by RTPS:\n" + "\n".join(lines)
+    kb_lines = []
+    for r in top:
+        kb_parts = _format_kb_evidence(r)
+        if kb_parts:
+            nm = r.get("pert_iname") or r.get("pert_id")
+            kb_lines.append(f"- {nm}: " + "; ".join(kb_parts))
+    kb_block = (
+        "\n\nMatched Knowledge-Base Supporting Evidence (excluded from RTPS):\n" + "\n".join(kb_lines)
+        if kb_lines
+        else "\n\nKnowledge-Base Supporting Evidence: No target-level kidney expression, knockdown mimicry, or human genetic causality records matched for these top 5 candidates."
+    )
+    template = "Top 5 candidates ranked by RTPS (RenalConn & T-DIKI only):\n" + "\n".join(lines) + kb_block
     api_key = os.environ.get("DEEPSEEK_API_KEY")
     if not use_llm or not api_key:
         return {"summary": template, "llm_used": False, "verified": True}
@@ -403,8 +444,9 @@ def summarize(results, question="", use_llm=True):
             temperature=0,
             messages=[
                 {"role": "system", "content":
-                 "Summarize ONLY the supplied result table. Do not add drugs, "
-                 "targets or numbers that are absent. Reply in English, 4 sentences max."},
+                 "Summarize ONLY the supplied result table. RTPS ranks compounds strictly by RenalConn and T-DIKI; "
+                 "organize any matched knowledge_evidence (expr_kidney, mimicry, genetic_causal) as supporting knowledge-base context "
+                 "without adding drugs, targets, or numbers that are absent. Reply in English, 5 sentences max."},
                 {"role": "user", "content": question + "\n\n"
                  + json.dumps(top, ensure_ascii=False)},
             ],

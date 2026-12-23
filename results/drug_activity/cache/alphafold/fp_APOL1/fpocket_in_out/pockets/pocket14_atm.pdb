@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    14:
+HEADER 0  - Pocket Score                      : -0.0277
+HEADER 1  - Drug Score                        : 0.0007
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.7778
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6021
+HEADER 5  - Mean B-factor of pocket residues  : 0.3479
+HEADER 6  - Hydrophobicity Score              : -1.0000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.1429
+HEADER 9  - Pocket volume (Monte Carlo)       : 209.6219
+HEADER 10 - Pocket volume (convex hull)       : 8.4200
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2667
+ATOM   2070  CD1 LEU A 268      -2.421  -7.691  -6.726  0.00  0.00           C 0
+ATOM   2061   CB SER A 267      -7.699 -10.781  -4.347  0.00  0.00           C 0
+ATOM   2035    O ASN A 264      -7.232  -7.566  -6.185  0.00  0.00           O 0
+ATOM   2038  OD1 ASN A 264      -8.684  -9.823 -10.128  0.00  0.00           O 0
+ATOM   2064    N LEU A 268      -5.540  -8.272  -4.049  0.65  1.09           N 0
+ATOM   2034   CB ASN A 264      -8.364  -7.544  -9.447  0.00  0.00           C 0
+ATOM   2036   CG ASN A 264      -8.634  -8.652 -10.456  0.00  0.00           C 0
+ATOM    622  OD1 ASN A  83      -2.762  -5.658  -9.971  0.50  7.50           O 0
+ATOM   2037  ND2 ASN A 264      -8.787  -8.328 -11.718  0.48  7.66           N 0
+ATOM   2060    C SER A 267      -5.822  -9.394  -3.384  0.00  0.00           C 0
+ATOM   2062    O SER A 267      -4.959 -10.082  -2.840  0.00  0.00           O 0
+ATOM    598   OG SER A  80      -3.280  -4.805 -12.687  0.00  0.00           O 0
+ATOM    596   CB SER A  80      -3.332  -4.879 -14.096  0.00  0.00           C 0
+ATOM    614  OE1 GLN A  82      -6.245  -3.446 -13.353  0.00  0.00           O 0
+ATOM   2084   CB ASN A 271      -1.283 -10.869  -2.192  0.00  0.00           C 0
+ATOM   2087  ND2 ASN A 271      -2.774 -12.771  -2.423  0.00  0.00           N 0
+ATOM   2032   CA ASN A 264      -8.696  -7.974  -8.004  0.00  0.00           C 0
+TER
+END

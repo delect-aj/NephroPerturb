@@ -1,0 +1,47 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    55:
+HEADER 0  - Pocket Score                      : -0.2061
+HEADER 1  - Drug Score                        : 0.0015
+HEADER 2  - Number of alpha spheres           :    43
+HEADER 3  - Mean alpha-sphere radius          : 3.9414
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5115
+HEADER 5  - Mean B-factor of pocket residues  : 0.8048
+HEADER 6  - Hydrophobicity Score              : -10.2500
+HEADER 7  - Polarity Score                    :     7
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 345.4714
+HEADER 10 - Pocket volume (convex hull)       : 26.0789
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 14.0000
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.3488
+ATOM    528  OD1 ASN A  64      35.688 -13.168 -25.320  0.77  1.07           O 0
+ATOM    796   CZ TYR A  96      41.174 -12.943 -19.957  0.00  0.00           C 0
+ATOM    793  CE1 TYR A  96      40.496 -12.447 -18.822  0.00  0.00           C 0
+ATOM    795   OH TYR A  96      40.845 -14.162 -20.458  0.00  0.00           O 0
+ATOM    509  NE2 HIS A  62      33.608 -11.539 -23.366  0.00  0.00           N 0
+ATOM    527  ND2 ASN A  64      36.178 -15.199 -24.778  0.00  0.00           N 0
+ATOM    347  OD2 ASP A  43      39.164 -10.699 -25.559  0.00  0.00           O 0
+ATOM    535  ND2 ASN A  65      40.272 -14.054 -27.970  0.00  0.00           N 0
+ATOM    794  CE2 TYR A  96      42.187 -12.176 -20.568  0.00  0.00           C 0
+ATOM    324  OD1 ASP A  40      43.823  -9.770 -26.559  0.44  7.50           O 0
+ATOM    792  CD2 TYR A  96      42.517 -10.909 -20.052  0.00  0.00           C 0
+ATOM    784  OD1 ASN A  95      42.566  -6.057 -23.794  0.81  6.43           O 0
+ATOM    526   CG ASN A  64      36.123 -14.239 -25.668  0.00  0.00           C 0
+ATOM    776    O ALA A  94      39.043  -7.453 -24.153  0.71  3.21           O 0
+ATOM    778   CA ASN A  95      40.252  -6.338 -21.908  0.00  0.00           C 0
+ATOM    785    N TYR A  96      41.097  -7.568 -19.960  0.64  1.09           N 0
+ATOM    790   CG TYR A  96      41.848 -10.420 -18.914  0.00  0.00           C 0
+ATOM    791  CD1 TYR A  96      40.841 -11.187 -18.299  0.00  0.00           C 0
+ATOM    775   CB ALA A  94      36.001  -7.195 -23.922  0.00  0.00           C 0
+ATOM    508  CE1 HIS A  62      32.898 -10.702 -22.604  0.00  0.00           C 0
+ATOM    781    O ASN A  95      39.351  -6.215 -19.671  0.56  8.57           O 0
+ATOM    779    C ASN A  95      40.176  -6.719 -20.428  0.00  0.00           C 0
+ATOM    774    C ALA A  94      38.442  -6.578 -23.547  0.00  0.00           C 0
+ATOM    777    N ASN A  95      38.924  -6.034 -22.432  0.00  0.00           N 0
+ATOM    786   CA TYR A  96      41.106  -8.006 -18.554  0.00  0.00           C 0
+TER
+END

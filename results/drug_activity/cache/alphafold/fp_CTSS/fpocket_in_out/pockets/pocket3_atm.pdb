@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     3:
+HEADER 0  - Pocket Score                      : 0.1076
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of alpha spheres           :    19
+HEADER 3  - Mean alpha-sphere radius          : 3.8404
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6742
+HEADER 5  - Mean B-factor of pocket residues  : 0.9826
+HEADER 6  - Hydrophobicity Score              : -11.8333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 216.4220
+HEADER 10 - Pocket volume (convex hull)       : 5.8700
+HEADER 11 - Charge Score                      :     4
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1579
+ATOM    294    C GLY A  36      12.587  16.251  -7.708  0.00  0.00           C 0
+ATOM    312  NE2 GLN A  38      16.562  18.617  -4.794  0.00  0.00           N 0
+ATOM    293   CA GLY A  36      11.545  17.367  -7.854  0.00  0.00           C 0
+ATOM    295    O GLY A  36      13.137  16.067  -6.623  0.51  2.14           O 0
+ATOM    310   CG GLN A  38      16.900  16.614  -6.134  0.00  0.00           C 0
+ATOM    258   CB LYS A  32      14.382  15.672 -13.338  0.00  0.00           C 0
+ATOM    230  ND1 HIS A  29      17.329  19.697 -16.349  0.00  0.00           N 0
+ATOM    227    O HIS A  29      13.797  18.364 -15.795  0.47  1.07           O 0
+ATOM    231  CE1 HIS A  29      17.262  20.910 -15.776  0.00  0.00           C 0
+ATOM    264    N LYS A  33      12.445  18.099 -13.085  0.00  0.00           N 0
+ATOM    267   CB LYS A  33      12.337  20.516 -13.487  0.00  0.00           C 0
+ATOM    257    C LYS A  32      12.476  16.947 -12.405  0.00  0.00           C 0
+ATOM    300    O LYS A  37      15.707  15.555  -9.355  0.66  4.29           O 0
+ATOM    259    O LYS A  32      12.210  16.874 -11.208  0.00  0.00           O 0
+ATOM    262   CE LYS A  32      17.260  15.411 -14.261  0.00  0.00           C 0
+ATOM    263   NZ LYS A  32      18.711  15.341 -13.951  0.45  2.19           N 0
+ATOM    265   CA LYS A  33      12.083  19.386 -12.477  0.00  0.00           C 0
+TER
+END

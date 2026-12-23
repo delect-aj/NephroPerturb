@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    79:
+HEADER 0  - Pocket Score                      : -0.0875
+HEADER 1  - Drug Score                        : 0.0032
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.1814
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5478
+HEADER 5  - Mean B-factor of pocket residues  : 0.4638
+HEADER 6  - Hydrophobicity Score              : -5.3750
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 3.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 296.5865
+HEADER 10 - Pocket volume (convex hull)       : 6.5897
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6111
+ATOM   7869   CB PRO A1036     -68.195 -32.137  12.492  0.00  0.00           C 0
+ATOM   7901   CD GLN A1040     -69.882 -33.240   7.954  0.00  0.00           C 0
+ATOM   7903  OE1 GLN A1040     -70.148 -33.154   9.144  0.00  0.00           O 0
+ATOM   7902  NE2 GLN A1040     -70.415 -32.379   7.114  0.00  0.00           N 0
+ATOM   7898   CB GLN A1040     -67.569 -34.290   8.026  0.00  0.00           C 0
+ATOM   7912   CA SER A1042     -62.835 -30.828   6.813  0.00  0.00           C 0
+ATOM   7920    O GLY A1043     -63.241 -27.208   4.585  0.79  3.21           O 0
+ATOM   7917    N GLY A1043     -62.940 -29.994   4.521  0.53  2.19           N 0
+ATOM   7908    O PRO A1041     -64.445 -32.566   5.318  0.00  0.00           O 0
+ATOM   7233   CB THR A 953     -62.441 -31.704  16.296  0.00  0.00           C 0
+ATOM   7916   OG SER A1042     -60.891 -30.868   8.252  0.69  5.36           O 0
+ATOM   7243   CD PRO A 954     -64.326 -33.999  14.843  0.00  0.00           C 0
+ATOM   7226    O LEU A 952     -63.683 -28.872  14.180  0.48  5.36           O 0
+ATOM   7871   CG PRO A1036     -67.140 -31.654  13.483  0.00  0.00           C 0
+ATOM   7914   CB SER A1042     -62.175 -30.296   8.091  0.00  0.00           C 0
+ATOM   7899    O GLN A1040     -64.685 -34.642   8.458  0.00  0.00           O 0
+ATOM   7235  CG2 THR A 953     -61.290 -30.703  16.205  0.00  0.00           C 0
+ATOM   7231   CA THR A 953     -63.811 -31.184  15.808  0.00  0.00           C 0
+TER
+END

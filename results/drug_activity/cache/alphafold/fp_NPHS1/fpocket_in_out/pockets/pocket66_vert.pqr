@@ -1,0 +1,43 @@
+HEADER
+HEADER This is a pqr format file writen by the programm fpocket.                 
+HEADER It represent the voronoi vertices of a single pocket found by the         
+HEADER algorithm.                                                                
+HEADER                                                                           
+HEADER Information about the pocket    66:
+HEADER 0  - Pocket Score                      : 0.0011
+HEADER 1  - Drug Score                        : 0.0003
+HEADER 2  - Number of V. Vertices             :    21
+HEADER 3  - Mean alpha-sphere radius          : 3.9783
+HEADER 4  - Mean alpha-sphere SA              : 0.5369
+HEADER 5  - Mean B-factor                     : 0.2804
+HEADER 6  - Hydrophobicity Score              : 9.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Volume Score                      : 6.0000
+HEADER 9  - Real volume (approximation)       : 441.6211
+HEADER 10 - Charge Score                      :     3
+HEADER 11 - Local hydrophobic density Score   : 6.0000
+HEADER 12 - Number of apolar alpha sphere     :     7
+HEADER 13 - Proportion of apolar alpha sphere : 0.3333
+ATOM      1    O STP    66     -10.150 -19.265 -40.466    0.00     4.62
+ATOM      2    O STP    66     -10.735 -11.879 -36.214    0.00     3.67
+ATOM      3    O STP    66     -11.180 -13.701 -34.841    0.00     4.02
+ATOM      4    O STP    66     -11.254 -13.485 -34.636    0.00     4.05
+ATOM      5    O STP    66     -10.125 -19.251 -40.558    0.00     4.60
+ATOM      6    O STP    66     -10.771 -11.846 -37.729    0.00     3.46
+ATOM      7    C STP    66     -10.766 -11.370 -37.371    0.00     3.60
+ATOM      8    O STP    66      -9.839  -9.942 -36.288    0.00     3.86
+ATOM      9    O STP    66     -10.745 -10.651 -36.240    0.00     4.11
+ATOM     10    O STP    66      -9.360 -17.773 -40.119    0.00     3.84
+ATOM     11    O STP    66      -9.266 -17.195 -38.880    0.00     4.05
+ATOM     12    C STP    66     -10.628 -15.376 -37.435    0.00     3.90
+ATOM     13    O STP    66      -9.384 -17.567 -37.377    0.00     4.67
+ATOM     14    C STP    66     -10.749 -13.902 -37.484    0.00     3.56
+ATOM     15    C STP    66     -10.773 -14.098 -37.477    0.00     3.61
+ATOM     16    O STP    66     -10.768 -13.139 -38.038    0.00     3.42
+ATOM     17    O STP    66     -10.789 -13.212 -38.095    0.00     3.42
+ATOM     18    C STP    66     -11.047 -15.315 -36.692    0.00     4.08
+ATOM     19    O STP    66     -11.312 -15.588 -35.336    0.00     4.52
+ATOM     20    C STP    66     -10.683 -15.982 -37.192    0.00     4.21
+ATOM     21    C STP    66     -11.240 -18.397 -38.582    0.00     4.26
+TER
+END

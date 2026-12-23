@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    28:
+HEADER 0  - Pocket Score                      : -0.0403
+HEADER 1  - Drug Score                        : 0.0004
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7194
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4831
+HEADER 5  - Mean B-factor of pocket residues  : 0.9724
+HEADER 6  - Hydrophobicity Score              : 18.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 103.9137
+HEADER 10 - Pocket volume (convex hull)       : 0.8573
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.2941
+ATOM   5647    O VAL A 707     -23.404   5.307  14.607  0.00  0.00           O 0
+ATOM   5675  OE2 GLU A 710     -27.169   7.378  17.135  0.54  5.36           O 0
+ATOM   4955   NZ LYS A 624     -26.230  12.258  13.826  0.00  0.00           N 0
+ATOM   5672   CG GLU A 710     -27.900   7.134  14.855  0.00  0.00           C 0
+ATOM   5673   CD GLU A 710     -27.930   7.809  16.238  0.00  0.00           C 0
+ATOM   5676    N ALA A 711     -25.237   6.180  12.283  0.68  2.19           N 0
+ATOM   5703  OE1 GLU A 714     -27.995  10.440  12.956  0.00  0.00           O 0
+ATOM   4934  CG1 VAL A 622     -21.360  11.225  14.379  0.00  0.00           C 0
+ATOM   5679   CB ALA A 711     -23.135   7.115  11.519  0.00  0.00           C 0
+ATOM   4935  CG2 VAL A 622     -20.795   9.837  16.354  0.00  0.00           C 0
+ATOM   5648  CG1 VAL A 707     -21.642   6.578  17.115  0.00  0.00           C 0
+ATOM   4954   CE LYS A 624     -24.825  12.573  13.480  0.00  0.00           C 0
+ATOM   5677   CA ALA A 711     -24.616   6.945  11.204  0.00  0.00           C 0
+ATOM   4932   CB VAL A 622     -20.760  11.264  15.792  0.00  0.00           C 0
+TER
+END

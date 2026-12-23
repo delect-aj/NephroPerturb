@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : 0.0833
+HEADER 1  - Drug Score                        : 0.0030
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7144
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5542
+HEADER 5  - Mean B-factor of pocket residues  : 0.9546
+HEADER 6  - Hydrophobicity Score              : 2.5000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.3750
+HEADER 9  - Pocket volume (Monte Carlo)       : 173.3435
+HEADER 10 - Pocket volume (convex hull)       : 2.9933
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.0000
+HEADER 13 - Number of apolar alpha sphere     :    10
+HEADER 14 - Proportion of apolar alpha sphere : 0.5882
+ATOM    578  CE1 PHE A  80     -31.143 -21.389  58.737  0.00  0.00           C 0
+ATOM    775   OG SER A 104     -26.752 -19.926  53.684  0.70  2.14           O 0
+ATOM    477   NZ LYS A  66     -27.670 -23.212  55.986  0.71  6.56           N 0
+ATOM    576  CD1 PHE A  80     -32.159 -21.463  57.768  0.00  0.00           C 0
+ATOM    782  OD1 ASP A 105     -28.799 -22.815  52.777  0.16  1.07           O 0
+ATOM    571   CA PHE A  80     -35.202 -20.226  56.759  0.00  0.00           C 0
+ATOM    587   CD PRO A  81     -35.867 -17.874  55.030  0.00  0.00           C 0
+ATOM    569    O GLY A  79     -34.627 -17.818  58.142  0.00  0.00           O 0
+ATOM    588    N ARG A  82     -36.199 -20.457  52.415  0.00  0.00           N 0
+ATOM    591   CB ARG A  82     -34.431 -21.144  50.851  0.00  0.00           C 0
+ATOM    595   NE ARG A  82     -31.743 -19.638  50.286  0.56  4.37           N 0
+ATOM    572    C PHE A  80     -36.191 -20.297  55.578  0.00  0.00           C 0
+ATOM    606  CD2 TYR A  83     -33.285 -23.568  54.026  0.00  0.00           C 0
+ATOM    597  NH2 ARG A  82     -30.092 -20.640  51.464  0.40  4.37           N 0
+ATOM    608  CE2 TYR A  83     -31.874 -23.567  54.019  0.00  0.00           C 0
+TER
+END

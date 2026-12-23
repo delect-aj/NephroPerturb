@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    22:
+HEADER 0  - Pocket Score                      : -0.0422
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.7924
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5374
+HEADER 5  - Mean B-factor of pocket residues  : 0.6850
+HEADER 6  - Hydrophobicity Score              : 4.0000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 188.5906
+HEADER 10 - Pocket volume (convex hull)       : 6.1062
+HEADER 11 - Charge Score                      :     2
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0588
+ATOM   1974   CA GLY A 241       9.769   4.096  23.249  0.00  0.00           C 0
+ATOM   1975    C GLY A 241       9.066   3.974  21.902  0.00  0.00           C 0
+ATOM   1981    O ILE A 242       9.200   1.693  19.277  0.32  8.57           O 0
+ATOM   2063  NH2 ARG A 252       6.145   1.191  22.723  0.00  0.00           N 0
+ATOM   1977    N ILE A 242       9.765   4.106  20.772  0.70  2.19           N 0
+ATOM   1969    O ASP A 240      12.071   3.644  24.723  0.43  6.43           O 0
+ATOM   1959    O HIS A 239      14.562   6.748  21.659  0.68  4.29           O 0
+ATOM   1967    C ASP A 240      12.062   4.626  23.990  0.00  0.00           C 0
+ATOM   1973    N GLY A 241      10.999   4.892  23.221  0.00  0.00           N 0
+ATOM   2146  NH1 ARG A 263      16.216   2.727  18.047  0.00  0.00           N 0
+ATOM   2144   CD ARG A 263      13.994   1.890  16.433  0.00  0.00           C 0
+ATOM   1971  OD1 ASP A 240      15.542   4.252  24.827  0.59  8.57           O 0
+ATOM   1966   CA ASP A 240      13.257   5.604  23.911  0.00  0.00           C 0
+ATOM   1982  CG1 ILE A 242      10.655   5.913  18.615  0.00  0.00           C 0
+ATOM   1980   CB ILE A 242      10.107   4.495  18.324  0.00  0.00           C 0
+ATOM   1984  CD1 ILE A 242      11.735   6.383  17.638  0.00  0.00           C 0
+TER
+END

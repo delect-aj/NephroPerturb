@@ -1,4 +1,4 @@
-# NephroPerturb 轻量化单核部署指南（适配 2 核 / 2 GB 内存 / 20 GB 系统盘）
+# RenalKB–NephroAgent 轻量化单核部署与更新指南（适配 2 核 / 2 GB 内存 / 20 GB 系统盘）
 
 > 本方案通过 **基因主序转置（Gene-Major Seek）+ 稀疏活跃行压缩 + K-PRL 增量去重 + 预计算 SQLite 查表 + 单进程融合托管（REST API + `/mcp` + 静态前端）**，将原本面向高配算力机（4 核以上、约 7 GB 常驻内存、21 GB 数据）的系统无损瘦身为可直接长期驻留 **2 vCPU / 2 GB RAM / 20 GB Disk** 轻型小服务器的生产架构。
 
@@ -27,9 +27,10 @@ cd /public/home/dongb/agent/renalkb
 (cd frontend && PATH=/public/home/dongb/miniforge3/envs/nephroperturb/bin:$PATH NEXT_EXPORT=1 npm run build)
 ```
 
-完成后将产出：
+已完成预生成：
 - `store_lite/`（约 **1.6 GB**：含基因主序矩阵、K-PRL 增量块、压缩位图指纹、`tdiki_explain` 与 `target_mimicry` 索引表、`.gmt.gz` 下载包）
-- `frontend/out/`（约 **2.2 MB**：完整静态前端，目标机无需安装 Node.js）
+- `backend/assets/`（约 **22 MB**：含 CG-MetaFormer 零 PyTorch Numpy 权重 `cg_metaformer_v1_lite.npz`、`tau_null_glycolipid_600.npz`、`HG00403` 示例变异集、41-ADMET & Target Screening CSV 与 2D 结构 PNG；随 Git 仓库直接分发）
+- `frontend/out/`（完整静态前端，目标机无需安装 Node.js；随 Git 仓库直接分发）
 
 ---
 
@@ -74,7 +75,7 @@ cp -n .env.example .env && chmod 600 .env
 # 访客超出限流或未配置 Key 时，系统会自动平滑降级到 0-LLM 多步确定性调研流水线（照样包含毒性反思 + PubMed/Europe PMC 文献 + 临床试验汇总）
 ```
 
-> **提示**：文献检索优先调用 `ebi.ac.uk`（Europe PMC），若当前网络无法访问或超时会自动熔断并切换至 NCBI PubMed（结果在 `var/agent_state.db` 缓存 7 天）。若前面挂 Nginx 反代，请同步采用新版 `deploy/nginx-lite.conf.example`（包含 `/api/v1/agent/stream` 禁用缓冲规则 `proxy_buffering off`）。
+> **提示**：文献检索优先调用 `ebi.ac.uk`（Europe PMC），若当前网络无法访问或超时会自动熔断并切换至 NCBI PubMed（结果在 `var/agent_state.db` 缓存 7 天）。若前面挂 Nginx 反代，请同步采用新版 `deploy/nginx-lite.conf.example`（包含 `/api/v1/agent/stream` 与 `/mcp` 禁用缓冲 `proxy_buffering off` 及 `proxy_read_timeout 120s` 超时配置）。
 
 ### 第 5 步：配置常驻守护与硬资源限制（推荐）
 将用户级 `systemd` 服务写入 `~/.config/systemd/user/nephroperturb-lite.service`（模板已提供在 `deploy/nephroperturb-lite.service`，内置硬上限 **`CPUQuota=100%`、`AllowedCPUs=0`、`MemoryHigh=850M`、`MemoryMax=1024M`**）：
@@ -89,37 +90,53 @@ systemctl --user enable --now nephroperturb-lite
 
 ---
 
-## 3. 更新已有小服务器部署（代码与前端迭代）
+## 3. 更新已有 Web 运行服务器（代码、模型资产与前端同步）
 
-当只更新了后端路由/接口或静态前端页面（未改动 `requirements-lite.txt` 与 `store_lite/` 矩阵）时，**无需重新安装依赖、也无需重新 `rsync` 1.6 GB 的 `store_lite/`**，在小服务器执行：
+当更新至 **v2.0.0（RenalKB–NephroAgent）** 时，需同时同步：
+- 后端引擎与 Policy-Gate Agent (`backend/app/` 与新增的 `backend/assets/`，约 22 MB，**无需 PyTorch / `scikit-learn`**，`requirements-lite.txt` 原有依赖即可运行)
+- 静态前端 (`frontend/out/`，含新增 `/metabolic-risk/` 与 `/target-screening/` 页面)
+- 若仅更新代码与自包含资产（未改动 `store_lite/` 矩阵），**无需重新 `rsync` 1.6 GB 的 `store_lite/`**。
 
+### 方式 A：通过 Git 拉取更新（推荐，适用于在源码机 push 后）
 ```bash
 cd ~/renalkb
-rm -rf frontend/out            # 清理早期 rsync 的未跟踪目录（v1.1.0 起已由 Git 跟踪，否则 git pull 会冲突）
+rm -rf frontend/out            # 清理早期未跟踪静态目录，避免 git pull 冲突
 git pull origin main
 systemctl --user restart nephroperturb-lite
 sleep 3 && curl -fsS http://127.0.0.1:8091/health && echo
-# 预期输出包含 "version":"1.2.2","mode":"lite","mcp_mounted":true
+# 预期输出包含 "version":"2.0.0","mode":"lite","mcp_mounted":true
+```
+
+### 方式 B：不经过 GitHub，直接从源码机 `rsync` 增量同步（最快，无需 push）
+在 **Web 运行服务器** 上执行（将 `<src-ssh>` 替换为你的源码机连接命令）：
+```bash
+rsync -avP -e "ssh -i ~/.ssh/id_rsa.dongbiao -p 8089" \
+  dongb@c4a53664d2100454.natapp.cc:/public/home/dongb/agent/renalkb/backend/ \
+  ~/renalkb/backend/ \
+  --exclude "__pycache__"
+
+rsync -avP -e "ssh -i ~/.ssh/id_rsa.dongbiao -p 8089" \
+  dongb@c4a53664d2100454.natapp.cc:/public/home/dongb/agent/renalkb/frontend/out/ \
+  ~/renalkb/frontend/out/
+
+systemctl --user restart nephroperturb-lite
+# (若是全量多进程模式而非 systemd lite，则 pkill -f "uvicorn|next" 后运行 bash deploy/start_all.sh)
 ```
 
 ---
 
 ## 4. 验收与资源监控命令
 
+更新或重启后，在 Web 运行服务器上直接执行一键零依赖验收脚本（验证 `/health`、8 个 Skill、静态前端页面、CG-MetaFormer Track-G、Gate-4 `ACE`/`PPARA`、41-ADMET、`T-DIKI v3`、SSE Policy Gate 与实时内存）：
 ```bash
-# 1) 查看服务健康与 Lite 模式确认
-curl -fsS http://127.0.0.1:8091/health
-# 预期输出包含 "version":"1.2.2","mode":"lite","mcp_mounted":true
+bash deploy/verify_web_server.sh http://127.0.0.1:8091
+# 若通过 Nginx 域名对外暴露，也可直接验收外部地址：
+# bash deploy/verify_web_server.sh https://your-domain
+```
 
-# 2) 验证 Agent 状态（DeepSeek 配置与每小时剩余配额）与 6 个 Skill
-curl -fsS http://127.0.0.1:8091/api/v1/agent/status && echo
-curl -fsS http://127.0.0.1:8091/api/v1/agent/skills | head -c 400 && echo
-
-# 3) 验证 Web 静态界面与单端口 MCP（9 工具）
-curl -fsS -o /dev/null -w "UI %{http_code}\n" http://127.0.0.1:8091/
+如需单独验证 MCP 22 个工具或查看进程状态：
+```bash
 NEPHRO_MCP_URL=http://127.0.0.1:8091/mcp python tests/test_mcp_e2e.py
-
-# 4) 实测单进程实时内存、峰值内存与 1 核绑定
 PID=$(pgrep -f "uvicorn app.main:app" | head -n 1)
 grep -E "VmRSS|VmHWM|Threads|Cpus_allowed_list" /proc/$PID/status
 ```

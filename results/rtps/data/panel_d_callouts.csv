@@ -1,0 +1,13 @@
+pert_id,pert_iname,inchikey14,moa,is_topical,renalconn,risk_100,rtps,tdiki_tier,diril_label,category
+BRD-K90027355,spironolactone,LXMSZDCAJNLERA,mineralocorticoid receptor antagonist,False,97.37,16.668,89.037,Low,-1,Curated clinical positive
+BRD-K79602928,metformin,XZWYZXLIPXDOLR,insulin sensitizer,False,87.685,28.912,73.229,Low,0,Curated clinical positive
+BRD-K22848513,bardoxolone-methyl,WPTTVJLTNAWYAO,nuclear factor erythroid derived|like (NRF2) activator,False,92.678,42.773,71.291,Moderate,-1,Curated clinical positive
+BRD-K97810537,beclomethasone-dipropionate,KUVIULQEHSCUHY,glucocorticoid receptor agonist,False,99.258,9.807,94.355,Low,-1,NephroSafe approved lead
+BRD-K24616672,procaine,MFDFERRIHVXMIY,HMGCR inhibitor,False,99.247,14.191,92.151,Low,-1,NephroSafe approved lead
+BRD-A67479912,progesterone,RJKFOVLPORLFTN,progesterone receptor agonist,False,98.451,13.968,91.467,Low,-1,NephroSafe approved lead
+BRD-K49111258,prazosin,IENZQIKPVFGBNW,adrenergic receptor antagonist,False,98.294,15.304,90.642,Low,0,NephroSafe approved lead
+BRD-K89348303,ramipril,HDACQVRGBOVJII,angiotensin converting enzyme inhibitor,False,99.792,93.827,52.879,High,1,FDA DIRIL+ nephrotoxic
+BRD-K60160658,tiagabine,PBJUNZJWGZTSKL,GABA uptake inhibitor,False,99.199,90.626,53.886,High,1,FDA DIRIL+ nephrotoxic
+BRD-A26384407,chlorthalidone,JIVPVXMEBJLZRO,carbonic anhydrase inhibitor,False,99.091,84.4,56.891,High,1,FDA DIRIL+ nephrotoxic
+BRD-A95869247,indapamide,NDDAHWYSQHTHNT,thiazide diuretic,False,98.825,80.853,58.398,High,1,FDA DIRIL+ nephrotoxic
+BRD-A17883755,lenalidomide,GOTYRUGSSMKFNF,anticancer agent,False,98.75,78.473,59.514,High,1,FDA DIRIL+ nephrotoxic

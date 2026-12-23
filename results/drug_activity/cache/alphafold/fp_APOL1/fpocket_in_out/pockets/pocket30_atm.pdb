@@ -1,0 +1,36 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    30:
+HEADER 0  - Pocket Score                      : -0.1329
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1199
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5925
+HEADER 5  - Mean B-factor of pocket residues  : 0.0697
+HEADER 6  - Hydrophobicity Score              : 6.0000
+HEADER 7  - Polarity Score                    :     3
+HEADER 8  - Amino Acid based volume Score     : 4.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 190.9153
+HEADER 10 - Pocket volume (convex hull)       : 2.4404
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   2552   CD ARG A 331     -18.701  17.588 -37.657  0.00  0.00           C 0
+ATOM   2537   CG MET A 329     -17.274  11.995 -37.370  0.00  0.00           C 0
+ATOM   2538   SD MET A 329     -18.925  11.245 -37.358  0.00  0.00           S 0
+ATOM   2554  NH1 ARG A 331     -20.023  17.828 -40.233  0.00  0.00           N 0
+ATOM   2556   CZ ARG A 331     -18.781  18.199 -40.085  0.00  0.00           C 0
+ATOM   2526   CB GLU A 328     -12.275  11.297 -40.062  0.00  0.00           C 0
+ATOM   2531  OE2 GLU A 328     -12.024  12.641 -42.478  0.65  7.50           O 0
+ATOM   2527    O GLU A 328     -14.569  10.025 -38.801  0.58  3.21           O 0
+ATOM   2540    N SER A 330     -13.860  14.129 -36.314  0.70  1.09           N 0
+ATOM   2545   OG SER A 330     -12.478  16.262 -37.490  0.78  5.36           O 0
+ATOM   2553   NE ARG A 331     -18.172  18.153 -38.914  0.00  0.00           N 0
+ATOM   2555  NH2 ARG A 331     -18.141  18.612 -41.142  0.00  0.00           N 0
+ATOM   2544    O SER A 330     -15.314  16.733 -36.772  0.79  5.36           O 0
+ATOM   2533   CA MET A 329     -14.835  11.955 -36.809  0.00  0.00           C 0
+TER
+END

@@ -90,7 +90,7 @@ def engine_latency():
     times_sig, times_pw, times_cmp = [], [], []
     for _ in range(12):
         t0 = time.perf_counter()
-        rank_all(up, down, context="kprl")
+        rank_all(up, down, context="pan")
         times_sig.append((time.perf_counter() - t0) * 1000)
     for _ in range(12):
         t0 = time.perf_counter()

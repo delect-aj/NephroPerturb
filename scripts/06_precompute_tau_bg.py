@@ -34,11 +34,10 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "backend"))
-from common import paths  # noqa: E402
+from common import load_settings, paths, resolve_store  # noqa: E402
 
 METHODS = ("xsum", "zhang", "wtcs", "func")
 CONTEXTS = {
-    "kprl": dict(matrix="kprl_cp_zscore.npy", ranks="kprl_ranks.npy"),
     "pan": dict(matrix="pan_cp_zscore.npy", ranks="pan_cp_ranks.npy"),
     "renal_epi": dict(matrix="renal_epi_cp_zscore.npy", ranks="renal_epi_cp_ranks.npy"),
     "renal_endo": dict(matrix="renal_endo_cp_zscore.npy", ranks="renal_endo_cp_ranks.npy"),
@@ -106,16 +105,19 @@ def main():
     ap.add_argument("--contexts", nargs="+", default=list(CONTEXTS))
     ap.add_argument("--seed", type=int, default=20261119)
     ap.add_argument("--background", type=int, default=600)
+    ap.add_argument("--release", default="phase1_2", help="phase1_2 | lincs2020")
     args = ap.parse_args()
 
     from app.core.store import MatrixStore
     from app.engine import scoring
 
     t0 = time.time()
-    store = paths()["store"]
+    cfg = load_settings()
+    store = resolve_store(args.release, cfg)
     mdir = store / "matrices"
     mdir.mkdir(parents=True, exist_ok=True)
-    mstore = MatrixStore()
+    (store / "models").mkdir(parents=True, exist_ok=True)
+    mstore = MatrixStore(store)
 
     bg = sample_background(store, args.seed, args.background)
     manifest = {"seed": args.seed, "n": len(bg),
@@ -127,7 +129,7 @@ def main():
     meta_path.write_text(json.dumps({**manifest, "sha256": sha}, indent=2))
     print(f"[bg] {len(bg)} signatures, manifest sha256={sha[:16]}")
 
-    matrix_keys = {"kprl": "kprl_cp_zscore", "pan": "pan_cp_zscore",
+    matrix_keys = {"pan": "pan_cp_zscore",
                    "renal_epi": "renal_epi_cp_zscore",
                    "renal_endo": "renal_endo_cp_zscore",
                    "renal_immune": "renal_immune_cp_zscore"}

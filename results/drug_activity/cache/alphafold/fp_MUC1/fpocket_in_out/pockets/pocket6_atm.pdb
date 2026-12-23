@@ -1,0 +1,38 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     6:
+HEADER 0  - Pocket Score                      : -0.0260
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 3.8457
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5951
+HEADER 5  - Mean B-factor of pocket residues  : 0.8089
+HEADER 6  - Hydrophobicity Score              : 24.3750
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 3.5000
+HEADER 9  - Pocket volume (Monte Carlo)       : 264.0306
+HEADER 10 - Pocket volume (convex hull)       : 5.6694
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.2000
+ATOM   7774  OD1 ASP A1143     -14.201  22.597  -9.802  0.00  0.00           O 0
+ATOM   6944   OG SER A1041     -15.412  18.123  -5.386  0.00  0.00           O 0
+ATOM   7524    O ILE A1112     -17.591  22.660  -4.392  0.56  3.21           O 0
+ATOM   7535  OD1 ASN A1113     -20.648  23.449  -7.266  0.00  0.00           O 0
+ATOM   6966   CZ PHE A1043     -14.369  22.733  -5.602  0.00  0.00           C 0
+ATOM   7531   CB ASN A1113     -19.251  25.350  -6.836  0.00  0.00           C 0
+ATOM   7775  OD2 ASP A1143     -14.941  23.344 -11.760  0.00  0.00           O 0
+ATOM   7536    N VAL A1114     -16.248  26.057  -7.389  0.65  1.09           N 0
+ATOM   7542  CG2 VAL A1114     -14.543  25.750  -9.810  0.00  0.00           C 0
+ATOM   7539   CB VAL A1114     -14.869  27.111  -9.214  0.00  0.00           C 0
+ATOM   7509    N GLY A1110     -18.944  17.691  -3.628  0.00  0.00           N 0
+ATOM   7510   CA GLY A1110     -20.257  18.333  -3.553  0.00  0.00           C 0
+ATOM   7529   CA ASN A1113     -18.005  24.932  -6.029  0.00  0.00           C 0
+ATOM   6964  CE1 PHE A1043     -13.973  23.461  -6.736  0.00  0.00           C 0
+ATOM   7546   CB HIS A1115     -18.398  30.568  -8.154  0.00  0.00           C 0
+ATOM   7543    N HIS A1115     -16.718  28.919  -7.589  0.00  0.00           N 0
+TER
+END

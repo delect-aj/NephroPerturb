@@ -1,0 +1,11 @@
+order_idx,step,group,auroc,auroc_se,auprc,brier,is_gate_rejected
+1,Transcriptomics only,Single Modality,0.5183,0.0281,0.6397,0.269,False
+2,Transporters only,Single Modality,0.6093,0.0273,0.6906,0.242,False
+3,3D Descriptors only,Single Modality,0.6976,0.0264,0.7813,0.2172,False
+4,2D Baseline,Incremental Fusion,0.7601,0.0247,0.8282,0.1988,False
+5,2D Ensemble,Incremental Fusion,0.7733,0.0244,0.8367,0.2005,False
+6,+ 3D Descriptors,Incremental Fusion,0.7783,0.0237,0.8415,0.1982,False
+7,+ Structural alerts,Incremental Fusion,0.7823,0.0238,0.8435,0.1976,False
+8,+ Alerts & 3D,Incremental Fusion,0.7824,0.0235,0.8449,0.1968,False
+9,T-DIKI,Final Model,0.7843,0.0235,0.8445,0.196,False
+10,+ Transcriptomics,Excluded,0.7813,,,,True

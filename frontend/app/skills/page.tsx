@@ -32,11 +32,11 @@ export default function SkillsPage() {
         <div className="skills-hero-top">
           <div>
             <span className="hero-kicker" style={{ marginBottom: 6 }}>
-              NephroAgent Architecture · 6 Specialized Research Workflows
+              RenalKB–NephroAgent Architecture · 8 Policy-Gated Research Workflows
             </span>
             <h1 className="skills-hero-title">Agent Skills Guide</h1>
             <p className="skills-hero-sub">
-              Each research workflow follows a structured protocol combining transcriptomic scoring, nephrotoxicity assessment, and live literature verification.
+              Each workflow follows a declarative SKILL.md protocol with dynamic cross-engine tool unlocking, typed artifact handles, and 4 deterministic code Policy Gates.
             </p>
           </div>
           <Link href="/" prefetch={false} style={{ flexShrink: 0 }}>

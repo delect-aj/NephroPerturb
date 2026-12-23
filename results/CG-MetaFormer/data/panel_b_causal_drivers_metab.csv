@@ -1,0 +1,21 @@
+kind,label,raw_id,module,tier,shift,abs_shift
+Causal Anchor Gene,PCK1 (M1),PCK1,M1,Tier 1 - Convergent Causal,0.4710148870944977,0.4710148870944977
+Causal Anchor Gene,FN1 (M5),FN1,M5,Tier 2 - High Confidence,0.3209594190120697,0.3209594190120697
+Causal Anchor Gene,FBP1 (M3),FBP1,M3,Tier 1 - Convergent Causal,0.2784174382686615,0.2784174382686615
+Causal Anchor Gene,COL4A1 (M5),COL4A1,M5,Tier 1 - Convergent Causal,0.2596476078033447,0.2596476078033447
+Causal Anchor Gene,ANGPTL3 (M3),ANGPTL3,M3,Tier 1 - Convergent Causal,-0.25228601694107056,0.25228601694107056
+Causal Anchor Gene,GSTA3 (M3),GSTA3,M3,Tier 1 - Convergent Causal,-0.2495405226945877,0.2495405226945877
+Causal Anchor Gene,G6PC1 (M1),G6PC1,M1,Tier 3 - Moderate Genetic,-0.24261970818042755,0.24261970818042755
+Causal Anchor Gene,PLG (M3),PLG,M3,Tier 1 - Convergent Causal,0.2362084537744522,0.2362084537744522
+Causal Anchor Gene,CETP (M3),CETP,M3,Tier 1 - Convergent Causal,0.224888414144516,0.224888414144516
+Causal Anchor Gene,HAVCR1 (M5),HAVCR1,M5,Tier 1 - Convergent Causal,0.21984009444713593,0.21984009444713593
+Bottleneck Metabolite,PUFA to MUFA Ratio (Pr (M1),MET_PUFA_MUFA_RATIO,M1,Metabolite,-0.0087738037109375,0.0087738037109375
+Bottleneck Metabolite,Saturated Fatty Acids  (M1),MET_SFA_PCT,M1,Metabolite,0.00876617431640625,0.00876617431640625
+Bottleneck Metabolite,Urinary Hippurate (OAT (M2),MET_HIPPURATE,M2,Metabolite,-0.0083465576171875,0.0083465576171875
+Bottleneck Metabolite,Urinary/Plasma Succina (M2),MET_SUCCINATE,M2,Metabolite,0.0081787109375,0.0081787109375
+Bottleneck Metabolite,Serum Urate (Hyperuric (M3),MET_SERUM_URATE,M3,Metabolite,0.00823974609375,0.00823974609375
+Bottleneck Metabolite,Fractional Excretion o (M3),MET_URINE_URATE_FE,M3,Metabolite,-0.00823974609375,0.00823974609375
+Bottleneck Metabolite,N-Acetylleucine (M4),MET_N_ACETYL_LEU,M4,Metabolite,0.007080078125,0.007080078125
+Bottleneck Metabolite,Plasma Glycine (Insuli (M4),MET_GLYCINE,M4,Metabolite,-0.007049560546875,0.007049560546875
+Bottleneck Metabolite,PAI-1 / TGF-b ECM (M5),MET_PAI1_FIBROSIS,M5,Metabolite,0.0210418701171875,0.0210418701171875
+Bottleneck Metabolite,KIM-1/NGAL Shedding (M5),MET_URINE_KIM1_PROXY,M5,Metabolite,0.0199127197265625,0.0199127197265625

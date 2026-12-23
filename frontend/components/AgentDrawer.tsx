@@ -48,13 +48,13 @@ export default function AgentDrawer() {
       className="hero hero-inline"
       ref={consoleSectionRef}
       id="inline-agent-console"
-      aria-label="NephroAgent Inline Console"
+      aria-label="RenalKB–NephroAgent Inline Console"
     >
       <div className="row" style={{ gap: 8, marginBottom: open ? 6 : 0 }}>
         <span className="hero-kicker" style={{ marginBottom: 0 }}>
-          Kidney Drug Repurposing · Nephrotoxicity Assessment · Literature Synthesis
+          T-DIKI v3 · CG-MetaFormer · Target CADD &amp; 41-ADMET · Literature
         </span>
-        <strong style={{ fontSize: 15, color: "var(--ink)" }}>NephroAgent</strong>
+        <strong style={{ fontSize: 15, color: "var(--ink)" }}>RenalKB–NephroAgent</strong>
         {turns.length > 0 && (
           <span className="badge blue">
             {turns.length} turn{turns.length > 1 ? "s" : ""}
@@ -66,7 +66,7 @@ export default function AgentDrawer() {
           className="ghost mini"
           onClick={() => setOpen(!open)}
         >
-          {open ? "Collapse Console ▴" : "Expand NephroAgent ▾"}
+          {open ? "Collapse Console ▴" : "Expand RenalKB–NephroAgent ▾"}
         </button>
       </div>
 

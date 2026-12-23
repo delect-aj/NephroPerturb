@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    25:
+HEADER 0  - Pocket Score                      : -0.0385
+HEADER 1  - Drug Score                        : 0.0002
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0545
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5676
+HEADER 5  - Mean B-factor of pocket residues  : 0.8795
+HEADER 6  - Hydrophobicity Score              : 14.6250
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.6250
+HEADER 9  - Pocket volume (Monte Carlo)       : 255.6616
+HEADER 10 - Pocket volume (convex hull)       : 2.8553
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 3.0000
+HEADER 13 - Number of apolar alpha sphere     :     4
+HEADER 14 - Proportion of apolar alpha sphere : 0.2222
+ATOM    271   CA GLY A  33      46.461  -2.185 -36.075  0.00  0.00           C 0
+ATOM   1016    O ASN A 125      41.222   3.203 -40.465  0.79  6.43           O 0
+ATOM   1035  CG2 VAL A 127      41.868   0.141 -42.010  0.00  0.00           C 0
+ATOM    259  CG2 THR A  31      41.975  -2.614 -37.924  0.00  0.00           C 0
+ATOM   1015   CB ASN A 125      40.692   3.000 -37.638  0.00  0.00           C 0
+ATOM   1018  ND2 ASN A 125      40.344   2.463 -35.286  0.00  0.00           N 0
+ATOM    843  CD2 LEU A 102      40.205  -1.227 -30.530  0.00  0.00           C 0
+ATOM    827  OE1 GLU A 100      43.842   0.555 -28.198  0.00  0.00           O 0
+ATOM    840    O LEU A 102      39.023   2.984 -32.775  0.00  0.00           O 0
+ATOM    837   CA LEU A 102      38.770   1.433 -30.948  0.00  0.00           C 0
+ATOM    833    O THR A 101      39.731   3.027 -28.837  0.60  7.50           O 0
+ATOM    262   CA LYS A  32      43.941  -2.369 -33.187  0.00  0.00           C 0
+ATOM    258    O THR A  31      41.588  -1.834 -34.861  0.62  2.14           O 0
+ATOM    263    C LYS A  32      45.204  -1.935 -33.953  0.00  0.00           C 0
+ATOM    265    O LYS A  32      46.136  -1.350 -33.402  0.39  6.43           O 0
+ATOM    270    N GLY A  33      45.263  -2.244 -35.249  0.84  1.09           N 0
+ATOM   1017   CG ASN A 125      40.532   3.402 -36.182  0.00  0.00           C 0
+TER
+END

@@ -1,4 +1,4 @@
-# Single-upstream Nginx reverse proxy for NephroPerturb Lite (:8091)
+# Single-upstream Nginx reverse proxy for RenalKB–NephroAgent Lite (:8091)
 server {
     listen 80;
     server_name _;
@@ -14,6 +14,8 @@ server {
         proxy_buffering off;
         proxy_cache off;
         chunked_transfer_encoding on;
+        proxy_read_timeout 120s;
+        proxy_send_timeout 120s;
     }
 
     location /mcp {
@@ -22,6 +24,8 @@ server {
         proxy_set_header Host $host;
         proxy_set_header Connection "";
         proxy_buffering off;
+        proxy_read_timeout 120s;
+        proxy_send_timeout 120s;
     }
 
     location / {

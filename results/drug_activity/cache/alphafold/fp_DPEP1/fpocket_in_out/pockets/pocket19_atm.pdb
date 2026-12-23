@@ -1,0 +1,35 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : 0.0486
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8047
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5132
+HEADER 5  - Mean B-factor of pocket residues  : 0.9986
+HEADER 6  - Hydrophobicity Score              : -9.8333
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.1667
+HEADER 9  - Pocket volume (Monte Carlo)       : 136.3267
+HEADER 10 - Pocket volume (convex hull)       : 0.9518
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 2.0000
+HEADER 13 - Number of apolar alpha sphere     :     3
+HEADER 14 - Proportion of apolar alpha sphere : 0.1667
+ATOM    844  OD2 ASP A 103     -16.944  13.116 -15.601  0.67  5.36           O 0
+ATOM    414  ND2 ASN A  49     -16.500   6.921 -16.357  0.82  3.28           N 0
+ATOM    815    O GLU A 100     -14.284  10.066 -15.204  0.00  0.00           O 0
+ATOM    878  NH2 ARG A 107     -19.059  11.078 -15.070  0.00  0.00           N 0
+ATOM    814   CB GLU A 100     -13.292   9.429 -18.274  0.00  0.00           C 0
+ATOM    411   CB ASN A  49     -18.866   7.447 -16.242  0.00  0.00           C 0
+ATOM    818  OE1 GLU A 100     -14.385   9.502 -21.721  0.00  0.00           O 0
+ATOM    404    O ASN A  48     -20.686   6.369 -18.705  0.00  0.00           O 0
+ATOM    816   CG GLU A 100     -13.317  10.094 -19.655  0.00  0.00           C 0
+ATOM    817   CD GLU A 100     -13.646   9.111 -20.787  0.00  0.00           C 0
+ATOM    407  OD1 ASN A  48     -18.669   4.737 -20.727  0.41  4.29           O 0
+ATOM    819  OE2 GLU A 100     -13.090   7.993 -20.860  0.21  2.14           O 0
+ATOM    371  CD1 LEU A  44     -16.085   3.788 -18.292  0.00  0.00           C 0
+TER
+END

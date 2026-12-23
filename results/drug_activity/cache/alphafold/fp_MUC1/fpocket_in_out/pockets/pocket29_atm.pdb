@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.1627
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 3.8914
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.4859
+HEADER 5  - Mean B-factor of pocket residues  : 0.3272
+HEADER 6  - Hydrophobicity Score              : 2.1111
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 2.5556
+HEADER 9  - Pocket volume (Monte Carlo)       : 173.2120
+HEADER 10 - Pocket volume (convex hull)       : 6.0963
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3043
+ATOM   1800   CG PRO A 266      51.538   9.911 -38.876  0.00  0.00           C 0
+ATOM   1966   CB ALA A 292      47.609  10.889 -31.849  0.00  0.00           C 0
+ATOM   1963    N ALA A 292      49.549   9.626 -31.075  0.67  3.28           N 0
+ATOM   1960    O THR A 291      51.674  10.287 -31.405  0.74  1.07           O 0
+ATOM   1834   CB ALA A 272      50.998  14.853 -33.861  0.00  0.00           C 0
+ATOM   1914  CG2 THR A 284      46.979  12.207 -39.090  0.00  0.00           C 0
+ATOM   1783  OG1 THR A 264      49.864  13.989 -40.217  0.66  9.64           O 0
+ATOM   1822    O SER A 270      55.034  10.115 -34.552  0.77  2.14           O 0
+ATOM   1831    N ALA A 272      53.064  13.833 -33.054  0.67  2.19           N 0
+ATOM   1953   CB SER A 290      53.040   7.093 -35.196  0.00  0.00           C 0
+ATOM   1915  OG1 THR A 284      45.884  10.375 -38.068  0.68  9.64           O 0
+ATOM   1912   CB THR A 284      46.677  10.715 -39.179  0.00  0.00           C 0
+ATOM   1964   CA ALA A 292      48.966  10.970 -31.134  0.00  0.00           C 0
+ATOM   1932   CG PRO A 286      47.340   6.097 -37.106  0.00  0.00           C 0
+ATOM   1955   OG SER A 290      51.912   6.571 -35.875  0.00  0.00           O 0
+ATOM   1930   CB PRO A 286      48.735   5.485 -37.140  0.00  0.00           C 0
+ATOM   1954    O SER A 290      51.039   6.069 -33.050  0.87  5.36           O 0
+ATOM   1958    C THR A 291      50.861   9.395 -31.157  0.00  0.00           C 0
+TER
+END

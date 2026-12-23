@@ -1,0 +1,37 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    59:
+HEADER 0  - Pocket Score                      : 0.0263
+HEADER 1  - Drug Score                        : 0.0001
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 3.8434
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5079
+HEADER 5  - Mean B-factor of pocket residues  : 0.9036
+HEADER 6  - Hydrophobicity Score              : 29.0000
+HEADER 7  - Polarity Score                    :     1
+HEADER 8  - Amino Acid based volume Score     : 3.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 166.5341
+HEADER 10 - Pocket volume (convex hull)       : 2.8824
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 0.0000
+HEADER 13 - Number of apolar alpha sphere     :     1
+HEADER 14 - Proportion of apolar alpha sphere : 0.0556
+ATOM   6037   CB SER A 794     -33.949  20.000 -11.128  0.00  0.00           C 0
+ATOM   6051    N GLY A 796     -31.601  25.047 -11.839  0.48  2.19           N 0
+ATOM   6054    O GLY A 796     -29.862  23.501 -10.294  0.77  6.43           O 0
+ATOM   5830    O LEU A 769     -29.133  19.151 -13.887  0.67  4.29           O 0
+ATOM   5822    O ILE A 768     -26.486  22.098 -15.534  0.00  0.00           O 0
+ATOM   5834    N PRO A 770     -29.646  19.300 -16.065  0.64  1.09           N 0
+ATOM   5839   CG PRO A 770     -30.779  19.925 -18.041  0.00  0.00           C 0
+ATOM   5840   CD PRO A 770     -29.401  19.626 -17.460  0.00  0.00           C 0
+ATOM   5835   CA PRO A 770     -31.031  18.874 -15.883  0.00  0.00           C 0
+ATOM   5824  CG2 ILE A 768     -27.109  23.375 -12.472  0.00  0.00           C 0
+ATOM   6052   CA GLY A 796     -30.198  25.428 -11.653  0.00  0.00           C 0
+ATOM   6039   OG SER A 794     -34.452  19.742 -12.426  0.70  5.36           O 0
+ATOM   5828    C LEU A 769     -28.755  19.294 -15.054  0.00  0.00           C 0
+ATOM   6038    O SER A 794     -35.333  22.471 -12.236  0.00  0.00           O 0
+ATOM   5837   CB PRO A 770     -31.691  18.975 -17.265  0.00  0.00           C 0
+TER
+END

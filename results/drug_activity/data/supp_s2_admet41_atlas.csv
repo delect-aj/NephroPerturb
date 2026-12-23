@@ -1,0 +1,944 @@
+target,compound_name,role,endpoint_id,endpoint_name,category,favorable_direction,value,drugbank_pct
+TGFBR1,Galunisertib,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9997,66.0
+TGFBR1,Galunisertib,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.917,85.0
+TGFBR1,Galunisertib,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.0557,31.2
+TGFBR1,Galunisertib,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.3342,67.8
+TGFBR1,Galunisertib,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-14.4523,38.3
+TGFBR1,Galunisertib,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.0146,44.6
+TGFBR1,Galunisertib,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9,65.2
+TGFBR1,Galunisertib,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.4792,76.9
+TGFBR1,Galunisertib,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.7735,54.8
+TGFBR1,Galunisertib,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,86.7543,63.9
+TGFBR1,Galunisertib,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,1.3883,50.5
+TGFBR1,Galunisertib,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,29.8804,68.6
+TGFBR1,Galunisertib,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,25.162,43.7
+TGFBR1,Galunisertib,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,21.9203,46.5
+TGFBR1,Galunisertib,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.3774,76.1
+TGFBR1,Galunisertib,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.235,68.5
+TGFBR1,Galunisertib,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.2563,78.9
+TGFBR1,Galunisertib,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0548,50.5
+TGFBR1,Galunisertib,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.3585,77.1
+TGFBR1,Galunisertib,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.3013,87.7
+TGFBR1,Galunisertib,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1914,66.9
+TGFBR1,Galunisertib,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.6386,72.4
+TGFBR1,Galunisertib,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.6122,68.1
+TGFBR1,Galunisertib,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.2825,77.9
+TGFBR1,Galunisertib,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.4098,71.1
+TGFBR1,Galunisertib,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9522,90.7
+TGFBR1,Galunisertib,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.1318,40.7
+TGFBR1,Galunisertib,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.6458,62.9
+TGFBR1,Galunisertib,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.1955,10.8
+TGFBR1,Galunisertib,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0732,86.4
+TGFBR1,Galunisertib,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0365,78.6
+TGFBR1,Galunisertib,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.3927,90.2
+TGFBR1,Galunisertib,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1136,77.0
+TGFBR1,Galunisertib,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.1761,80.2
+TGFBR1,Galunisertib,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0297,63.3
+TGFBR1,Galunisertib,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0282,72.8
+TGFBR1,Galunisertib,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.278,69.0
+TGFBR1,Galunisertib,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.1632,91.9
+TGFBR1,Galunisertib,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0256,59.5
+TGFBR1,Galunisertib,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.2106,74.5
+TGFBR1,Galunisertib,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1179,75.6
+TGFBR1,Vactosertib,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,92.3
+TGFBR1,Vactosertib,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.9183,85.4
+TGFBR1,Vactosertib,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.5282,22.1
+TGFBR1,Vactosertib,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,3.2236,83.6
+TGFBR1,Vactosertib,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-16.211,28.5
+TGFBR1,Vactosertib,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.2457,33.6
+TGFBR1,Vactosertib,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.915,68.6
+TGFBR1,Vactosertib,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.3326,70.3
+TGFBR1,Vactosertib,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.6641,45.3
+TGFBR1,Vactosertib,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,95.5851,79.9
+TGFBR1,Vactosertib,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,2.5304,59.3
+TGFBR1,Vactosertib,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,30.9518,69.0
+TGFBR1,Vactosertib,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,39.3939,56.4
+TGFBR1,Vactosertib,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,44.9237,65.4
+TGFBR1,Vactosertib,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.88,94.0
+TGFBR1,Vactosertib,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.6551,90.5
+TGFBR1,Vactosertib,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.3032,81.3
+TGFBR1,Vactosertib,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.3328,78.9
+TGFBR1,Vactosertib,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.9061,94.9
+TGFBR1,Vactosertib,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1497,55.6
+TGFBR1,Vactosertib,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0891,44.3
+TGFBR1,Vactosertib,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.638,72.3
+TGFBR1,Vactosertib,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.875,84.6
+TGFBR1,Vactosertib,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.2915,78.5
+TGFBR1,Vactosertib,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.3151,61.9
+TGFBR1,Vactosertib,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9738,94.3
+TGFBR1,Vactosertib,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.1133,34.4
+TGFBR1,Vactosertib,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.7553,69.2
+TGFBR1,Vactosertib,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.1255,5.2
+TGFBR1,Vactosertib,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0253,49.5
+TGFBR1,Vactosertib,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0063,34.3
+TGFBR1,Vactosertib,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.8017,98.3
+TGFBR1,Vactosertib,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.383,95.9
+TGFBR1,Vactosertib,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.178,80.4
+TGFBR1,Vactosertib,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0212,56.0
+TGFBR1,Vactosertib,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0064,49.9
+TGFBR1,Vactosertib,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.3825,76.9
+TGFBR1,Vactosertib,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.2391,95.2
+TGFBR1,Vactosertib,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0635,76.8
+TGFBR1,Vactosertib,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.2529,76.9
+TGFBR1,Vactosertib,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1052,74.2
+TGFBR1,labetalol,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9854,37.2
+TGFBR1,labetalol,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.7188,35.8
+TGFBR1,labetalol,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.0103,52.5
+TGFBR1,labetalol,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,0.7307,42.0
+TGFBR1,labetalol,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-16.9132,25.9
+TGFBR1,labetalol,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.4603,24.9
+TGFBR1,labetalol,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.4607,32.3
+TGFBR1,labetalol,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.0782,50.2
+TGFBR1,labetalol,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.6214,41.9
+TGFBR1,labetalol,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,61.303,37.1
+TGFBR1,labetalol,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,3.8502,68.5
+TGFBR1,labetalol,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,0.0258,22.3
+TGFBR1,labetalol,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,35.829,53.6
+TGFBR1,labetalol,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,17.9207,42.3
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0916,54.3
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.0582,42.5
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0276,46.6
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.6845,89.7
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.0437,48.1
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.0908,34.2
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.3694,81.1
+TGFBR1,labetalol,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.2279,30.5
+TGFBR1,labetalol,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.6769,71.0
+TGFBR1,labetalol,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.1083,52.8
+TGFBR1,labetalol,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.0297,7.9
+TGFBR1,labetalol,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.0802,15.6
+TGFBR1,labetalol,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.1616,49.1
+TGFBR1,labetalol,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.3717,45.1
+TGFBR1,labetalol,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.5064,47.6
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.032,59.3
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0044,24.9
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0289,54.7
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0114,42.1
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0781,44.1
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0129,42.9
+TGFBR1,labetalol,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0012,21.5
+TGFBR1,labetalol,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.0317,17.2
+TGFBR1,labetalol,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0007,12.0
+TGFBR1,labetalol,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0044,25.2
+TGFBR1,labetalol,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0288,46.7
+TGFBR1,labetalol,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0036,16.3
+TGFBR1,progesterone,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,94.8
+TGFBR1,progesterone,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.7257,37.0
+TGFBR1,progesterone,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.7216,18.3
+TGFBR1,progesterone,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,3.4071,87.0
+TGFBR1,progesterone,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-7.224,87.5
+TGFBR1,progesterone,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.4378,85.8
+TGFBR1,progesterone,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9851,95.2
+TGFBR1,progesterone,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.3344,70.3
+TGFBR1,progesterone,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.928,73.5
+TGFBR1,progesterone,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,92.0537,72.8
+TGFBR1,progesterone,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-0.8625,27.0
+TGFBR1,progesterone,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,1.4056,24.7
+TGFBR1,progesterone,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,108.7561,90.7
+TGFBR1,progesterone,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,74.4725,82.2
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0361,43.2
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.253,70.2
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.1383,70.7
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0214,36.0
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.1904,67.0
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1261,48.3
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1637,62.9
+TGFBR1,progesterone,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7219,83.9
+TGFBR1,progesterone,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.3459,54.3
+TGFBR1,progesterone,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0465,30.7
+TGFBR1,progesterone,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.1403,36.1
+TGFBR1,progesterone,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.0818,15.9
+TGFBR1,progesterone,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0235,11.1
+TGFBR1,progesterone,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,1.764,12.6
+TGFBR1,progesterone,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.5889,58.7
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.4515,94.9
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.254,93.8
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0054,28.5
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0798,71.8
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.4689,95.0
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.2373,94.4
+TGFBR1,progesterone,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0105,58.7
+TGFBR1,progesterone,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.3748,76.4
+TGFBR1,progesterone,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0073,44.8
+TGFBR1,progesterone,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0616,76.4
+TGFBR1,progesterone,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.1733,71.8
+TGFBR1,progesterone,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0404,56.3
+TGFBR1,prazosin,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9999,75.3
+TGFBR1,prazosin,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.954,96.8
+TGFBR1,prazosin,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.1033,30.0
+TGFBR1,prazosin,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.0599,63.6
+TGFBR1,prazosin,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-14.8494,35.8
+TGFBR1,prazosin,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.8752,54.3
+TGFBR1,prazosin,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9501,78.6
+TGFBR1,prazosin,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.2066,62.8
+TGFBR1,prazosin,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.8231,59.8
+TGFBR1,prazosin,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,78.5305,54.5
+TGFBR1,prazosin,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-2.878,10.7
+TGFBR1,prazosin,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,-6.7569,11.4
+TGFBR1,prazosin,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,34.6448,52.8
+TGFBR1,prazosin,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,50.8929,69.3
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.2536,69.9
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.1519,59.8
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0844,63.4
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0135,29.1
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.2123,68.7
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1999,69.7
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1424,59.1
+TGFBR1,prazosin,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.71,82.2
+TGFBR1,prazosin,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.6532,70.1
+TGFBR1,prazosin,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.2191,72.1
+TGFBR1,prazosin,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.3746,67.8
+TGFBR1,prazosin,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9739,94.4
+TGFBR1,prazosin,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0976,29.2
+TGFBR1,prazosin,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,3.4312,93.5
+TGFBR1,prazosin,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.1616,8.3
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0269,51.8
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.009,44.3
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.3786,89.7
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0445,61.5
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.1373,71.6
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0114,39.5
+TGFBR1,prazosin,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0049,45.1
+TGFBR1,prazosin,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.1991,61.4
+TGFBR1,prazosin,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.107,86.7
+TGFBR1,prazosin,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.01,41.4
+TGFBR1,prazosin,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0925,63.2
+TGFBR1,prazosin,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0635,64.2
+TGFBR1,BRD-K02356765,Tier-4 Trap,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9986,53.4
+TGFBR1,BRD-K02356765,Tier-4 Trap,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.9213,86.5
+TGFBR1,BRD-K02356765,Tier-4 Trap,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-2.6654,58.5
+TGFBR1,BRD-K02356765,Tier-4 Trap,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,0.4599,37.8
+TGFBR1,BRD-K02356765,Tier-4 Trap,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-18.5517,20.2
+TGFBR1,BRD-K02356765,Tier-4 Trap,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.2534,33.3
+TGFBR1,BRD-K02356765,Tier-4 Trap,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.7768,49.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.366,72.2
+TGFBR1,BRD-K02356765,Tier-4 Trap,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.4722,30.9
+TGFBR1,BRD-K02356765,Tier-4 Trap,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,49.0573,27.5
+TGFBR1,BRD-K02356765,Tier-4 Trap,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,1.6565,52.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,Half_Life_Obach,Half Life,Excretion,context_dependent,1.3739,24.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,40.3146,57.3
+TGFBR1,BRD-K02356765,Tier-4 Trap,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,36.5197,59.2
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0101,30.2
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.111,53.5
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.1754,73.6
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0233,37.5
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.6516,87.0
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.2521,80.2
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1064,49.1
+TGFBR1,BRD-K02356765,Tier-4 Trap,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.74,85.8
+TGFBR1,BRD-K02356765,Tier-4 Trap,hERG,hERG Blocking,Toxicity,lower_is_better,0.6204,68.4
+TGFBR1,BRD-K02356765,Tier-4 Trap,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.2412,74.4
+TGFBR1,BRD-K02356765,Tier-4 Trap,AMES,Mutagenicity,Toxicity,lower_is_better,0.4844,77.6
+TGFBR1,BRD-K02356765,Tier-4 Trap,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9577,91.5
+TGFBR1,BRD-K02356765,Tier-4 Trap,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.2399,66.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.0984,28.3
+TGFBR1,BRD-K02356765,Tier-4 Trap,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.1932,10.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0184,37.4
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0126,53.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0453,61.0
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0539,65.0
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0549,25.7
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0073,26.6
+TGFBR1,BRD-K02356765,Tier-4 Trap,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.006,48.6
+TGFBR1,BRD-K02356765,Tier-4 Trap,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.2443,66.4
+TGFBR1,BRD-K02356765,Tier-4 Trap,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0138,57.9
+TGFBR1,BRD-K02356765,Tier-4 Trap,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0156,49.8
+TGFBR1,BRD-K02356765,Tier-4 Trap,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0543,55.8
+TGFBR1,BRD-K02356765,Tier-4 Trap,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0561,62.1
+NR3C2,Eplerenone,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,93.9
+NR3C2,Eplerenone,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.8693,68.4
+NR3C2,Eplerenone,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.7975,36.3
+NR3C2,Eplerenone,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,1.7844,58.2
+NR3C2,Eplerenone,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-10.8297,64.1
+NR3C2,Eplerenone,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.5121,81.3
+NR3C2,Eplerenone,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9897,97.1
+NR3C2,Eplerenone,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.1699,59.8
+NR3C2,Eplerenone,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.9015,68.9
+NR3C2,Eplerenone,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,82.2045,58.2
+NR3C2,Eplerenone,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-1.3855,22.8
+NR3C2,Eplerenone,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,-4.5711,14.7
+NR3C2,Eplerenone,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,88.512,83.6
+NR3C2,Eplerenone,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,54.7935,72.0
+NR3C2,Eplerenone,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0084,29.0
+NR3C2,Eplerenone,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.0572,42.2
+NR3C2,Eplerenone,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0307,48.4
+NR3C2,Eplerenone,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0028,8.7
+NR3C2,Eplerenone,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.1462,63.4
+NR3C2,Eplerenone,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.0605,25.3
+NR3C2,Eplerenone,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0954,46.0
+NR3C2,Eplerenone,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7956,92.3
+NR3C2,Eplerenone,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.1749,39.8
+NR3C2,Eplerenone,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0529,33.3
+NR3C2,Eplerenone,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.235,52.3
+NR3C2,Eplerenone,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.23,37.4
+NR3C2,Eplerenone,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0049,4.0
+NR3C2,Eplerenone,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,1.7653,12.6
+NR3C2,Eplerenone,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.3168,23.4
+NR3C2,Eplerenone,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.8657,97.2
+NR3C2,Eplerenone,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.5996,95.8
+NR3C2,Eplerenone,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0048,26.7
+NR3C2,Eplerenone,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0545,65.3
+NR3C2,Eplerenone,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.3091,91.0
+NR3C2,Eplerenone,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0375,69.1
+NR3C2,Eplerenone,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.002,28.0
+NR3C2,Eplerenone,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.1828,59.5
+NR3C2,Eplerenone,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0098,50.7
+NR3C2,Eplerenone,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0062,31.5
+NR3C2,Eplerenone,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0437,52.9
+NR3C2,Eplerenone,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0273,48.4
+NR3C2,Spironolactone,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,85.8
+NR3C2,Spironolactone,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.744,40.0
+NR3C2,Spironolactone,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.1611,29.0
+NR3C2,Spironolactone,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.3934,68.8
+NR3C2,Spironolactone,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-9.419,74.2
+NR3C2,Spironolactone,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.5338,79.3
+NR3C2,Spironolactone,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.98,92.7
+NR3C2,Spironolactone,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.3315,70.2
+NR3C2,Spironolactone,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.754,53.3
+NR3C2,Spironolactone,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,87.4203,65.1
+NR3C2,Spironolactone,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-2.4329,13.7
+NR3C2,Spironolactone,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,-6.5979,11.6
+NR3C2,Spironolactone,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,92.8958,85.3
+NR3C2,Spironolactone,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,58.3419,74.0
+NR3C2,Spironolactone,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0144,34.1
+NR3C2,Spironolactone,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.1284,56.4
+NR3C2,Spironolactone,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0926,64.7
+NR3C2,Spironolactone,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0214,36.0
+NR3C2,Spironolactone,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.1431,63.2
+NR3C2,Spironolactone,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1117,41.2
+NR3C2,Spironolactone,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.127,55.1
+NR3C2,Spironolactone,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7697,89.5
+NR3C2,Spironolactone,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.2858,49.5
+NR3C2,Spironolactone,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.06,36.3
+NR3C2,Spironolactone,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.1389,36.0
+NR3C2,Spironolactone,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.1049,19.9
+NR3C2,Spironolactone,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0151,8.7
+NR3C2,Spironolactone,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,1.7937,13.7
+NR3C2,Spironolactone,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.5144,48.9
+NR3C2,Spironolactone,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.874,97.3
+NR3C2,Spironolactone,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.8021,97.6
+NR3C2,Spironolactone,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0048,27.0
+NR3C2,Spironolactone,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1159,77.4
+NR3C2,Spironolactone,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.6793,97.8
+NR3C2,Spironolactone,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.3716,96.6
+NR3C2,Spironolactone,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0104,58.7
+NR3C2,Spironolactone,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.4656,81.6
+NR3C2,Spironolactone,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0134,57.1
+NR3C2,Spironolactone,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.045,70.5
+NR3C2,Spironolactone,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.1681,71.2
+NR3C2,Spironolactone,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0826,69.7
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,80.8
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.7919,49.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.9573,33.3
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.5922,72.7
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-12.0799,54.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.8777,54.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9796,92.5
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.1743,60.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.8617,63.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,87.3904,65.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,1.1353,47.2
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,-0.3554,21.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,74.2486,76.8
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,56.7087,73.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0107,31.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.0901,50.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0439,53.8
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0116,27.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.1577,64.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.0705,27.9
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0788,41.1
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7518,87.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.2041,42.8
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0604,36.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.2512,54.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.1794,32.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0074,5.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.2164,36.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.3972,33.5
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.9223,98.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.8483,98.6
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0087,36.9
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0911,73.9
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.3729,93.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0843,84.3
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0073,52.5
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.2599,67.4
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0232,66.5
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0165,51.2
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0964,64.0
+NR3C2,VAMOROLONE,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0557,62.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,94.2
+NR3C2,CANRENONE,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.7588,42.3
+NR3C2,CANRENONE,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.328,25.7
+NR3C2,CANRENONE,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.4547,70.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-8.8935,77.2
+NR3C2,CANRENONE,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.5626,77.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9845,95.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.1726,60.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.6226,42.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,90.4605,70.3
+NR3C2,CANRENONE,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-1.6921,20.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,-2.7668,17.6
+NR3C2,CANRENONE,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,79.4598,79.5
+NR3C2,CANRENONE,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,43.3619,64.2
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0242,39.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.1626,61.1
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0873,64.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0081,22.5
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.0815,55.3
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1023,38.1
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.062,34.3
+NR3C2,CANRENONE,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7379,85.4
+NR3C2,CANRENONE,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.1682,39.1
+NR3C2,CANRENONE,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0244,15.5
+NR3C2,CANRENONE,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.1018,27.9
+NR3C2,CANRENONE,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.1003,19.0
+NR3C2,CANRENONE,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0075,5.4
+NR3C2,CANRENONE,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,1.8204,14.8
+NR3C2,CANRENONE,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.5554,54.9
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.9676,99.8
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.9298,99.6
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0036,22.6
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1124,76.8
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.8424,98.8
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.5457,98.1
+NR3C2,CANRENONE,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0051,45.8
+NR3C2,CANRENONE,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.5028,83.7
+NR3C2,CANRENONE,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.011,53.3
+NR3C2,CANRENONE,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0258,59.8
+NR3C2,CANRENONE,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.1368,68.4
+NR3C2,CANRENONE,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0621,63.9
+NR3C2,CANRENOATE,Tier-4 Trap,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9944,43.5
+NR3C2,CANRENOATE,Tier-4 Trap,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.6343,25.6
+NR3C2,CANRENOATE,Tier-4 Trap,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.6072,40.1
+NR3C2,CANRENOATE,Tier-4 Trap,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,0.4091,36.8
+NR3C2,CANRENOATE,Tier-4 Trap,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-13.4434,45.0
+NR3C2,CANRENOATE,Tier-4 Trap,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.1548,37.9
+NR3C2,CANRENOATE,Tier-4 Trap,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.6335,40.1
+NR3C2,CANRENOATE,Tier-4 Trap,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.0877,51.4
+NR3C2,CANRENOATE,Tier-4 Trap,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.2886,18.4
+NR3C2,CANRENOATE,Tier-4 Trap,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,78.7221,54.7
+NR3C2,CANRENOATE,Tier-4 Trap,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-4.649,3.9
+NR3C2,CANRENOATE,Tier-4 Trap,Half_Life_Obach,Half Life,Excretion,context_dependent,-16.9437,2.9
+NR3C2,CANRENOATE,Tier-4 Trap,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,38.9933,56.1
+NR3C2,CANRENOATE,Tier-4 Trap,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,13.313,37.5
+NR3C2,CANRENOATE,Tier-4 Trap,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0015,16.5
+NR3C2,CANRENOATE,Tier-4 Trap,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.0265,29.9
+NR3C2,CANRENOATE,Tier-4 Trap,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0216,42.5
+NR3C2,CANRENOATE,Tier-4 Trap,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0112,26.5
+NR3C2,CANRENOATE,Tier-4 Trap,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.0049,28.9
+NR3C2,CANRENOATE,Tier-4 Trap,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.0735,28.9
+NR3C2,CANRENOATE,Tier-4 Trap,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0605,33.8
+NR3C2,CANRENOATE,Tier-4 Trap,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.5674,63.4
+NR3C2,CANRENOATE,Tier-4 Trap,hERG,hERG Blocking,Toxicity,lower_is_better,0.1087,32.3
+NR3C2,CANRENOATE,Tier-4 Trap,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0925,48.6
+NR3C2,CANRENOATE,Tier-4 Trap,AMES,Mutagenicity,Toxicity,lower_is_better,0.0744,20.6
+NR3C2,CANRENOATE,Tier-4 Trap,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.0765,14.7
+NR3C2,CANRENOATE,Tier-4 Trap,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0115,7.3
+NR3C2,CANRENOATE,Tier-4 Trap,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,1.8621,16.7
+NR3C2,CANRENOATE,Tier-4 Trap,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.4517,40.6
+NR3C2,CANRENOATE,Tier-4 Trap,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.7357,96.0
+NR3C2,CANRENOATE,Tier-4 Trap,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.7249,96.8
+NR3C2,CANRENOATE,Tier-4 Trap,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0025,16.9
+NR3C2,CANRENOATE,Tier-4 Trap,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0569,66.3
+NR3C2,CANRENOATE,Tier-4 Trap,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.6598,97.5
+NR3C2,CANRENOATE,Tier-4 Trap,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.3017,95.5
+NR3C2,CANRENOATE,Tier-4 Trap,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0262,71.6
+NR3C2,CANRENOATE,Tier-4 Trap,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.1736,58.0
+NR3C2,CANRENOATE,Tier-4 Trap,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0141,58.1
+NR3C2,CANRENOATE,Tier-4 Trap,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.029,61.5
+NR3C2,CANRENOATE,Tier-4 Trap,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0544,55.9
+NR3C2,CANRENOATE,Tier-4 Trap,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0844,70.2
+PPARA,Fenofibrate,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,1.0,91.7
+PPARA,Fenofibrate,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.7797,46.6
+PPARA,Fenofibrate,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-5.7092,6.2
+PPARA,Fenofibrate,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,3.8063,92.7
+PPARA,Fenofibrate,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-7.0566,88.1
+PPARA,Fenofibrate,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.5606,77.2
+PPARA,Fenofibrate,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9244,70.8
+PPARA,Fenofibrate,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.6315,82.8
+PPARA,Fenofibrate,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.748,53.0
+PPARA,Fenofibrate,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,102.2817,92.5
+PPARA,Fenofibrate,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,8.222,85.6
+PPARA,Fenofibrate,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,74.0055,90.6
+PPARA,Fenofibrate,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,139.8341,96.5
+PPARA,Fenofibrate,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,123.5379,94.0
+PPARA,Fenofibrate,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.4139,78.0
+PPARA,Fenofibrate,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.8553,96.2
+PPARA,Fenofibrate,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.7913,96.4
+PPARA,Fenofibrate,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.022,36.3
+PPARA,Fenofibrate,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.2787,72.7
+PPARA,Fenofibrate,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.2651,82.8
+PPARA,Fenofibrate,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0843,42.9
+PPARA,Fenofibrate,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.6551,74.6
+PPARA,Fenofibrate,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.3271,52.4
+PPARA,Fenofibrate,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0119,8.1
+PPARA,Fenofibrate,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.0164,4.4
+PPARA,Fenofibrate,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.8622,77.8
+PPARA,Fenofibrate,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0705,22.2
+PPARA,Fenofibrate,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.1402,30.8
+PPARA,Fenofibrate,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.3071,22.2
+PPARA,Fenofibrate,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.028,53.4
+PPARA,Fenofibrate,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.004,22.6
+PPARA,Fenofibrate,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0733,67.9
+PPARA,Fenofibrate,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0951,74.5
+PPARA,Fenofibrate,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.2468,87.5
+PPARA,Fenofibrate,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0745,82.3
+PPARA,Fenofibrate,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0464,78.9
+PPARA,Fenofibrate,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.1698,57.6
+PPARA,Fenofibrate,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0145,58.7
+PPARA,Fenofibrate,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0358,65.2
+PPARA,Fenofibrate,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.5047,88.0
+PPARA,Fenofibrate,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0407,56.4
+PPARA,Gemfibrozil,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9992,57.7
+PPARA,Gemfibrozil,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.9244,87.8
+PPARA,Gemfibrozil,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.1635,48.9
+PPARA,Gemfibrozil,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,1.672,56.2
+PPARA,Gemfibrozil,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-7.3916,86.9
+PPARA,Gemfibrozil,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.4252,86.3
+PPARA,Gemfibrozil,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9639,84.2
+PPARA,Gemfibrozil,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.1839,60.8
+PPARA,Gemfibrozil,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.8636,63.5
+PPARA,Gemfibrozil,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,89.7407,69.1
+PPARA,Gemfibrozil,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-1.1099,24.8
+PPARA,Gemfibrozil,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,-20.9625,1.8
+PPARA,Gemfibrozil,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,87.5687,83.2
+PPARA,Gemfibrozil,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,44.6409,65.2
+PPARA,Gemfibrozil,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.162,62.6
+PPARA,Gemfibrozil,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.1995,65.0
+PPARA,Gemfibrozil,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.1036,66.3
+PPARA,Gemfibrozil,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0387,45.2
+PPARA,Gemfibrozil,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.0671,53.1
+PPARA,Gemfibrozil,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.4278,96.2
+PPARA,Gemfibrozil,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.3826,81.6
+PPARA,Gemfibrozil,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7111,82.4
+PPARA,Gemfibrozil,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.3478,54.4
+PPARA,Gemfibrozil,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0863,46.9
+PPARA,Gemfibrozil,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.0742,20.5
+PPARA,Gemfibrozil,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.4326,51.8
+PPARA,Gemfibrozil,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.2134,62.4
+PPARA,Gemfibrozil,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,1.9288,20.3
+PPARA,Gemfibrozil,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.5699,56.3
+PPARA,Gemfibrozil,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0163,33.5
+PPARA,Gemfibrozil,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0058,31.8
+PPARA,Gemfibrozil,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0209,49.7
+PPARA,Gemfibrozil,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0237,52.6
+PPARA,Gemfibrozil,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0766,43.3
+PPARA,Gemfibrozil,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0215,56.4
+PPARA,Gemfibrozil,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0709,84.4
+PPARA,Gemfibrozil,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.1014,44.7
+PPARA,Gemfibrozil,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0073,44.7
+PPARA,Gemfibrozil,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.018,52.7
+PPARA,Gemfibrozil,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0807,61.4
+PPARA,Gemfibrozil,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.015,36.5
+PPARA,MK-0767,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9992,58.3
+PPARA,MK-0767,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.8705,68.6
+PPARA,MK-0767,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.6571,19.8
+PPARA,MK-0767,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.3395,67.9
+PPARA,MK-0767,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-11.5574,58.3
+PPARA,MK-0767,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.8258,57.4
+PPARA,MK-0767,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.9123,67.9
+PPARA,MK-0767,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.6785,84.3
+PPARA,MK-0767,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.6937,47.6
+PPARA,MK-0767,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,97.1573,83.4
+PPARA,MK-0767,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-2.891,10.6
+PPARA,MK-0767,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,16.4774,52.1
+PPARA,MK-0767,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,25.2266,43.8
+PPARA,MK-0767,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,25.5909,50.2
+PPARA,MK-0767,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.1534,61.7
+PPARA,MK-0767,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.6087,88.8
+PPARA,MK-0767,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.5693,92.0
+PPARA,MK-0767,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.047,48.1
+PPARA,MK-0767,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.7498,89.7
+PPARA,MK-0767,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.3438,91.9
+PPARA,MK-0767,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1456,59.6
+PPARA,MK-0767,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7396,85.7
+PPARA,MK-0767,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.4986,62.8
+PPARA,MK-0767,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0934,48.9
+PPARA,MK-0767,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.201,47.1
+PPARA,MK-0767,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9339,87.8
+PPARA,MK-0767,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.1858,55.3
+PPARA,MK-0767,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.7785,70.4
+PPARA,MK-0767,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.2829,19.2
+PPARA,MK-0767,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0399,69.1
+PPARA,MK-0767,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0223,68.8
+PPARA,MK-0767,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0924,70.5
+PPARA,MK-0767,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1529,82.1
+PPARA,MK-0767,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0866,49.0
+PPARA,MK-0767,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0214,56.2
+PPARA,MK-0767,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0857,86.2
+PPARA,MK-0767,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.3571,74.9
+PPARA,MK-0767,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0633,80.2
+PPARA,MK-0767,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0381,66.9
+PPARA,MK-0767,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.3157,79.8
+PPARA,MK-0767,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1197,75.8
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9986,53.5
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.9026,80.0
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.8601,16.5
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,1.9558,61.7
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-11.8023,56.5
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.8395,56.4
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.7239,45.6
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.8409,91.1
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.3505,22.2
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,106.418,97.2
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-6.4066,1.8
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,-4.7315,14.4
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,46.1983,61.1
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,21.4025,45.9
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0635,49.6
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.4964,85.2
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.5981,92.8
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0188,34.1
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.1375,62.6
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.6004,99.7
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1075,49.4
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.7248,84.1
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.4621,60.6
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.0627,37.7
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.0741,20.5
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9388,88.7
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.2955,76.4
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.688,65.2
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.3095,22.5
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0202,40.9
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0077,40.0
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0728,67.8
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1407,80.8
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.2427,87.2
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0941,85.9
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.561,99.4
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.3864,77.2
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0511,77.9
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0664,77.6
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.5788,90.8
+PPARA,NAVEGLITAZAR,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1689,81.7
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9758,34.7
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.909,82.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.7426,37.5
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,0.9798,45.3
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-11.7642,57.0
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.0303,43.7
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.6074,38.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.4965,77.8
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.3621,22.8
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,98.0821,85.1
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-4.8639,3.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,-16.9945,2.9
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,37.6939,55.1
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,30.1486,54.3
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.1091,56.9
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.3811,79.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.4588,88.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0798,56.2
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.2263,69.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.5936,99.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.103,48.3
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.6165,69.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.3426,54.2
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.1364,59.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.1264,33.3
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9342,87.9
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.5316,94.7
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.5778,58.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.3741,30.6
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0335,61.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.022,68.5
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0487,62.3
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1084,76.3
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.1324,70.0
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0577,78.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.3902,98.4
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.2768,68.9
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0395,74.0
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0433,69.5
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.2228,75.2
+PPARA,TESAGLITAZAR,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1176,75.6
+PPARA,INDEGLITAZAR,Tier-4 Trap,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9802,36.0
+PPARA,INDEGLITAZAR,Tier-4 Trap,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.9474,95.0
+PPARA,INDEGLITAZAR,Tier-4 Trap,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.4531,23.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,0.7411,42.2
+PPARA,INDEGLITAZAR,Tier-4 Trap,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-13.7902,42.8
+PPARA,INDEGLITAZAR,Tier-4 Trap,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.9765,47.3
+PPARA,INDEGLITAZAR,Tier-4 Trap,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.5616,36.6
+PPARA,INDEGLITAZAR,Tier-4 Trap,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.3535,71.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.2668,16.6
+PPARA,INDEGLITAZAR,Tier-4 Trap,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,100.5385,90.1
+PPARA,INDEGLITAZAR,Tier-4 Trap,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,-7.4928,1.4
+PPARA,INDEGLITAZAR,Tier-4 Trap,Half_Life_Obach,Half Life,Excretion,context_dependent,-0.3562,21.4
+PPARA,INDEGLITAZAR,Tier-4 Trap,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,46.8782,61.3
+PPARA,INDEGLITAZAR,Tier-4 Trap,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,35.4116,58.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0515,47.1
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.1858,63.7
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.419,86.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0397,45.7
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.4235,79.7
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.5978,99.6
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0855,43.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.5289,58.9
+PPARA,INDEGLITAZAR,Tier-4 Trap,hERG,hERG Blocking,Toxicity,lower_is_better,0.2751,48.6
+PPARA,INDEGLITAZAR,Tier-4 Trap,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.1254,57.0
+PPARA,INDEGLITAZAR,Tier-4 Trap,AMES,Mutagenicity,Toxicity,lower_is_better,0.0306,8.2
+PPARA,INDEGLITAZAR,Tier-4 Trap,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9547,90.9
+PPARA,INDEGLITAZAR,Tier-4 Trap,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.4375,89.9
+PPARA,INDEGLITAZAR,Tier-4 Trap,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.2156,35.8
+PPARA,INDEGLITAZAR,Tier-4 Trap,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.1948,10.8
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0552,79.9
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0179,63.2
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.0265,53.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0517,64.1
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0667,36.2
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0166,49.5
+PPARA,INDEGLITAZAR,Tier-4 Trap,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0875,86.4
+PPARA,INDEGLITAZAR,Tier-4 Trap,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.1328,51.4
+PPARA,INDEGLITAZAR,Tier-4 Trap,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0084,47.2
+PPARA,INDEGLITAZAR,Tier-4 Trap,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0078,36.1
+PPARA,INDEGLITAZAR,Tier-4 Trap,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0891,62.9
+PPARA,INDEGLITAZAR,Tier-4 Trap,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0419,57.0
+JAK2,Ruxolitinib,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9999,74.6
+JAK2,Ruxolitinib,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.8281,57.5
+JAK2,Ruxolitinib,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.485,23.0
+JAK2,Ruxolitinib,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.9453,78.7
+JAK2,Ruxolitinib,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-14.5434,37.9
+JAK2,Ruxolitinib,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.0774,41.0
+JAK2,Ruxolitinib,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.8431,56.7
+JAK2,Ruxolitinib,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.1516,58.2
+JAK2,Ruxolitinib,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.6137,41.2
+JAK2,Ruxolitinib,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,91.9465,72.7
+JAK2,Ruxolitinib,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,7.3645,83.2
+JAK2,Ruxolitinib,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,33.8742,71.5
+JAK2,Ruxolitinib,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,36.4474,54.3
+JAK2,Ruxolitinib,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,34.0448,57.1
+JAK2,Ruxolitinib,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.7002,87.6
+JAK2,Ruxolitinib,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.3881,80.2
+JAK2,Ruxolitinib,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.2488,78.5
+JAK2,Ruxolitinib,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.2314,73.3
+JAK2,Ruxolitinib,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.8496,92.9
+JAK2,Ruxolitinib,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1622,60.2
+JAK2,Ruxolitinib,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1241,54.1
+JAK2,Ruxolitinib,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.5219,58.2
+JAK2,Ruxolitinib,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.6794,71.1
+JAK2,Ruxolitinib,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.4031,86.7
+JAK2,Ruxolitinib,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.3733,67.7
+JAK2,Ruxolitinib,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.8668,78.5
+JAK2,Ruxolitinib,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.125,38.3
+JAK2,Ruxolitinib,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.8331,74.0
+JAK2,Ruxolitinib,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.2579,16.2
+JAK2,Ruxolitinib,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0429,71.5
+JAK2,Ruxolitinib,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0204,66.7
+JAK2,Ruxolitinib,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.6248,95.6
+JAK2,Ruxolitinib,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.367,95.1
+JAK2,Ruxolitinib,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.1235,67.2
+JAK2,Ruxolitinib,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0371,69.0
+JAK2,Ruxolitinib,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0119,60.8
+JAK2,Ruxolitinib,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.3586,75.0
+JAK2,Ruxolitinib,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.185,93.2
+JAK2,Ruxolitinib,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.141,88.5
+JAK2,Ruxolitinib,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.1488,69.6
+JAK2,Ruxolitinib,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1396,78.8
+JAK2,Tofacitinib,Clinical Reference,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9996,64.1
+JAK2,Tofacitinib,Clinical Reference,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.8053,52.0
+JAK2,Tofacitinib,Clinical Reference,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.6463,39.4
+JAK2,Tofacitinib,Clinical Reference,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.0412,63.2
+JAK2,Tofacitinib,Clinical Reference,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-15.1048,34.6
+JAK2,Tofacitinib,Clinical Reference,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-4.9446,49.5
+JAK2,Tofacitinib,Clinical Reference,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.7095,44.5
+JAK2,Tofacitinib,Clinical Reference,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.0722,49.6
+JAK2,Tofacitinib,Clinical Reference,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.6431,43.7
+JAK2,Tofacitinib,Clinical Reference,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,74.4634,50.5
+JAK2,Tofacitinib,Clinical Reference,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,7.6404,84.3
+JAK2,Tofacitinib,Clinical Reference,Half_Life_Obach,Half Life,Excretion,context_dependent,17.0538,53.1
+JAK2,Tofacitinib,Clinical Reference,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,44.3175,60.0
+JAK2,Tofacitinib,Clinical Reference,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,44.4396,65.0
+JAK2,Tofacitinib,Clinical Reference,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.1417,60.6
+JAK2,Tofacitinib,Clinical Reference,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.1905,64.2
+JAK2,Tofacitinib,Clinical Reference,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.1376,70.5
+JAK2,Tofacitinib,Clinical Reference,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0994,60.3
+JAK2,Tofacitinib,Clinical Reference,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.5887,85.3
+JAK2,Tofacitinib,Clinical Reference,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1396,52.5
+JAK2,Tofacitinib,Clinical Reference,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1217,53.6
+JAK2,Tofacitinib,Clinical Reference,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.5439,60.4
+JAK2,Tofacitinib,Clinical Reference,hERG,hERG Blocking,Toxicity,lower_is_better,0.5114,63.4
+JAK2,Tofacitinib,Clinical Reference,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.3837,85.3
+JAK2,Tofacitinib,Clinical Reference,AMES,Mutagenicity,Toxicity,lower_is_better,0.4433,73.7
+JAK2,Tofacitinib,Clinical Reference,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.7476,69.1
+JAK2,Tofacitinib,Clinical Reference,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0981,29.5
+JAK2,Tofacitinib,Clinical Reference,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.7807,70.5
+JAK2,Tofacitinib,Clinical Reference,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.2898,19.8
+JAK2,Tofacitinib,Clinical Reference,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0316,58.8
+JAK2,Tofacitinib,Clinical Reference,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0207,67.0
+JAK2,Tofacitinib,Clinical Reference,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.2746,85.9
+JAK2,Tofacitinib,Clinical Reference,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1167,77.5
+JAK2,Tofacitinib,Clinical Reference,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0749,42.5
+JAK2,Tofacitinib,Clinical Reference,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.026,60.2
+JAK2,Tofacitinib,Clinical Reference,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0047,44.1
+JAK2,Tofacitinib,Clinical Reference,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.2107,62.8
+JAK2,Tofacitinib,Clinical Reference,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0795,82.8
+JAK2,Tofacitinib,Clinical Reference,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0761,79.6
+JAK2,Tofacitinib,Clinical Reference,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0582,56.7
+JAK2,Tofacitinib,Clinical Reference,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.0839,70.0
+JAK2,PEFICITINIB,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9919,41.2
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.788,48.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-4.3182,25.9
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.2854,67.3
+JAK2,PEFICITINIB,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-18.1643,21.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.2329,34.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.4824,33.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.1421,57.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.4594,29.9
+JAK2,PEFICITINIB,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,78.3922,54.2
+JAK2,PEFICITINIB,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,11.9105,92.7
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,45.1462,79.0
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,21.2697,39.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,18.1411,42.6
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.0286,40.8
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.0579,42.3
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0595,57.8
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0785,55.9
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.1865,66.6
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1517,56.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.1518,60.8
+JAK2,PEFICITINIB,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.4955,55.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.5035,63.0
+JAK2,PEFICITINIB,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.4825,91.5
+JAK2,PEFICITINIB,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.3131,61.5
+JAK2,PEFICITINIB,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.5811,59.3
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0331,13.0
+JAK2,PEFICITINIB,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.6133,61.0
+JAK2,PEFICITINIB,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.236,14.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.1627,93.7
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.104,90.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.2262,82.7
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.1637,83.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.2093,84.5
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0977,86.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0271,72.4
+JAK2,PEFICITINIB,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.2097,62.7
+JAK2,PEFICITINIB,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.1404,90.1
+JAK2,PEFICITINIB,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0561,74.5
+JAK2,PEFICITINIB,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.1921,73.3
+JAK2,PEFICITINIB,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1958,84.3
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9761,34.7
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.6633,28.3
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-5.5089,8.4
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,3.2712,84.7
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-17.3382,24.2
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.131,39.3
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.6584,41.5
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.7953,89.3
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.3547,22.4
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,99.7604,88.5
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,4.257,70.6
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,175.1603,98.7
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,8.9155,24.3
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,21.624,46.2
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.293,72.2
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.2569,70.5
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.2922,80.6
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.1252,64.1
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.2572,71.4
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.1559,58.1
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0838,42.7
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.5829,65.2
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.7718,76.8
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.446,89.6
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.8081,95.0
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9733,94.2
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.1951,57.9
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.8819,76.6
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.4908,45.1
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.1063,91.7
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.3941,94.8
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.6283,95.7
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.5717,98.5
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.2473,87.5
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.1327,89.6
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.3236,97.6
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.8008,96.9
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.4874,99.0
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.2005,92.0
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.7763,96.0
+JAK2,LESTAURTINIB,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.663,98.8
+JAK2,GUSACITINIB,RTPS/Aligned Lead,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.996,46.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.8765,70.4
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-5.1591,12.1
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,2.0716,63.8
+JAK2,GUSACITINIB,RTPS/Aligned Lead,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-21.3595,14.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.5635,22.4
+JAK2,GUSACITINIB,RTPS/Aligned Lead,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.7628,48.4
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.7381,86.9
+JAK2,GUSACITINIB,RTPS/Aligned Lead,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.3465,22.0
+JAK2,GUSACITINIB,RTPS/Aligned Lead,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,92.1044,72.8
+JAK2,GUSACITINIB,RTPS/Aligned Lead,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,7.7586,84.6
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Half_Life_Obach,Half Life,Excretion,context_dependent,56.2988,84.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,7.4532,22.5
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,15.8984,40.1
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.1118,57.4
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.2204,67.3
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.4777,89.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.0436,47.0
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.3604,77.1
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.242,78.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.0766,40.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.5853,65.8
+JAK2,GUSACITINIB,RTPS/Aligned Lead,hERG,hERG Blocking,Toxicity,lower_is_better,0.7801,77.5
+JAK2,GUSACITINIB,RTPS/Aligned Lead,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.4431,89.5
+JAK2,GUSACITINIB,RTPS/Aligned Lead,AMES,Mutagenicity,Toxicity,lower_is_better,0.1887,45.1
+JAK2,GUSACITINIB,RTPS/Aligned Lead,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.9846,97.0
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.1555,47.1
+JAK2,GUSACITINIB,RTPS/Aligned Lead,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.6617,63.6
+JAK2,GUSACITINIB,RTPS/Aligned Lead,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.1274,5.4
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0542,79.2
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0357,78.3
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.3777,89.7
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.2373,88.8
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.1661,78.6
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0384,69.6
+JAK2,GUSACITINIB,RTPS/Aligned Lead,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0726,84.6
+JAK2,GUSACITINIB,RTPS/Aligned Lead,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.518,84.6
+JAK2,GUSACITINIB,RTPS/Aligned Lead,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.2661,96.0
+JAK2,GUSACITINIB,RTPS/Aligned Lead,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0497,72.4
+JAK2,GUSACITINIB,RTPS/Aligned Lead,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.4554,85.8
+JAK2,GUSACITINIB,RTPS/Aligned Lead,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.3402,92.2
+JAK2,IZENCITINIB,Tier-4 Trap,HIA_Hou,Human Intestinal Absorption,Absorption,higher_is_better,0.9926,41.7
+JAK2,IZENCITINIB,Tier-4 Trap,Bioavailability_Ma,Oral Bioavailability,Absorption,higher_is_better,0.7431,39.9
+JAK2,IZENCITINIB,Tier-4 Trap,Solubility_AqSolDB,Aqueous Solubility,Absorption,higher_is_better,-3.3789,44.4
+JAK2,IZENCITINIB,Tier-4 Trap,Lipophilicity_AstraZeneca,Lipophilicity,Absorption,context_dependent,1.1178,47.3
+JAK2,IZENCITINIB,Tier-4 Trap,HydrationFreeEnergy_FreeSolv,Hydration Free Energy,Absorption,context_dependent,-21.5929,13.8
+JAK2,IZENCITINIB,Tier-4 Trap,Caco2_Wang,Cell Effective Permeability,Absorption,higher_is_better,-5.7869,17.5
+JAK2,IZENCITINIB,Tier-4 Trap,PAMPA_NCATS,PAMPA Permeability,Absorption,higher_is_better,0.4708,32.8
+JAK2,IZENCITINIB,Tier-4 Trap,Pgp_Broccatelli,P-glycoprotein Inhibition,Absorption,context_dependent,0.0613,47.9
+JAK2,IZENCITINIB,Tier-4 Trap,BBB_Martins,Blood-Brain Barrier Penetration,Distribution,context_dependent,0.5319,35.2
+JAK2,IZENCITINIB,Tier-4 Trap,PPBR_AZ,Plasma Protein Binding Rate,Distribution,context_dependent,75.2802,51.4
+JAK2,IZENCITINIB,Tier-4 Trap,VDss_Lombardo,Volume of Distribution at Steady State,Distribution,context_dependent,22.2076,99.1
+JAK2,IZENCITINIB,Tier-4 Trap,Half_Life_Obach,Half Life,Excretion,context_dependent,73.3255,90.3
+JAK2,IZENCITINIB,Tier-4 Trap,Clearance_Hepatocyte_AZ,Drug Clearance (Hepatocyte),Excretion,lower_is_better,0.4357,15.4
+JAK2,IZENCITINIB,Tier-4 Trap,Clearance_Microsome_AZ,Drug Clearance (Microsome),Excretion,lower_is_better,-6.7036,17.4
+JAK2,IZENCITINIB,Tier-4 Trap,CYP1A2_Veith,CYP1A2 Inhibition,Metabolism,lower_is_better,0.1709,63.1
+JAK2,IZENCITINIB,Tier-4 Trap,CYP2C19_Veith,CYP2C19 Inhibition,Metabolism,lower_is_better,0.0133,19.7
+JAK2,IZENCITINIB,Tier-4 Trap,CYP2C9_Veith,CYP2C9 Inhibition,Metabolism,lower_is_better,0.0034,18.7
+JAK2,IZENCITINIB,Tier-4 Trap,CYP2D6_Veith,CYP2D6 Inhibition,Metabolism,lower_is_better,0.3711,80.6
+JAK2,IZENCITINIB,Tier-4 Trap,CYP3A4_Veith,CYP3A4 Inhibition,Metabolism,lower_is_better,0.2134,68.8
+JAK2,IZENCITINIB,Tier-4 Trap,CYP2C9_Substrate_CarbonMangels,CYP2C9 Substrate,Metabolism,context_dependent,0.0237,14.0
+JAK2,IZENCITINIB,Tier-4 Trap,CYP2D6_Substrate_CarbonMangels,CYP2D6 Substrate,Metabolism,context_dependent,0.2441,72.5
+JAK2,IZENCITINIB,Tier-4 Trap,CYP3A4_Substrate_CarbonMangels,CYP3A4 Substrate,Metabolism,context_dependent,0.3091,38.5
+JAK2,IZENCITINIB,Tier-4 Trap,hERG,hERG Blocking,Toxicity,lower_is_better,0.8583,83.4
+JAK2,IZENCITINIB,Tier-4 Trap,ClinTox,Clinical Toxicity,Toxicity,lower_is_better,0.5919,95.6
+JAK2,IZENCITINIB,Tier-4 Trap,AMES,Mutagenicity,Toxicity,lower_is_better,0.3729,67.6
+JAK2,IZENCITINIB,Tier-4 Trap,DILI,Drug Induced Liver Injury,Toxicity,lower_is_better,0.4939,55.3
+JAK2,IZENCITINIB,Tier-4 Trap,Carcinogens_Lagunin,Carcinogenicity,Toxicity,lower_is_better,0.0973,29.2
+JAK2,IZENCITINIB,Tier-4 Trap,LD50_Zhu,Acute Toxicity LD50,Toxicity,lower_is_better,2.3609,44.5
+JAK2,IZENCITINIB,Tier-4 Trap,Skin_Reaction,Skin Reaction,Toxicity,lower_is_better,0.2499,15.5
+JAK2,IZENCITINIB,Tier-4 Trap,NR-AR,Androgen Receptor (Full Length),Toxicity,lower_is_better,0.0769,87.2
+JAK2,IZENCITINIB,Tier-4 Trap,NR-AR-LBD,Androgen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.0438,81.7
+JAK2,IZENCITINIB,Tier-4 Trap,NR-AhR,Aryl Hydrocarbon Receptor,Toxicity,lower_is_better,0.5827,94.8
+JAK2,IZENCITINIB,Tier-4 Trap,NR-Aromatase,Aromatase,Toxicity,lower_is_better,0.0401,59.9
+JAK2,IZENCITINIB,Tier-4 Trap,NR-ER,Estrogen Receptor (Full Length),Toxicity,lower_is_better,0.0918,52.1
+JAK2,IZENCITINIB,Tier-4 Trap,NR-ER-LBD,Estrogen Receptor (Ligand Binding Domain),Toxicity,lower_is_better,0.017,50.0
+JAK2,IZENCITINIB,Tier-4 Trap,NR-PPAR-gamma,Peroxisome Proliferator-Activated Receptor Gamma,Toxicity,context_dependent,0.0011,19.3
+JAK2,IZENCITINIB,Tier-4 Trap,SR-ARE,Nuclear Factor (Erythroid-Derived 2)-Like 2/Antioxidant Responsive Element,Toxicity,lower_is_better,0.197,61.1
+JAK2,IZENCITINIB,Tier-4 Trap,SR-ATAD5,ATPase Family AAA Domain-Containing Protein 5 (ATAD5),Toxicity,lower_is_better,0.0489,77.2
+JAK2,IZENCITINIB,Tier-4 Trap,SR-HSE,Heat Shock Factor Response Element,Toxicity,lower_is_better,0.0133,46.5
+JAK2,IZENCITINIB,Tier-4 Trap,SR-MMP,Mitochondrial Membrane Potential,Toxicity,lower_is_better,0.0632,58.2
+JAK2,IZENCITINIB,Tier-4 Trap,SR-p53,Tumor Protein p53,Toxicity,lower_is_better,0.1527,80.1

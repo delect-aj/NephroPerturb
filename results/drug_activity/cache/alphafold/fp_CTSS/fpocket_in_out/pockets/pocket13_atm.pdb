@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    13:
+HEADER 0  - Pocket Score                      : 0.0022
+HEADER 1  - Drug Score                        : 0.0019
+HEADER 2  - Number of alpha spheres           :    18
+HEADER 3  - Mean alpha-sphere radius          : 4.0909
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6201
+HEADER 5  - Mean B-factor of pocket residues  : 0.9432
+HEADER 6  - Hydrophobicity Score              : 38.1429
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 303.8741
+HEADER 10 - Pocket volume (convex hull)       : 6.8997
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 10.0000
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6111
+ATOM    817   CG GLN A 100      -9.154 -16.069   0.845  0.00  0.00           C 0
+ATOM   1852   OH TYR A 232     -10.286 -15.373  -5.606  0.00  0.00           O 0
+ATOM   1853   CZ TYR A 232     -11.049 -15.242  -4.490  0.00  0.00           C 0
+ATOM   1851  CE2 TYR A 232     -10.616 -14.416  -3.434  0.00  0.00           C 0
+ATOM   2187  OD1 ASN A 275      -2.502 -14.993  -5.773  0.00  0.00           O 0
+ATOM   2175    O GLN A 274      -5.767 -12.140  -5.173  0.00  0.00           O 0
+ATOM   2174   CB GLN A 274      -7.246 -13.662  -7.301  0.00  0.00           C 0
+ATOM   2581  CE2 PHE A 325      -6.875 -11.899  -0.346  0.00  0.00           C 0
+ATOM   2582   CZ PHE A 325      -6.751 -12.797   0.730  0.00  0.00           C 0
+ATOM    797  CG1 VAL A  97      -4.026 -11.837   1.506  0.00  0.00           C 0
+ATOM    819  NE2 GLN A 100      -9.524 -13.707   0.400  0.00  0.00           N 0
+ATOM   2183   CB ASN A 275      -1.687 -12.775  -6.172  0.00  0.00           C 0
+ATOM   2181   CA ASN A 275      -2.988 -12.149  -5.630  0.00  0.00           C 0
+ATOM   2192    O VAL A 276      -1.561  -9.285  -2.413  0.00  0.00           O 0
+ATOM    795   CB VAL A  97      -2.627 -11.320   1.791  0.00  0.00           C 0
+ATOM   2188    N VAL A 276      -3.487 -10.190  -4.254  0.77  1.09           N 0
+ATOM    798  CG2 VAL A  97      -2.434 -10.073   0.917  0.00  0.00           C 0
+TER
+END

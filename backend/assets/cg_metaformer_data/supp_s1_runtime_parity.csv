@@ -1,0 +1,4 @@
+backend,batch16_ms,max_diff,size_mb
+PyTorch CUDA (GPU),156.44,0.00013321638107299805,16.16
+PyTorch CPU (1-Core),5202.51,0.0,16.16
+NumPy-Lite (0-PyTorch),10966.68,1.7881393432617188e-07,14.101

@@ -1,0 +1,59 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     9:
+HEADER 0  - Pocket Score                      : -0.0730
+HEADER 1  - Drug Score                        : 0.1519
+HEADER 2  - Number of alpha spheres           :    35
+HEADER 3  - Mean alpha-sphere radius          : 3.9437
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5177
+HEADER 5  - Mean B-factor of pocket residues  : 0.3168
+HEADER 6  - Hydrophobicity Score              : -17.5000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.8636
+HEADER 9  - Pocket volume (Monte Carlo)       : 770.4241
+HEADER 10 - Pocket volume (convex hull)       : 38.6548
+HEADER 11 - Charge Score                      :     6
+HEADER 12 - Local hydrophobic density Score   : 6.2667
+HEADER 13 - Number of apolar alpha sphere     :    15
+HEADER 14 - Proportion of apolar alpha sphere : 0.4286
+ATOM   1660  NH1 ARG A 245      57.072   8.947 -46.180  0.12  5.47           N 0
+ATOM   1680   CG PRO A 248      62.090   7.960 -40.902  0.00  0.00           C 0
+ATOM   1681   CD PRO A 248      61.951   9.337 -41.552  0.00  0.00           C 0
+ATOM   1805   CB ALA A 267      58.179   8.654 -40.866  0.00  0.00           C 0
+ATOM   1528  NH1 ARG A 225      61.340  12.618 -47.924  0.00  0.00           N 0
+ATOM   1529  NH2 ARG A 225      60.370  11.020 -49.143  0.16  7.66           N 0
+ATOM   1548   CG PRO A 228      66.338  12.490 -42.345  0.00  0.00           C 0
+ATOM   1673   CB ALA A 247      62.351  12.886 -42.292  0.00  0.00           C 0
+ATOM   1549   CD PRO A 228      66.167  13.797 -43.119  0.00  0.00           C 0
+ATOM   1813   CD PRO A 268      57.658   5.099 -40.246  0.00  0.00           C 0
+ATOM   1799    O PRO A 266      54.176   7.551 -41.169  0.28  3.21           O 0
+ATOM   1661  NH2 ARG A 245      55.999   7.464 -47.456  0.41  7.66           N 0
+ATOM   1803   CA ALA A 267      56.839   7.979 -40.563  0.00  0.00           C 0
+ATOM   1792  NH1 ARG A 265      52.517   5.310 -44.906  0.00  0.00           N 0
+ATOM   1937   CB ALA A 287      53.858   4.608 -39.254  0.00  0.00           C 0
+ATOM   1812   CG PRO A 268      57.734   3.694 -39.647  0.00  0.00           C 0
+ATOM   1935   CA ALA A 287      52.479   3.988 -39.014  0.00  0.00           C 0
+ATOM   1945   CD PRO A 288      53.184   1.065 -38.950  0.00  0.00           C 0
+ATOM   1931    O PRO A 286      49.787   3.771 -39.630  0.40  3.21           O 0
+ATOM   1535    O PRO A 226      62.543  15.640 -44.528  0.36  5.36           O 0
+ATOM   1397  NH2 ARG A 205      64.740  14.824 -50.446  0.05  8.75           N 0
+ATOM   1396  NH1 ARG A 205      65.446  16.705 -49.479  0.04  7.66           N 0
+ATOM   1671   CA ALA A 247      61.032  12.150 -42.039  0.00  0.00           C 0
+ATOM   1924  NH1 ARG A 285      47.851   1.852 -43.441  0.08  5.47           N 0
+ATOM   1793  NH2 ARG A 265      51.301   4.028 -46.269  0.00  0.00           N 0
+ATOM   2069   CB ALA A 307      49.430   0.693 -37.829  0.00  0.00           C 0
+ATOM   1944   CG PRO A 288      53.213  -0.385 -38.469  0.00  0.00           C 0
+ATOM   2077   CD PRO A 308      48.508  -2.780 -37.643  0.00  0.00           C 0
+ATOM   2067   CA ALA A 307      48.013   0.180 -37.552  0.00  0.00           C 0
+ATOM   2063    O PRO A 306      45.282   0.195 -38.005  0.30  2.14           O 0
+ATOM   2056  NH1 ARG A 305      42.950  -1.462 -41.883  0.12  9.84           N 0
+ATOM   1925  NH2 ARG A 285      46.486   0.754 -44.825  0.00  0.00           N 0
+ATOM   1539   CA ALA A 227      65.083  16.512 -43.851  0.00  0.00           C 0
+ATOM   1541   CB ALA A 227      66.344  17.336 -44.128  0.00  0.00           C 0
+ATOM   1416   CG PRO A 208      70.320  17.341 -44.316  0.00  0.00           C 0
+ATOM   1417   CD PRO A 208      70.036  18.566 -45.184  0.00  0.00           C 0
+ATOM   1667    O PRO A 246      58.410  11.543 -42.703  0.46  4.29           O 0
+TER
+END

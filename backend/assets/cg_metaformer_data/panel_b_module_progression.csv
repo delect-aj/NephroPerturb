@@ -1,0 +1,91 @@
+stage,cohort,module,module_short,mod_score,mode
+"IgAN NegCtrl
+(Non-Met)",INT_IgAN_NegCtrl_GSE175759,M1_HepatoRenal_Lipid_IR,"M1: Hepato-Renal
+Lipid & IR",-1.2013944387435913,mean
+"IgAN NegCtrl
+(Non-Met)",INT_IgAN_NegCtrl_GSE175759,M2_Tubular_FAO_OrgAcid,"M2: Tubular FAO
+& Org. Acid",-2.0531795024871826,mean
+"IgAN NegCtrl
+(Non-Met)",INT_IgAN_NegCtrl_GSE175759,M3_Urate_Purine_Endo,"M3: Urate/Purine
+& Endothelial",-1.372084617614746,mean
+"IgAN NegCtrl
+(Non-Met)",INT_IgAN_NegCtrl_GSE175759,M4_AA_Detox_Redox,"M4: AA Detox
+& Redox",-1.6397489309310913,mean
+"IgAN NegCtrl
+(Non-Met)",INT_IgAN_NegCtrl_GSE175759,M5_Lipotoxicity_Fibrosis,"M5: Lipotoxicity
+& Fibrosis",-0.5115764737129211,mean
+"LN NegCtrl
+(Non-Met)",INT_LN_NegCtrl_GSE32591,M1_HepatoRenal_Lipid_IR,"M1: Hepato-Renal
+Lipid & IR",-0.6316469311714172,mean
+"LN NegCtrl
+(Non-Met)",INT_LN_NegCtrl_GSE32591,M2_Tubular_FAO_OrgAcid,"M2: Tubular FAO
+& Org. Acid",-0.9234198927879333,mean
+"LN NegCtrl
+(Non-Met)",INT_LN_NegCtrl_GSE32591,M3_Urate_Purine_Endo,"M3: Urate/Purine
+& Endothelial",-0.6623508930206299,mean
+"LN NegCtrl
+(Non-Met)",INT_LN_NegCtrl_GSE32591,M4_AA_Detox_Redox,"M4: AA Detox
+& Redox",-0.8936229348182678,mean
+"LN NegCtrl
+(Non-Met)",INT_LN_NegCtrl_GSE32591,M5_Lipotoxicity_Fibrosis,"M5: Lipotoxicity
+& Fibrosis",-0.4444141983985901,mean
+"Early DN
+(GSE111154)",EXT_EarlyDN_GSE111154,M1_HepatoRenal_Lipid_IR,"M1: Hepato-Renal
+Lipid & IR",0.0477294921875,delta
+"Early DN
+(GSE111154)",EXT_EarlyDN_GSE111154,M2_Tubular_FAO_OrgAcid,"M2: Tubular FAO
+& Org. Acid",0.087646484375,delta
+"Early DN
+(GSE111154)",EXT_EarlyDN_GSE111154,M3_Urate_Purine_Endo,"M3: Urate/Purine
+& Endothelial",0.02587890625,delta
+"Early DN
+(GSE111154)",EXT_EarlyDN_GSE111154,M4_AA_Detox_Redox,"M4: AA Detox
+& Redox",0.11962890625,delta
+"Early DN
+(GSE111154)",EXT_EarlyDN_GSE111154,M5_Lipotoxicity_Fibrosis,"M5: Lipotoxicity
+& Fibrosis",0.1326904296875,delta
+"Liver MASLD
+(GSE135251)",EXT_Liver_MASLD_GSE135251,M1_HepatoRenal_Lipid_IR,"M1: Hepato-Renal
+Lipid & IR",-0.02670419216156006,delta
+"Liver MASLD
+(GSE135251)",EXT_Liver_MASLD_GSE135251,M2_Tubular_FAO_OrgAcid,"M2: Tubular FAO
+& Org. Acid",0.020005345344543457,delta
+"Liver MASLD
+(GSE135251)",EXT_Liver_MASLD_GSE135251,M3_Urate_Purine_Endo,"M3: Urate/Purine
+& Endothelial",0.020757675170898438,delta
+"Liver MASLD
+(GSE135251)",EXT_Liver_MASLD_GSE135251,M4_AA_Detox_Redox,"M4: AA Detox
+& Redox",-0.018271207809448242,delta
+"Liver MASLD
+(GSE135251)",EXT_Liver_MASLD_GSE135251,M5_Lipotoxicity_Fibrosis,"M5: Lipotoxicity
+& Fibrosis",0.09726200252771378,delta
+"DKD Glom
+(GSE96804)",EXT_DKD_Glom_GSE96804,M1_HepatoRenal_Lipid_IR,"M1: Hepato-Renal
+Lipid & IR",0.21662282943725586,delta
+"DKD Glom
+(GSE96804)",EXT_DKD_Glom_GSE96804,M2_Tubular_FAO_OrgAcid,"M2: Tubular FAO
+& Org. Acid",0.3106755018234253,delta
+"DKD Glom
+(GSE96804)",EXT_DKD_Glom_GSE96804,M3_Urate_Purine_Endo,"M3: Urate/Purine
+& Endothelial",0.24161404371261597,delta
+"DKD Glom
+(GSE96804)",EXT_DKD_Glom_GSE96804,M4_AA_Detox_Redox,"M4: AA Detox
+& Redox",0.2600984573364258,delta
+"DKD Glom
+(GSE96804)",EXT_DKD_Glom_GSE96804,M5_Lipotoxicity_Fibrosis,"M5: Lipotoxicity
+& Fibrosis",0.4162101745605469,delta
+"DKD Tub
+(GSE30529)",INT_DKD_tub_GSE30529,M1_HepatoRenal_Lipid_IR,"M1: Hepato-Renal
+Lipid & IR",0.13528187572956085,delta
+"DKD Tub
+(GSE30529)",INT_DKD_tub_GSE30529,M2_Tubular_FAO_OrgAcid,"M2: Tubular FAO
+& Org. Acid",0.2560882568359375,delta
+"DKD Tub
+(GSE30529)",INT_DKD_tub_GSE30529,M3_Urate_Purine_Endo,"M3: Urate/Purine
+& Endothelial",0.12734444439411163,delta
+"DKD Tub
+(GSE30529)",INT_DKD_tub_GSE30529,M4_AA_Detox_Redox,"M4: AA Detox
+& Redox",0.505359411239624,delta
+"DKD Tub
+(GSE30529)",INT_DKD_tub_GSE30529,M5_Lipotoxicity_Fibrosis,"M5: Lipotoxicity
+& Fibrosis",1.0635167360305786,delta

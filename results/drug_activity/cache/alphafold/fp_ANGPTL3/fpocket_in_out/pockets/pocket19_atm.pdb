@@ -1,0 +1,39 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    19:
+HEADER 0  - Pocket Score                      : -0.0297
+HEADER 1  - Drug Score                        : 0.0054
+HEADER 2  - Number of alpha spheres           :    17
+HEADER 3  - Mean alpha-sphere radius          : 3.9624
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.6518
+HEADER 5  - Mean B-factor of pocket residues  : 0.8831
+HEADER 6  - Hydrophobicity Score              : 29.5000
+HEADER 7  - Polarity Score                    :     4
+HEADER 8  - Amino Acid based volume Score     : 4.0000
+HEADER 9  - Pocket volume (Monte Carlo)       : 292.9672
+HEADER 10 - Pocket volume (convex hull)       : 9.8141
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 9.6364
+HEADER 13 - Number of apolar alpha sphere     :    11
+HEADER 14 - Proportion of apolar alpha sphere : 0.6471
+ATOM    688   CB SER A  86     -10.927  20.241 -27.446  0.00  0.00           C 0
+ATOM    686   CA SER A  86     -11.100  20.562 -25.958  0.00  0.00           C 0
+ATOM    655  CE2 PHE A  82      -9.503  25.414 -30.052  0.00  0.00           C 0
+ATOM    656   CZ PHE A  82     -10.189  24.439 -30.797  0.00  0.00           C 0
+ATOM    690   OG SER A  86     -12.138  19.707 -27.961  0.58  8.57           O 0
+ATOM    689    O SER A  86     -12.658  19.038 -24.965  0.47  1.07           O 0
+ATOM    718   CB SER A  90     -15.290  16.796 -23.984  0.00  0.00           C 0
+ATOM    715    N SER A  90     -14.823  18.839 -22.690  0.66  1.09           N 0
+ATOM    713  CG2 THR A  89     -15.459  22.649 -23.269  0.00  0.00           C 0
+ATOM    716   CA SER A  90     -15.717  17.681 -22.807  0.00  0.00           C 0
+ATOM    744   CD LYS A  93     -20.965  19.526 -23.210  0.00  0.00           C 0
+ATOM    685    N SER A  86      -9.877  21.163 -25.418  0.58  1.09           N 0
+ATOM    650    O PHE A  82      -7.931  21.754 -27.483  0.50  1.07           O 0
+ATOM    684  CD2 LEU A  85      -9.029  25.914 -24.318  0.00  0.00           C 0
+ATOM    711   CB THR A  89     -14.111  21.947 -23.086  0.00  0.00           C 0
+ATOM    712    O THR A  89     -16.256  20.055 -21.473  0.42  2.14           O 0
+ATOM    714  OG1 THR A  89     -13.151  22.969 -22.972  0.52  5.36           O 0
+TER
+END

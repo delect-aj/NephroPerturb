@@ -992,3 +992,54 @@ a.kpi-link:hover .kpi-arrow {
   color: var(--accent);
   font-weight: 600;
 }
+
+
+/* Policy-Gate Strip & Cross-Engine Module Bars (RenalKB-NephroAgent v2) */
+.gate-strip {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 8px;
+}
+.gate-pill {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--panel-soft);
+}
+.gate-pill.gate-red {
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+.gate-pill.gate-amber {
+  border-color: #fde68a;
+  background: #fffbeb;
+}
+.gate-pill.gate-green {
+  border-color: #bbf7d0;
+  background: #f0fdf4;
+}
+.mod-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mod-bar-track {
+  flex: 1;
+  height: 8px;
+  border-radius: 999px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+.mod-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+.good { color: var(--good); }
+.warn { color: var(--warn); }
+.bad { color: var(--bad); }

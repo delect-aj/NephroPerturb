@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    29:
+HEADER 0  - Pocket Score                      : -0.0462
+HEADER 1  - Drug Score                        : 0.0109
+HEADER 2  - Number of alpha spheres           :    20
+HEADER 3  - Mean alpha-sphere radius          : 3.9075
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5827
+HEADER 5  - Mean B-factor of pocket residues  : 0.8086
+HEADER 6  - Hydrophobicity Score              : 22.2857
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 4.5714
+HEADER 9  - Pocket volume (Monte Carlo)       : 310.1877
+HEADER 10 - Pocket volume (convex hull)       : 18.3985
+HEADER 11 - Charge Score                      :    -1
+HEADER 12 - Local hydrophobic density Score   : 17.0000
+HEADER 13 - Number of apolar alpha sphere     :    18
+HEADER 14 - Proportion of apolar alpha sphere : 0.9000
+ATOM   2193  CG1 VAL A 276      25.035  -7.277   1.965  0.00  0.00           C 0
+ATOM   2163   CE LYS A 273      28.042 -13.540   3.772  0.00  0.00           C 0
+ATOM   2161   CG LYS A 273      26.130 -12.323   4.719  0.00  0.00           C 0
+ATOM   2200   CG GLU A 277      24.505 -12.381   0.498  0.00  0.00           C 0
+ATOM   3760   CB SER A 476      28.000  -5.555   1.339  0.00  0.00           C 0
+ATOM   2224  CD1 TRP A 280      25.309  -6.840  -2.009  0.00  0.00           C 0
+ATOM   2191   CB VAL A 276      23.836  -7.610   2.852  0.00  0.00           C 0
+ATOM   3735  CD2 LEU A 472      28.345  -8.204   7.775  0.00  0.00           C 0
+ATOM   2194  CG2 VAL A 276      23.755  -6.541   3.953  0.00  0.00           C 0
+ATOM   2157   CA LYS A 273      24.184 -10.976   5.572  0.00  0.00           C 0
+ATOM   3732    O LEU A 472      27.692  -4.931   4.576  0.76  4.29           O 0
+ATOM   2162   CD LYS A 273      27.294 -13.250   5.074  0.00  0.00           C 0
+ATOM   3752   CB ASP A 475      31.883  -4.745   4.722  0.00  0.00           C 0
+ATOM   2164   NZ LYS A 273      29.230 -14.395   3.975  0.00  0.00           N 0
+ATOM   3731   CB LEU A 472      26.892  -6.135   7.484  0.00  0.00           C 0
+ATOM   3751    C ASP A 475      31.222  -4.248   2.372  0.00  0.00           C 0
+ATOM   3753    O ASP A 475      32.004  -4.708   1.542  0.00  0.00           O 0
+ATOM   3757    N SER A 476      29.902  -4.257   2.177  0.00  0.00           N 0
+TER
+END

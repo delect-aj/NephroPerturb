@@ -1,0 +1,42 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket    45:
+HEADER 0  - Pocket Score                      : -0.1287
+HEADER 1  - Drug Score                        : 0.0005
+HEADER 2  - Number of alpha spheres           :    23
+HEADER 3  - Mean alpha-sphere radius          : 4.1744
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.5765
+HEADER 5  - Mean B-factor of pocket residues  : 0.9887
+HEADER 6  - Hydrophobicity Score              : -0.2000
+HEADER 7  - Polarity Score                    :     6
+HEADER 8  - Amino Acid based volume Score     : 3.2000
+HEADER 9  - Pocket volume (Monte Carlo)       : 357.5186
+HEADER 10 - Pocket volume (convex hull)       : 8.0910
+HEADER 11 - Charge Score                      :     1
+HEADER 12 - Local hydrophobic density Score   : 6.0000
+HEADER 13 - Number of apolar alpha sphere     :     7
+HEADER 14 - Proportion of apolar alpha sphere : 0.3043
+ATOM   2998  OD1 ASN A 399     -10.031 -17.802   0.463  0.64  1.07           O 0
+ATOM   4227    N LYS A 550      -9.223 -13.902  -0.410  0.00  0.00           N 0
+ATOM   4230   CB LYS A 550      -7.924 -15.687  -1.416  0.00  0.00           C 0
+ATOM   2995    O ASN A 399     -13.549 -18.480  -2.495  0.61  3.21           O 0
+ATOM   3050    O VAL A 406     -14.098 -14.046  -1.611  0.47  1.07           O 0
+ATOM   4218   OG SER A 548      -9.758 -12.750  -3.737  0.23  3.21           O 0
+ATOM   4245  NE2 HIS A 551      -5.868 -15.526  -4.929  0.70  6.56           N 0
+ATOM   4242  CD2 HIS A 551      -6.510 -14.280  -4.907  0.00  0.00           C 0
+ATOM   5914    O SER A 768      -8.358 -12.849  -7.574  0.79  3.21           O 0
+ATOM   5907   CA GLY A 767     -12.334 -14.106  -8.675  0.00  0.00           C 0
+ATOM   2994   CB ASN A 399     -10.975 -19.420  -0.992  0.00  0.00           C 0
+ATOM   3005  CG2 VAL A 400     -13.577 -21.273  -4.447  0.00  0.00           C 0
+ATOM   4233   CD LYS A 550      -6.928 -17.923  -2.047  0.00  0.00           C 0
+ATOM   4235   NZ LYS A 550      -6.283 -20.320  -1.809  0.00  0.00           N 0
+ATOM   3042   CB PRO A 405     -14.384 -15.943  -5.883  0.00  0.00           C 0
+ATOM   5906    N GLY A 767     -12.566 -13.407  -7.402  0.47  1.09           N 0
+ATOM   5908    C GLY A 767     -11.184 -13.556  -9.531  0.00  0.00           C 0
+ATOM   5909    O GLY A 767     -10.870 -14.144 -10.563  0.66  6.43           O 0
+ATOM   2978  OD1 ASP A 397      -8.672 -22.490   0.079  0.40  4.29           O 0
+ATOM   2979  OD2 ASP A 397      -8.793 -24.659  -0.287  0.00  0.00           O 0
+TER
+END

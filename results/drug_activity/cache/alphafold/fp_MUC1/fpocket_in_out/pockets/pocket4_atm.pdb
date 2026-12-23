@@ -1,0 +1,40 @@
+HEADER
+HEADER This is a pdb format file writen by the programm fpocket.                 
+HEADER It represents the atoms contacted by the voronoi vertices of the pocket.  
+HEADER                                                                           
+HEADER Information about the pocket     4:
+HEADER 0  - Pocket Score                      : -0.0033
+HEADER 1  - Drug Score                        : 0.0011
+HEADER 2  - Number of alpha spheres           :    15
+HEADER 3  - Mean alpha-sphere radius          : 4.1022
+HEADER 4  - Mean alpha-sphere Solvent Acc.    : 0.7268
+HEADER 5  - Mean B-factor of pocket residues  : 0.8709
+HEADER 6  - Hydrophobicity Score              : -9.6000
+HEADER 7  - Polarity Score                    :     5
+HEADER 8  - Amino Acid based volume Score     : 3.6000
+HEADER 9  - Pocket volume (Monte Carlo)       : 340.9623
+HEADER 10 - Pocket volume (convex hull)       : 11.8158
+HEADER 11 - Charge Score                      :     0
+HEADER 12 - Local hydrophobic density Score   : 4.0000
+HEADER 13 - Number of apolar alpha sphere     :     5
+HEADER 14 - Proportion of apolar alpha sphere : 0.3333
+ATOM   7615   CB GLN A1123     -15.863  36.781   1.950  0.00  0.00           C 0
+ATOM   7582  CG2 THR A1119     -18.519  34.857  -2.270  0.00  0.00           C 0
+ATOM   7620  OE1 GLN A1123     -18.244  35.466   2.779  0.57  3.21           O 0
+ATOM   7618   CD GLN A1123     -18.006  36.526   3.326  0.00  0.00           C 0
+ATOM   7617   CG GLN A1123     -16.725  37.325   3.102  0.00  0.00           C 0
+ATOM   7578   CA THR A1119     -16.162  34.082  -2.874  0.00  0.00           C 0
+ATOM   7581    O THR A1119     -15.457  35.054  -0.811  0.63  1.07           O 0
+ATOM   7607   CB ASN A1122     -12.636  37.394  -2.613  0.00  0.00           C 0
+ATOM   7583  OG1 THR A1119     -18.002  34.061  -4.413  0.52  3.21           O 0
+ATOM   7576  OE2 GLU A1118     -14.379  33.383  -8.741  0.52  5.36           O 0
+ATOM   7574   CD GLU A1118     -13.373  33.920  -8.215  0.00  0.00           C 0
+ATOM   7575  OE1 GLU A1118     -12.565  34.671  -8.802  0.60  6.43           O 0
+ATOM   7551  CE1 HIS A1115     -18.675  34.206  -8.352  0.00  0.00           C 0
+ATOM   7573   CG GLU A1118     -13.123  33.699  -6.719  0.00  0.00           C 0
+ATOM   7610  ND2 ASN A1122     -11.874  36.356  -4.671  0.00  0.00           N 0
+ATOM   7572    O GLU A1118     -13.391  34.151  -3.406  0.00  0.00           O 0
+ATOM   7612    N GLN A1123     -13.898  37.091   0.533  0.76  1.09           N 0
+ATOM   7613   CA GLN A1123     -14.602  37.628   1.703  0.00  0.00           C 0
+TER
+END

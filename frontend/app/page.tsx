@@ -7,28 +7,30 @@ import AgentResult from "@/components/AgentResult";
 import { QUICK_EXAMPLES } from "@/lib/examples";
 
 const STATS: Array<[string, string, string?]> = [
-  ["21,299", "Compounds"],
-  ["12,328", "Measured Genes"],
-  ["591,697", "Perturbation Profiles"],
-  ["9,888", "Unique Scaffolds"],
-  ["31,082", "Genetic Perturbations"],
-  ["6", "Agent Skills", "/skills"],
+  ["21,299", "Compounds", "/compound/?id=dexamethasone"],
+  ["19,528", "Human Genes", "/target/?symbol=TGFBR1"],
+  ["22", "Kidney Cohorts", "/cases"],
+  ["265,127", "Coloc Records", "/target/?symbol=PPARA"],
+  ["14,690", "Mech Edges", "/target-screening"],
+  ["8", "Agent Skills", "/skills"],
 ];
 
 const HOW_STEPS = [
-  ["1. Workflow Routing", "Matches your question to a specialized workflow for disease cohorts, targets, chemical structures, or drug comparisons."],
-  ["2. Scoring & Safety Filtering", "Ranks 21,299 compounds by disease-signature reversal and automatically filters out candidates with high predicted nephrotoxicity."],
-  ["3. Literature & Trial Retrieval", "Retrieves peer-reviewed studies from Europe PMC / PubMed and registered clinical studies from ClinicalTrials.gov."],
-  ["4. Citation & Data Verification", "Cross-checks every score, compound ID, PubMed ID, and clinical trial number against source records before generating the report."],
+  ["1. Cross-Engine Routing", "Routes single- or multi-engine queries across RTPS 2.0, T-DIKI v3, CG-MetaFormer, Target CADD/41-ADMET, and Literature."],
+  ["2. Deterministic Policy Gates", "Enforces 4 hard code gates: Kidney Safety rescue, 41-ADMET trap quarantine, Stereo/Direction matching, and Pocket QC."],
+  ["3. Typed Artifact Handles", "Passes exact ranked lists ($cand_1) and profiles via typed working-memory handles—preventing hallucinated IDs across tool hops."],
+  ["4. Numerical & Citation Audit", "Verifies every PMID, NCT, compound ID, score, and entity-metric pairing directly against retrieved tool records."],
 ];
 
 const EXPLORE_TILES = [
-  ["/workbench", "Signature Workbench", "Rank 21,299 compounds by multi-scale signature reversal and renal safety weighting."],
+  ["/metabolic-risk", "CG-MetaFormer Metabolic Lab", "Predict renal glycolipid risk from RNA (Track-T) or genetics (Track-G), inspect M1-M5 modules, and screen Dual-Benefit leads."],
+  ["/target-screening", "Target Screening & 41-ADMET Lab", "Inspect 16-crystal pocket QC (ACE 1O86 gate), Me-Better leads (TGFBR1/NR3C2/PPARA/JAK2), 41-ADMET traps, and live SMILES scoring."],
+  ["/workbench", "Signature Workbench", "Rank 21,299 compounds by pan-tissue 3-method RTPS 2.0 reversal and T-DIKI v3 safety weighting."],
   ["/pathway-tf", "Pathway & TF Search", "Screen compounds modulating PROGENy signaling pathways, CollecTRI transcription factors, and renal pathology modules."],
-  ["/target/?symbol=TGFBR1", "Target & Genetics", "Explore single-cell nephron expression, direct targeting drugs, and genetic knockdown mimicry."],
-  ["/compound/?id=dexamethasone", "Compound Explorer", "Inspect 2D chemical structures, kidney perturbation profiles, nephrotoxicity risk attribution, and shared-scaffold analogs."],
+  ["/target/?symbol=TGFBR1", "Target & Genetics", "Explore single-cell nephron expression, 265,127 genetic colocalizations, direct ChEMBL drugs, and knockdown mimicry."],
+  ["/compound/?id=dexamethasone", "Compound Explorer", "Inspect 2D chemical structures, T-DIKI v3 3D/transporter risk attribution, 41-ADMET flags, and shared-scaffold analogs."],
   ["/structure/?q=CC(%3DO)OC1%3DCC%3DCC%3DC1C(%3DO)O", "Structure Search", "Search 21,299 compounds by 2D structural similarity (ECFP4 Tanimoto) and infer mechanism of action."],
-  ["/cases", "Disease Cohorts", "Browse 10 curated human kidney biopsy transcriptomic cohorts across DKD, LN, IgAN, CKD, and AKI."],
+  ["/cases", "Disease Cohorts", "Browse 22 curated human kidney bulk and single-cell transcriptomic cohorts across DKD, LN, IgAN, CKD, and AKI."],
 ];
 
 export default function Home() {
@@ -41,6 +43,8 @@ export default function Home() {
     setSelectedSkill,
     includeLiterature,
     setIncludeLiterature,
+    attachments,
+    setAttachments,
     skills,
     loading,
     turns,
@@ -53,8 +57,13 @@ export default function Home() {
   } = useAgent();
 
   const [followUp, setFollowUp] = useState("");
+  const [attOpen, setAttOpen] = useState(false);
   const consoleRef = useRef<HTMLTextAreaElement>(null);
   const heroRef = useRef<HTMLElement>(null);
+
+  const activeAttCount = Object.values(attachments || {}).filter(
+    (v) => v !== undefined && v !== null && v !== "" && !(Array.isArray(v) && v.length === 0)
+  ).length;
 
   useEffect(() => {
     if (focusTick > 0) {
@@ -104,13 +113,13 @@ export default function Home() {
         <div>
           <div className="row" style={{ gap: 6, marginBottom: 6 }}>
             <span className="hero-kicker" style={{ marginBottom: 0 }}>
-              Kidney Drug Repurposing · Nephrotoxicity Assessment · Literature Synthesis
+              RTPS 2.0 · T-DIKI v3 · CG-MetaFormer · Target CADD &amp; 41-ADMET
             </span>
           </div>
 
-          <h1>NephroAgent</h1>
+          <h1>RenalKB–NephroAgent</h1>
           <div className="muted" style={{ fontSize: 13 }}>
-            Multi-step research assistant for kidney drug discovery — integrates transcriptomic reversal scoring, NephroSafe nephrotoxicity assessment, and live PubMed &amp; ClinicalTrials.gov evidence.
+            Policy-gated multi-engine research assistant for kidney drug discovery — dynamically orchestrates transcriptomic reversal, 3D/transporter nephrotoxicity, glycolipid Track-T/G risk, structure-gated target screening, 41-ADMET traps, and verified PubMed/ClinicalTrials evidence.
           </div>
 
           {/* Skill Selector Strip */}
@@ -162,6 +171,14 @@ export default function Home() {
               <button type="button" className="ghost" onClick={() => setPrompt("")}>
                 Clear
               </button>
+              <button
+                type="button"
+                className={`ghost ${attOpen || activeAttCount > 0 ? "active" : ""}`}
+                onClick={() => setAttOpen((v) => !v)}
+                title="Attach RNA gene lists, SMILES, DNA sample/VCF, or patient demographics"
+              >
+                {attOpen ? "▾ Hide Multimodal Inputs" : `+ Multimodal Inputs${activeAttCount ? ` (${activeAttCount})` : ""}`}
+              </button>
               {turns.length > 0 && (
                 <button type="button" className="ghost" onClick={newSession}>
                   New Session
@@ -195,6 +212,105 @@ export default function Home() {
                 Literature &amp; Trials
               </label>
             </div>
+
+            {attOpen && (
+              <div style={{ marginTop: 10, paddingTop: 10, borderTop: "1px dashed var(--line)" }}>
+                <div className="row" style={{ marginBottom: 8, gap: 6 }}>
+                  <strong className="small">Optional Multimodal Attachments</strong>
+                  <span className="small muted">Passed directly to CG-MetaFormer Track-T/G, T-DIKI v3 SMILES, and 41-ADMET tools</span>
+                  <span className="spacer" />
+                  <button
+                    type="button"
+                    className="ghost mini"
+                    onClick={() => setAttachments({})}
+                  >
+                    Clear Attachments
+                  </button>
+                </div>
+                <div className="grid cols-3" style={{ gap: 8 }}>
+                  <div>
+                    <label className="small muted">Custom SMILES (for T-DIKI v3 / 41-ADMET)</label>
+                    <input
+                      type="text"
+                      placeholder="e.g. COc1ccc(-c2noc(-c3ccc(OC)cc3)n2)cc1"
+                      value={attachments.smiles || ""}
+                      onChange={(e) => setAttachments((p) => ({ ...p, smiles: e.target.value }))}
+                    />
+                  </div>
+                  <div>
+                    <label className="small muted">DNA Sample ID / Ancestry</label>
+                    <div className="row" style={{ gap: 6 }}>
+                      <select
+                        value={attachments.sample_id || ""}
+                        onChange={(e) => setAttachments((p) => ({ ...p, sample_id: e.target.value }))}
+                      >
+                        <option value="">None</option>
+                        <option value="HG00403">HG00403 (7,450 variants)</option>
+                      </select>
+                      <select
+                        value={attachments.ancestry || "EAS"}
+                        onChange={(e) => setAttachments((p) => ({ ...p, ancestry: e.target.value }))}
+                      >
+                        {["EAS", "EUR", "AFR", "AMR", "SAS", "ALL"].map((a) => (
+                          <option key={a} value={a}>{a}</option>
+                        ))}
+                      </select>
+                    </div>
+                  </div>
+                  <div>
+                    <label className="small muted">Patient Demographics (Age / Sex / BMI)</label>
+                    <div className="row" style={{ gap: 6 }}>
+                      <input
+                        type="number"
+                        placeholder="Age (68)"
+                        value={attachments.age ?? ""}
+                        onChange={(e) => setAttachments((p) => ({ ...p, age: e.target.value ? Number(e.target.value) : undefined }))}
+                      />
+                      <select
+                        value={attachments.sex || ""}
+                        onChange={(e) => setAttachments((p) => ({ ...p, sex: e.target.value }))}
+                      >
+                        <option value="">Sex</option>
+                        <option value="M">M</option>
+                        <option value="F">F</option>
+                      </select>
+                      <input
+                        type="number"
+                        placeholder="BMI (34)"
+                        value={attachments.bmi ?? ""}
+                        onChange={(e) => setAttachments((p) => ({ ...p, bmi: e.target.value ? Number(e.target.value) : undefined }))}
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="grid cols-2" style={{ gap: 8, marginTop: 8 }}>
+                  <div>
+                    <label className="small muted">Up-Regulated Genes (comma/space separated)</label>
+                    <input
+                      type="text"
+                      placeholder="e.g. COL1A1, TGFB1, HAVCR1, LCN2, CD36"
+                      value={Array.isArray(attachments.up_genes) ? attachments.up_genes.join(", ") : attachments.up_genes || ""}
+                      onChange={(e) => setAttachments((p) => ({
+                        ...p,
+                        up_genes: e.target.value.split(/[\s,;]+/).map((s) => s.trim()).filter(Boolean),
+                      }))}
+                    />
+                  </div>
+                  <div>
+                    <label className="small muted">Down-Regulated Genes (comma/space separated)</label>
+                    <input
+                      type="text"
+                      placeholder="e.g. PPARA, CPT1A, ACOX1, PPARGC1A, NPHS1"
+                      value={Array.isArray(attachments.down_genes) ? attachments.down_genes.join(", ") : attachments.down_genes || ""}
+                      onChange={(e) => setAttachments((p) => ({
+                        ...p,
+                        down_genes: e.target.value.split(/[\s,;]+/).map((s) => s.trim()).filter(Boolean),
+                      }))}
+                    />
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
           {error && (
             <div className="small" style={{ color: "var(--bad)", marginTop: 6 }}>
@@ -206,7 +322,7 @@ export default function Home() {
         <div style={{ display: "flex", justifyContent: "center" }}>
           <img
             src="/hero.svg"
-            alt="NephroPerturb kidney perturbation network"
+            alt="RenalKB–NephroAgent kidney perturbation network"
             width={440}
             height={289}
             className="hero-art"
@@ -275,7 +391,7 @@ export default function Home() {
       <div className="grid cols-6" style={{ marginBottom: 12, marginTop: 14 }}>
         {STATS.map(([v, l, href]) =>
           href ? (
-            <Link key={l} href={href} prefetch={false} className="card kpi-card kpi-link" title="Explore all 6 Agent Skills and step-by-step workflows">
+            <Link key={l} href={href} prefetch={false} className="card kpi-card kpi-link" title={`Explore ${l}`}>
               <div className="stat">{v}</div>
               <div className="stat-label">
                 {l} <span className="kpi-arrow">→</span>

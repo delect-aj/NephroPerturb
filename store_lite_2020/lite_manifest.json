@@ -1,0 +1,19 @@
+{
+  "format": "nephroperturb-lite-v1",
+  "n_compounds": 30528,
+  "n_genes": 12328,
+  "contexts": {
+    "pan": {
+      "n_active": 30528
+    },
+    "renal_epi": {
+      "n_active": 6801
+    },
+    "renal_immune": {
+      "n_active": 1777
+    },
+    "renal_endo": {
+      "n_active": 589
+    }
+  }
+}
